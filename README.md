@@ -61,13 +61,14 @@ The full story, from the problem to the answers, is in [`reports/NorthStar_compl
 ├── excel/                    live Excel version of the LP
 ├── docs/                     formulations, decisions, assumptions, references
 ├── results/                  every result table, figure and saved plan; test logs
-├── reports/                  the final report (PDF)
+├── reports/                  the final report and the 14-vs-21-day report (PDF)
 └── presentation/             final presentation slides and figures
 ```
 
-## Report and presentation
+## Reports and presentation
 
 - [`reports/NorthStar_complete_report.pdf`](reports/NorthStar_complete_report.pdf): the final report, the complete project from problem to models to answers to verification, on both horizons (58 pages)
+- [`reports/NorthStar_14_vs_21_report.pdf`](reports/NorthStar_14_vs_21_report.pdf): every task compared on the 21-day and 14-day horizons, with decisions, assumptions and evidence-tagged inferences (33 pages)
 - [`presentation/NorthStar_final_slides.pdf`](presentation/NorthStar_final_slides.pdf): the final presentation slides
 
 ## Setup
