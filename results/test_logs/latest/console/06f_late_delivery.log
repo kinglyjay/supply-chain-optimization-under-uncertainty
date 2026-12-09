@@ -1,0 +1,23 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_late_delivery.py
+EXIT CODE: 0
+SECONDS: 58.2
+
+                          Model  Existing objective  Late delivery switched off          Same
+                  Continuous LP         534614.3314               534614.331395           Yes
+                        4b MILP         549590.2971               549590.297132           Yes
+Continuous LP, late delivery on         534614.3314                         NaN  change -3.57
+      4b MILP, late delivery on         549590.2971                         NaN change -97.17
+                                 Plan  Total objective  On-time fill rate  Eventual fill rate  Late cases     Lost  Total late-delivery penalty  Total expected churn cost  Total lost-sales penalty
+                        Continuous LP    534610.758625           0.999806            1.000000   13.179198   0.0000                    26.358395                  26.309738                  0.000000
+                              4b MILP    549493.129499           0.998155            1.000000  125.416200   0.0000                   250.832400                 431.943670                  0.000000
+                   Layer 5 integrated    758574.271370           0.948241            1.000000 3518.874640   0.0000                  7134.052680                9015.089616                  0.000000
+Layer 5 integrated, late off (Task 6)    774047.617312           0.997321            0.997321    0.000000 182.1434                     0.000000                   0.000000               5692.895674
+                          Case  Total objective  On-time fill rate  Late cases  Lost cases  Late-delivery cost  Expected churn cost
+                 Base settings    549493.129499           0.998155    125.4162         0.0            250.8324           431.943670
+           Late penalties x0.5    549306.759697           0.991648    567.8064         0.0            567.8064          1583.538097
+             Late penalties x2    549590.297132           1.000000      0.0000         0.0              0.0000             0.000000
+      Churn probabilities x0.5    549082.797048           0.991648    567.8064         0.0           1135.6128           791.769049
+        Churn probabilities x2    549590.297132           1.000000      0.0000         0.0              0.0000             0.000000
+CLV 12 x margin (illustrative)    549590.297132           1.000000      0.0000         0.0              0.0000             0.000000
+Checks: 389 of 389 passed; reconciliation all pass
+

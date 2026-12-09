@@ -1,0 +1,229 @@
+plan,group,check,passed,detail
+"Workforce block, per-case trucks (Stage A)",Solver,solver proved optimality,True,optimal
+"Workforce block, per-case trucks (Stage A)",Non-negativity,production are not negative,True,lowest 0.00e+00
+"Workforce block, per-case trucks (Stage A)",Non-negativity,shipments are not negative,True,lowest -1.67e-12
+"Workforce block, per-case trucks (Stage A)",Non-negativity,inventory are not negative,True,lowest -6.04e-13
+"Workforce block, per-case trucks (Stage A)",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Workforce block, per-case trucks (Stage A)",Non-negativity,overtime is not negative,True,
+"Workforce block, per-case trucks (Stage A)",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 6.82e-13 cases
+"Workforce block, per-case trucks (Stage A)",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.46e-12"
+"Workforce block, per-case trucks (Stage A)",Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.98e-13 cases
+"Workforce block, per-case trucks (Stage A)",Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Workforce block, per-case trucks (Stage A)",Capacity,line hours are within capacity every day,True,largest excess -9.52e-02 hours
+"Workforce block, per-case trucks (Stage A)",Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+"Workforce block, per-case trucks (Stage A)",Capacity,plant storage is within capacity every day,True,largest excess -4114.72 cases
+"Workforce block, per-case trucks (Stage A)",Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"Workforce block, per-case trucks (Stage A)",Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"Workforce block, per-case trucks (Stage A)",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Workforce block, per-case trucks (Stage A)",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"Workforce block, per-case trucks (Stage A)",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Workforce block, per-case trucks (Stage A)",Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Workforce block, per-case trucks (Stage A)",Transportation timing,no shipment is dated outside the horizon,True,
+"Workforce block, per-case trucks (Stage A)",Transportation timing,cases in transit are never negative,True,lowest -1.65e-12
+"Workforce block, per-case trucks (Stage A)",Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Workforce block, per-case trucks (Stage A)",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Workforce block, per-case trucks (Stage A)",Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Workforce block, per-case trucks (Stage A)",Objective,objective matches a recalculation from the tables,True,"solver 372,850.4779, recalculated 372,850.4779"
+"Workforce block, per-case trucks (Stage A)",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"Workforce block, per-case trucks (Stage A)",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Setup logic,the state after day 21 matches the walk,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Workforce block, per-case trucks (Stage A)",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess -8.88e-16 hours
+"Workforce block, per-case trucks (Stage A)",Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"Workforce block, per-case trucks (Stage A)",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 4,071.5100, recalculated 4,071.5100"
+"Workforce block, per-case trucks (Stage A)",Workforce,shift and worker decisions are whole numbers,True,
+"Workforce block, per-case trucks (Stage A)",Workforce,shifts open only when available,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Workforce,"workers only on open shifts, within each shift's limit",True,0 violations
+"Workforce block, per-case trucks (Stage A)",Workforce,line time fits within open shift hours plus overtime,True,largest excess 0.00e+00 hours
+"Workforce block, per-case trucks (Stage A)",Workforce,"a full crew is present whenever the line runs, shift by shift",True,largest shortfall 3.55e-14 line hours
+"Workforce block, per-case trucks (Stage A)",Workforce,overtime only on days with an open shift,True,0 violations
+"Workforce block, per-case trucks (Stage A)",Objective,regular labor cost matches a recalculation,True,"reported 68,600.0000, recalculated 68,600.0000"
+"Workforce block, per-case trucks (Stage A)",Objective,shift tie-break is the same small amount for every open shift,True,0.4100 CU over 41 shift-days
+"Workforce block, per-case trucks (Stage A)",Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 445,522.3979, rebuilt 445,522.3979"
+"Truck block, no workforce",Non-negativity,production are not negative,True,lowest -3.36e-13
+"Truck block, no workforce",Non-negativity,shipments are not negative,True,lowest -1.71e-13
+"Truck block, no workforce",Non-negativity,inventory are not negative,True,lowest -4.83e-13
+"Truck block, no workforce",Non-negativity,shortages are not negative,True,lowest -5.68e-13
+"Truck block, no workforce",Non-negativity,overtime is not negative,True,
+"Truck block, no workforce",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+"Truck block, no workforce",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,334.09, sold 46,448.83, ending stock 3,885.26, gap 9.09e-12"
+"Truck block, no workforce",Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.84e-13 cases
+"Truck block, no workforce",Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Truck block, no workforce",Capacity,line hours are within capacity every day,True,largest excess -3.55e-15 hours
+"Truck block, no workforce",Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"Truck block, no workforce",Capacity,plant storage is within capacity every day,True,largest excess -4241.29 cases
+"Truck block, no workforce",Capacity,DC storage is within capacity every day,True,largest excess -8049.55 cases
+"Truck block, no workforce",Capacity,market storage is within capacity every day,True,largest excess -133.91 cases
+"Truck block, no workforce",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Truck block, no workforce",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"Truck block, no workforce",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Truck block, no workforce",Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Truck block, no workforce",Transportation timing,no shipment is dated outside the horizon,True,
+"Truck block, no workforce",Transportation timing,cases in transit are never negative,True,lowest -2.27e-13
+"Truck block, no workforce",Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Truck block, no workforce",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Truck block, no workforce",Fill rate,every market meets its fill-rate target,True,smallest margin 4.8622 percentage points
+"Truck block, no workforce",Objective,objective matches a recalculation from the tables,True,"solver 250,529.3654, recalculated 250,529.3654"
+"Truck block, no workforce",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"Truck block, no workforce",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Truck block, no workforce",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Truck block, no workforce",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Truck block, no workforce",Setup logic,the state after day 21 matches the walk,True,0 violations
+"Truck block, no workforce",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Truck block, no workforce",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+"Truck block, no workforce",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 6,157.8700, recalculated 6,157.8700"
+"Truck block, no workforce",Trucks,trips and premium trucks are whole numbers,True,
+"Truck block, no workforce",Trucks,every lane-day's load fits in the trucks sent,True,largest excess 1.93e-12 cases
+"Truck block, no workforce",Trucks,trucks on the road each day fit in the fleet plus premium trucks,True,largest excess 0.0 trucks
+"Truck block, no workforce",Trucks,premium trucks within the daily limit,True,
+"Truck block, no workforce",Objective,trip cost matches a recalculation,True,"reported 157,045.7500, recalculated 157,045.7500"
+"Truck block, no workforce",Objective,premium truck cost matches a recalculation,True,"reported 0.0000, recalculated 0.0000"
+"Truck block, no workforce",Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 413,732.9854, rebuilt 413,732.9854"
+"4b plan, then workers and trucks",Solver,solver proved optimality,True,optimal
+"4b plan, then workers and trucks",Non-negativity,production are not negative,True,lowest 0.00e+00
+"4b plan, then workers and trucks",Non-negativity,shipments are not negative,True,lowest -1.23e-11
+"4b plan, then workers and trucks",Non-negativity,inventory are not negative,True,lowest -8.59e-12
+"4b plan, then workers and trucks",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"4b plan, then workers and trucks",Non-negativity,overtime is not negative,True,
+"4b plan, then workers and trucks",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.23e-11 cases
+"4b plan, then workers and trucks",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,120.00, ending stock 4,235.15, gap -1.00e-11"
+"4b plan, then workers and trucks",Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 5.12e-13 cases
+"4b plan, then workers and trucks",Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"4b plan, then workers and trucks",Capacity,line hours are within capacity every day,True,largest excess -9.52e-02 hours
+"4b plan, then workers and trucks",Capacity,overtime is within its cap,True,largest excess -3.03e+00 hours
+"4b plan, then workers and trucks",Capacity,plant storage is within capacity every day,True,largest excess -3974.73 cases
+"4b plan, then workers and trucks",Capacity,DC storage is within capacity every day,True,largest excess -8255.68 cases
+"4b plan, then workers and trucks",Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"4b plan, then workers and trucks",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"4b plan, then workers and trucks",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 1.14e-13 cases
+"4b plan, then workers and trucks",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"4b plan, then workers and trucks",Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"4b plan, then workers and trucks",Transportation timing,no shipment is dated outside the horizon,True,
+"4b plan, then workers and trucks",Transportation timing,cases in transit are never negative,True,lowest -1.23e-11
+"4b plan, then workers and trucks",Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"4b plan, then workers and trucks",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"4b plan, then workers and trucks",Fill rate,every market meets its fill-rate target,True,smallest margin 2.8240 percentage points
+"4b plan, then workers and trucks",Objective,objective matches a recalculation from the tables,True,"solver 258,297.2415, recalculated 258,297.2415"
+"4b plan, then workers and trucks",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"4b plan, then workers and trucks",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"4b plan, then workers and trucks",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"4b plan, then workers and trucks",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"4b plan, then workers and trucks",Setup logic,the state after day 21 matches the walk,True,0 violations
+"4b plan, then workers and trucks",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"4b plan, then workers and trucks",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.07e-14 hours
+"4b plan, then workers and trucks",Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"4b plan, then workers and trucks",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+"4b plan, then workers and trucks",Workforce,shift and worker decisions are whole numbers,True,
+"4b plan, then workers and trucks",Workforce,shifts open only when available,True,0 violations
+"4b plan, then workers and trucks",Workforce,"workers only on open shifts, within each shift's limit",True,0 violations
+"4b plan, then workers and trucks",Workforce,line time fits within open shift hours plus overtime,True,largest excess 0.00e+00 hours
+"4b plan, then workers and trucks",Workforce,"a full crew is present whenever the line runs, shift by shift",True,largest shortfall 1.11e-16 line hours
+"4b plan, then workers and trucks",Workforce,overtime only on days with an open shift,True,0 violations
+"4b plan, then workers and trucks",Objective,regular labor cost matches a recalculation,True,"reported 78,600.0000, recalculated 78,600.0000"
+"4b plan, then workers and trucks",Trucks,trips and premium trucks are whole numbers,True,
+"4b plan, then workers and trucks",Trucks,every lane-day's load fits in the trucks sent,True,largest excess 3.31e-10 cases
+"4b plan, then workers and trucks",Trucks,trucks on the road each day fit in the fleet plus premium trucks,True,largest excess 0.0 trucks
+"4b plan, then workers and trucks",Trucks,premium trucks within the daily limit,True,
+"4b plan, then workers and trucks",Objective,trip cost matches a recalculation,True,"reported 170,414.0400, recalculated 170,414.0400"
+"4b plan, then workers and trucks",Objective,premium truck cost matches a recalculation,True,"reported 4,800.0000, recalculated 4,800.0000"
+"4b plan, then workers and trucks",Objective,shift tie-break is the same small amount for every open shift,True,0.4400 CU over 44 shift-days
+"4b plan, then workers and trucks",Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 519,418.4215, rebuilt 519,418.4215"
+"Plan first, truck afterwards (Stage B)",Solver,solver proved optimality,True,optimal
+"Plan first, truck afterwards (Stage B)",Non-negativity,production are not negative,True,lowest 0.00e+00
+"Plan first, truck afterwards (Stage B)",Non-negativity,shipments are not negative,True,lowest -4.34e-10
+"Plan first, truck afterwards (Stage B)",Non-negativity,inventory are not negative,True,lowest -4.54e-10
+"Plan first, truck afterwards (Stage B)",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Plan first, truck afterwards (Stage B)",Non-negativity,overtime is not negative,True,
+"Plan first, truck afterwards (Stage B)",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.45e-10 cases
+"Plan first, truck afterwards (Stage B)",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 45,697.14, ending stock 4,658.02, gap -2.37e-10"
+"Plan first, truck afterwards (Stage B)",Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.81e-10 cases
+"Plan first, truck afterwards (Stage B)",Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Plan first, truck afterwards (Stage B)",Capacity,line hours are within capacity every day,True,largest excess -9.52e-02 hours
+"Plan first, truck afterwards (Stage B)",Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+"Plan first, truck afterwards (Stage B)",Capacity,plant storage is within capacity every day,True,largest excess -3674.39 cases
+"Plan first, truck afterwards (Stage B)",Capacity,DC storage is within capacity every day,True,largest excess -8286.13 cases
+"Plan first, truck afterwards (Stage B)",Capacity,market storage is within capacity every day,True,largest excess -0.00 cases
+"Plan first, truck afterwards (Stage B)",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Plan first, truck afterwards (Stage B)",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 2.94e-13 cases
+"Plan first, truck afterwards (Stage B)",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Plan first, truck afterwards (Stage B)",Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Plan first, truck afterwards (Stage B)",Transportation timing,no shipment is dated outside the horizon,True,
+"Plan first, truck afterwards (Stage B)",Transportation timing,cases in transit are never negative,True,lowest -4.34e-10
+"Plan first, truck afterwards (Stage B)",Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Plan first, truck afterwards (Stage B)",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Plan first, truck afterwards (Stage B)",Fill rate,every market meets its fill-rate target,True,smallest margin 0.7911 percentage points
+"Plan first, truck afterwards (Stage B)",Objective,objective matches a recalculation from the tables,True,"solver 287,164.8224, recalculated 287,164.8224"
+"Plan first, truck afterwards (Stage B)",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"Plan first, truck afterwards (Stage B)",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Plan first, truck afterwards (Stage B)",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Plan first, truck afterwards (Stage B)",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Plan first, truck afterwards (Stage B)",Setup logic,the state after day 21 matches the walk,True,0 violations
+"Plan first, truck afterwards (Stage B)",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Plan first, truck afterwards (Stage B)",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess -8.88e-16 hours
+"Plan first, truck afterwards (Stage B)",Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"Plan first, truck afterwards (Stage B)",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 4,071.5100, recalculated 4,071.5100"
+"Plan first, truck afterwards (Stage B)",Workforce,shift and worker decisions are whole numbers,True,
+"Plan first, truck afterwards (Stage B)",Workforce,shifts open only when available,True,0 violations
+"Plan first, truck afterwards (Stage B)",Workforce,"workers only on open shifts, within each shift's limit",True,0 violations
+"Plan first, truck afterwards (Stage B)",Workforce,line time fits within open shift hours plus overtime,True,largest excess 0.00e+00 hours
+"Plan first, truck afterwards (Stage B)",Workforce,"a full crew is present whenever the line runs, shift by shift",True,largest shortfall 3.55e-14 line hours
+"Plan first, truck afterwards (Stage B)",Workforce,overtime only on days with an open shift,True,0 violations
+"Plan first, truck afterwards (Stage B)",Objective,regular labor cost matches a recalculation,True,"reported 68,600.0000, recalculated 68,600.0000"
+"Plan first, truck afterwards (Stage B)",Trucks,trips and premium trucks are whole numbers,True,
+"Plan first, truck afterwards (Stage B)",Trucks,every lane-day's load fits in the trucks sent,True,largest excess 5.60e-10 cases
+"Plan first, truck afterwards (Stage B)",Trucks,trucks on the road each day fit in the fleet plus premium trucks,True,largest excess 0.0 trucks
+"Plan first, truck afterwards (Stage B)",Trucks,premium trucks within the daily limit,True,
+"Plan first, truck afterwards (Stage B)",Objective,trip cost matches a recalculation,True,"reported 168,664.6400, recalculated 168,664.6400"
+"Plan first, truck afterwards (Stage B)",Objective,premium truck cost matches a recalculation,True,"reported 4,200.0000, recalculated 4,200.0000"
+"Plan first, truck afterwards (Stage B)",Objective,shift tie-break is the same small amount for every open shift,True,0.4100 CU over 41 shift-days
+"Plan first, truck afterwards (Stage B)",Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 532,701.3824, rebuilt 532,701.3824"
+Integrated model (Stage C),Non-negativity,production are not negative,True,lowest -7.33e-12
+Integrated model (Stage C),Non-negativity,shipments are not negative,True,lowest -5.16e-11
+Integrated model (Stage C),Non-negativity,inventory are not negative,True,lowest -7.03e-11
+Integrated model (Stage C),Non-negativity,shortages are not negative,True,lowest -2.26e-13
+Integrated model (Stage C),Non-negativity,overtime is not negative,True,
+Integrated model (Stage C),Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.41e-11 cases
+Integrated model (Stage C),Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,334.09, sold 46,448.83, ending stock 3,885.26, gap 9.09e-12"
+Integrated model (Stage C),Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.29e-11 cases
+Integrated model (Stage C),Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Integrated model (Stage C),Capacity,line hours are within capacity every day,True,largest excess -9.52e-02 hours
+Integrated model (Stage C),Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+Integrated model (Stage C),Capacity,plant storage is within capacity every day,True,largest excess -3936.24 cases
+Integrated model (Stage C),Capacity,DC storage is within capacity every day,True,largest excess -7697.23 cases
+Integrated model (Stage C),Capacity,market storage is within capacity every day,True,largest excess -176.86 cases
+Integrated model (Stage C),Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Integrated model (Stage C),Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Integrated model (Stage C),Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Integrated model (Stage C),Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Integrated model (Stage C),Transportation timing,no shipment is dated outside the horizon,True,
+Integrated model (Stage C),Transportation timing,cases in transit are never negative,True,lowest -5.16e-11
+Integrated model (Stage C),Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Integrated model (Stage C),Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Integrated model (Stage C),Fill rate,every market meets its fill-rate target,True,smallest margin 4.8622 percentage points
+Integrated model (Stage C),Objective,objective matches a recalculation from the tables,True,"solver 262,901.1487, recalculated 262,901.1487"
+Integrated model (Stage C),Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+Integrated model (Stage C),Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Integrated model (Stage C),Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Integrated model (Stage C),Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Integrated model (Stage C),Setup logic,the state after day 21 matches the walk,True,0 violations
+Integrated model (Stage C),Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Integrated model (Stage C),Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess -3.05e-15 hours
+Integrated model (Stage C),Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 4,071.5100, recalculated 4,071.5100"
+Integrated model (Stage C),Workforce,shift and worker decisions are whole numbers,True,
+Integrated model (Stage C),Workforce,shifts open only when available,True,0 violations
+Integrated model (Stage C),Workforce,"workers only on open shifts, within each shift's limit",True,0 violations
+Integrated model (Stage C),Workforce,line time fits within open shift hours plus overtime,True,largest excess 0.00e+00 hours
+Integrated model (Stage C),Workforce,"a full crew is present whenever the line runs, shift by shift",True,largest shortfall 5.33e-15 line hours
+Integrated model (Stage C),Workforce,overtime only on days with an open shift,True,0 violations
+Integrated model (Stage C),Objective,regular labor cost matches a recalculation,True,"reported 70,200.0000, recalculated 70,200.0000"
+Integrated model (Stage C),Trucks,trips and premium trucks are whole numbers,True,
+Integrated model (Stage C),Trucks,every lane-day's load fits in the trucks sent,True,largest excess 7.01e-11 cases
+Integrated model (Stage C),Trucks,trucks on the road each day fit in the fleet plus premium trucks,True,largest excess 0.0 trucks
+Integrated model (Stage C),Trucks,premium trucks within the daily limit,True,
+Integrated model (Stage C),Objective,trip cost matches a recalculation,True,"reported 156,970.0000, recalculated 156,970.0000"
+Integrated model (Stage C),Objective,premium truck cost matches a recalculation,True,"reported 600.0000, recalculated 600.0000"
+Integrated model (Stage C),Objective,shift tie-break is the same small amount for every open shift,True,0.4700 CU over 47 shift-days
+Integrated model (Stage C),Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 494,743.1287, rebuilt 494,743.1287"
+Integrated model (Stage C),Integration,integrated plan is no worse than any other complete plan,True,"integrated 494,743.13; best other 519,418.42"

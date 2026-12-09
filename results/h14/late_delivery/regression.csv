@@ -1,0 +1,5 @@
+Model,Existing objective,Late delivery switched off,Same
+Continuous LP,361447.15176824125,361447.15176824125,Yes
+4b MILP,370901.4672047336,370901.4672047336,Yes
+"Continuous LP, late delivery on",361447.15176824125,,change -62.29
+"4b MILP, late delivery on",370901.4672047336,,change -144.48

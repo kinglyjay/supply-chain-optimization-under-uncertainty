@@ -1,0 +1,421 @@
+Plan,Scenario,Cost,Outage scenario
+EEV,1,703059.7982103835,False
+EEV,2,715969.0657057546,False
+EEV,3,690022.1877618356,False
+EEV,4,703337.3488261991,False
+EEV,5,733143.5677781983,True
+EEV,6,720129.6568127049,False
+EEV,7,695162.011699248,False
+EEV,8,726958.7163621823,False
+EEV,9,742041.424183464,False
+EEV,10,719006.6998284399,True
+EEV,11,728458.7576065544,False
+EEV,12,722948.0453761907,False
+EEV,13,721521.6763570827,False
+EEV,14,713330.5661696985,False
+EEV,15,739418.0761326588,True
+EEV,16,729096.9174326315,False
+EEV,17,693752.7511999118,False
+EEV,18,704781.3045698163,False
+EEV,19,732891.4662902236,False
+EEV,20,754727.4373271175,True
+EEV,21,738536.8372257211,False
+EEV,22,732650.8151402911,False
+EEV,23,724880.7999549195,False
+EEV,24,708002.8657578063,False
+EEV,25,799075.2193324016,True
+EEV,26,723230.7306312866,False
+EEV,27,681795.4561434835,False
+EEV,28,705706.1796842807,False
+EEV,29,713089.3599944381,False
+EEV,30,789360.1308038109,True
+SP,1,703059.7982103835,False
+SP,2,715969.0657057546,False
+SP,3,690022.1877618356,False
+SP,4,703337.3488261991,False
+SP,5,733143.5677781983,True
+SP,6,720129.6568127049,False
+SP,7,695162.011699248,False
+SP,8,726958.7163621823,False
+SP,9,742041.424183464,False
+SP,10,719006.6998284399,True
+SP,11,728458.7576065544,False
+SP,12,722948.0453761907,False
+SP,13,721521.6763570827,False
+SP,14,713330.5661696985,False
+SP,15,739418.0761326588,True
+SP,16,729096.9174326315,False
+SP,17,693752.7511999118,False
+SP,18,704781.3045698163,False
+SP,19,732891.4662902238,False
+SP,20,754727.4373271175,True
+SP,21,738536.8372257211,False
+SP,22,732650.8151402911,False
+SP,23,724880.7999549195,False
+SP,24,708002.8657578062,False
+SP,25,799075.2193324016,True
+SP,26,723230.7306312866,False
+SP,27,681795.4561434835,False
+SP,28,705706.1796842807,False
+SP,29,713089.3599944381,False
+SP,30,789360.1308038109,True
+lambda 0.25 group 1 plan,1,703059.7982103835,False
+lambda 0.25 group 1 plan,2,715969.0657057547,False
+lambda 0.25 group 1 plan,3,690022.1877618356,False
+lambda 0.25 group 1 plan,4,703337.3488261991,False
+lambda 0.25 group 1 plan,5,733134.5576209276,True
+lambda 0.25 group 1 plan,6,720129.6568127049,False
+lambda 0.25 group 1 plan,7,695162.011699248,False
+lambda 0.25 group 1 plan,8,726958.7163621823,False
+lambda 0.25 group 1 plan,9,742041.424183464,False
+lambda 0.25 group 1 plan,10,719006.6998284399,True
+lambda 0.25 group 1 plan,11,728458.7576065544,False
+lambda 0.25 group 1 plan,12,722948.0453761907,False
+lambda 0.25 group 1 plan,13,721521.6763570827,False
+lambda 0.25 group 1 plan,14,713330.5661696985,False
+lambda 0.25 group 1 plan,15,739418.0761326588,True
+lambda 0.25 group 1 plan,16,729096.9174326316,False
+lambda 0.25 group 1 plan,17,693752.7511999118,False
+lambda 0.25 group 1 plan,18,704781.3045698163,False
+lambda 0.25 group 1 plan,19,732891.4662902236,False
+lambda 0.25 group 1 plan,20,754727.4373271175,True
+lambda 0.25 group 1 plan,21,738536.8372257211,False
+lambda 0.25 group 1 plan,22,732650.8151402911,False
+lambda 0.25 group 1 plan,23,724880.7999549195,False
+lambda 0.25 group 1 plan,24,708002.8657578063,False
+lambda 0.25 group 1 plan,25,799075.2193324016,True
+lambda 0.25 group 1 plan,26,723230.7306312866,False
+lambda 0.25 group 1 plan,27,681833.8746715725,False
+lambda 0.25 group 1 plan,28,705706.1796842807,False
+lambda 0.25 group 1 plan,29,713089.3599944381,False
+lambda 0.25 group 1 plan,30,789360.1308038109,True
+lambda 0.25 group 2 plan,1,702734.3769833278,False
+lambda 0.25 group 2 plan,2,715916.2719406418,False
+lambda 0.25 group 2 plan,3,689292.6018334326,False
+lambda 0.25 group 2 plan,4,702650.6023532042,False
+lambda 0.25 group 2 plan,5,733233.6198915427,True
+lambda 0.25 group 2 plan,6,719777.0663938437,False
+lambda 0.25 group 2 plan,7,694868.2959258277,False
+lambda 0.25 group 2 plan,8,726822.2924819648,False
+lambda 0.25 group 2 plan,9,742423.8954878174,False
+lambda 0.25 group 2 plan,10,718483.7411856517,True
+lambda 0.25 group 2 plan,11,728969.9460600762,False
+lambda 0.25 group 2 plan,12,722747.0068225841,False
+lambda 0.25 group 2 plan,13,721472.937329983,False
+lambda 0.25 group 2 plan,14,712881.8778694634,False
+lambda 0.25 group 2 plan,15,741747.0117764964,True
+lambda 0.25 group 2 plan,16,729258.9323895788,False
+lambda 0.25 group 2 plan,17,693097.0872563082,False
+lambda 0.25 group 2 plan,18,704506.3539895251,False
+lambda 0.25 group 2 plan,19,732959.7524644693,False
+lambda 0.25 group 2 plan,20,754931.4125366673,True
+lambda 0.25 group 2 plan,21,738723.150886731,False
+lambda 0.25 group 2 plan,22,733036.5749098194,False
+lambda 0.25 group 2 plan,23,725014.4341376765,False
+lambda 0.25 group 2 plan,24,707879.0720371814,False
+lambda 0.25 group 2 plan,25,799865.6311851691,True
+lambda 0.25 group 2 plan,26,723715.9193996976,False
+lambda 0.25 group 2 plan,27,681216.2455363885,False
+lambda 0.25 group 2 plan,28,705723.6396537533,False
+lambda 0.25 group 2 plan,29,712815.1466716221,False
+lambda 0.25 group 2 plan,30,790368.7714003376,True
+lambda 0.25 group 3 plan,1,703059.7982103835,False
+lambda 0.25 group 3 plan,2,715969.0657057547,False
+lambda 0.25 group 3 plan,3,690022.1877618356,False
+lambda 0.25 group 3 plan,4,703337.3488261991,False
+lambda 0.25 group 3 plan,5,733134.5576209276,True
+lambda 0.25 group 3 plan,6,720129.6568127049,False
+lambda 0.25 group 3 plan,7,695162.011699248,False
+lambda 0.25 group 3 plan,8,726958.7163621823,False
+lambda 0.25 group 3 plan,9,742041.424183464,False
+lambda 0.25 group 3 plan,10,719006.6998284399,True
+lambda 0.25 group 3 plan,11,728458.7576065544,False
+lambda 0.25 group 3 plan,12,722948.0453761907,False
+lambda 0.25 group 3 plan,13,721521.6763570827,False
+lambda 0.25 group 3 plan,14,713330.5661696985,False
+lambda 0.25 group 3 plan,15,739418.0761326588,True
+lambda 0.25 group 3 plan,16,729096.9174326316,False
+lambda 0.25 group 3 plan,17,693752.7511999118,False
+lambda 0.25 group 3 plan,18,704781.3045698163,False
+lambda 0.25 group 3 plan,19,732891.4662902236,False
+lambda 0.25 group 3 plan,20,754727.4373271175,True
+lambda 0.25 group 3 plan,21,738536.8372257211,False
+lambda 0.25 group 3 plan,22,732650.8151402911,False
+lambda 0.25 group 3 plan,23,724880.7999549195,False
+lambda 0.25 group 3 plan,24,708002.8657578063,False
+lambda 0.25 group 3 plan,25,799075.2193324016,True
+lambda 0.25 group 3 plan,26,723230.7306312866,False
+lambda 0.25 group 3 plan,27,681833.8746715725,False
+lambda 0.25 group 3 plan,28,705706.1796842807,False
+lambda 0.25 group 3 plan,29,713089.3599944381,False
+lambda 0.25 group 3 plan,30,789360.1308038109,True
+lambda 0.5 group 1 plan,1,711326.0467087801,False
+lambda 0.5 group 1 plan,2,724088.0932256182,False
+lambda 0.5 group 1 plan,3,698205.5685288372,False
+lambda 0.5 group 1 plan,4,710982.9217266418,False
+lambda 0.5 group 1 plan,5,736989.8836170201,True
+lambda 0.5 group 1 plan,6,728112.7554701227,False
+lambda 0.5 group 1 plan,7,702689.8527059028,False
+lambda 0.5 group 1 plan,8,734369.6774897121,False
+lambda 0.5 group 1 plan,9,749436.3148939571,False
+lambda 0.5 group 1 plan,10,727499.6405708787,True
+lambda 0.5 group 1 plan,11,735273.0063214776,False
+lambda 0.5 group 1 plan,12,730440.2878947005,False
+lambda 0.5 group 1 plan,13,729474.7062741955,False
+lambda 0.5 group 1 plan,14,720810.9863714136,False
+lambda 0.5 group 1 plan,15,745190.0373892429,True
+lambda 0.5 group 1 plan,16,735948.4531063471,False
+lambda 0.5 group 1 plan,17,702009.1528536782,False
+lambda 0.5 group 1 plan,18,713185.8680310143,False
+lambda 0.5 group 1 plan,19,740154.2203752082,False
+lambda 0.5 group 1 plan,20,761718.2990556405,True
+lambda 0.5 group 1 plan,21,745955.5298162954,False
+lambda 0.5 group 1 plan,22,739701.047981642,False
+lambda 0.5 group 1 plan,23,732385.4681930834,False
+lambda 0.5 group 1 plan,24,715516.3460814604,False
+lambda 0.5 group 1 plan,25,782852.2836565871,True
+lambda 0.5 group 1 plan,26,731248.5626515931,False
+lambda 0.5 group 1 plan,27,689430.5057344312,False
+lambda 0.5 group 1 plan,28,714088.4144968316,False
+lambda 0.5 group 1 plan,29,721684.66543509,False
+lambda 0.5 group 1 plan,30,792767.7885816178,True
+lambda 0.5 group 2 plan,1,702295.2618197555,False
+lambda 0.5 group 2 plan,2,716027.6384305293,False
+lambda 0.5 group 2 plan,3,689434.5712031053,False
+lambda 0.5 group 2 plan,4,702953.0550847524,False
+lambda 0.5 group 2 plan,5,733199.4575037237,True
+lambda 0.5 group 2 plan,6,719885.5451047434,False
+lambda 0.5 group 2 plan,7,694498.3589913705,False
+lambda 0.5 group 2 plan,8,726934.856252581,False
+lambda 0.5 group 2 plan,9,742264.5896470847,False
+lambda 0.5 group 2 plan,10,716071.9449828676,True
+lambda 0.5 group 2 plan,11,728978.2285096503,False
+lambda 0.5 group 2 plan,12,722748.6634725688,False
+lambda 0.5 group 2 plan,13,721411.1899926154,False
+lambda 0.5 group 2 plan,14,712870.4103595453,False
+lambda 0.5 group 2 plan,15,736945.4954633586,True
+lambda 0.5 group 2 plan,16,729378.1572097023,False
+lambda 0.5 group 2 plan,17,692766.4866132701,False
+lambda 0.5 group 2 plan,18,704899.2174878872,False
+lambda 0.5 group 2 plan,19,733155.1426984275,False
+lambda 0.5 group 2 plan,20,754803.3890383701,True
+lambda 0.5 group 2 plan,21,738677.7515999014,False
+lambda 0.5 group 2 plan,22,733118.1314078884,False
+lambda 0.5 group 2 plan,23,724784.9025328842,False
+lambda 0.5 group 2 plan,24,707420.2840531423,False
+lambda 0.5 group 2 plan,25,799497.9675962243,True
+lambda 0.5 group 2 plan,26,723938.1680626071,False
+lambda 0.5 group 2 plan,27,681053.8143859665,False
+lambda 0.5 group 2 plan,28,706226.446826537,False
+lambda 0.5 group 2 plan,29,713520.3344357604,False
+lambda 0.5 group 2 plan,30,779123.9846541563,True
+lambda 0.5 group 3 plan,1,703059.7982103835,False
+lambda 0.5 group 3 plan,2,715969.0657057547,False
+lambda 0.5 group 3 plan,3,690022.1877618356,False
+lambda 0.5 group 3 plan,4,703337.3488261991,False
+lambda 0.5 group 3 plan,5,733134.5576209276,True
+lambda 0.5 group 3 plan,6,720129.6568127049,False
+lambda 0.5 group 3 plan,7,695162.011699248,False
+lambda 0.5 group 3 plan,8,726958.7163621823,False
+lambda 0.5 group 3 plan,9,742041.424183464,False
+lambda 0.5 group 3 plan,10,719006.6998284399,True
+lambda 0.5 group 3 plan,11,728458.7576065544,False
+lambda 0.5 group 3 plan,12,722948.0453761907,False
+lambda 0.5 group 3 plan,13,721521.6763570827,False
+lambda 0.5 group 3 plan,14,713330.5661696985,False
+lambda 0.5 group 3 plan,15,739418.0761326588,True
+lambda 0.5 group 3 plan,16,729096.9174326316,False
+lambda 0.5 group 3 plan,17,693752.7511999118,False
+lambda 0.5 group 3 plan,18,704781.3045698163,False
+lambda 0.5 group 3 plan,19,732891.4662902236,False
+lambda 0.5 group 3 plan,20,754727.4373271175,True
+lambda 0.5 group 3 plan,21,738536.8372257211,False
+lambda 0.5 group 3 plan,22,732650.8151402911,False
+lambda 0.5 group 3 plan,23,724880.7999549195,False
+lambda 0.5 group 3 plan,24,708002.8657578063,False
+lambda 0.5 group 3 plan,25,799075.2193324016,True
+lambda 0.5 group 3 plan,26,723230.7306312866,False
+lambda 0.5 group 3 plan,27,681833.8746715725,False
+lambda 0.5 group 3 plan,28,705706.1796842807,False
+lambda 0.5 group 3 plan,29,713089.3599944381,False
+lambda 0.5 group 3 plan,30,789360.1308038109,True
+lambda 1 group 1 plan,1,722449.4864119088,False
+lambda 1 group 1 plan,2,736004.9174480677,False
+lambda 1 group 1 plan,3,708819.8028234643,False
+lambda 1 group 1 plan,4,723252.1600779536,False
+lambda 1 group 1 plan,5,755859.2121040145,True
+lambda 1 group 1 plan,6,737708.1918446629,False
+lambda 1 group 1 plan,7,712194.8576310943,False
+lambda 1 group 1 plan,8,743656.4251910041,False
+lambda 1 group 1 plan,9,759604.6400907665,False
+lambda 1 group 1 plan,10,730819.3300839673,True
+lambda 1 group 1 plan,11,745197.1973211257,False
+lambda 1 group 1 plan,12,741311.1002337809,False
+lambda 1 group 1 plan,13,740323.4616519256,False
+lambda 1 group 1 plan,14,731838.2477932549,False
+lambda 1 group 1 plan,15,763707.5595593553,True
+lambda 1 group 1 plan,16,745100.8731240511,False
+lambda 1 group 1 plan,17,711587.8713938956,False
+lambda 1 group 1 plan,18,724442.9807510083,False
+lambda 1 group 1 plan,19,750226.379586032,False
+lambda 1 group 1 plan,20,775395.1616031156,True
+lambda 1 group 1 plan,21,753987.175707184,False
+lambda 1 group 1 plan,22,749558.1078969801,False
+lambda 1 group 1 plan,23,742848.2225052117,False
+lambda 1 group 1 plan,24,726259.5685560079,False
+lambda 1 group 1 plan,25,758846.8430687557,True
+lambda 1 group 1 plan,26,742788.216502266,False
+lambda 1 group 1 plan,27,701138.3925419403,False
+lambda 1 group 1 plan,28,724878.3854757084,False
+lambda 1 group 1 plan,29,732200.742014287,False
+lambda 1 group 1 plan,30,780564.9948163896,True
+lambda 1 group 2 plan,1,703059.7982103835,False
+lambda 1 group 2 plan,2,715969.0657057547,False
+lambda 1 group 2 plan,3,690022.1877618356,False
+lambda 1 group 2 plan,4,703337.3488261991,False
+lambda 1 group 2 plan,5,733134.5576209276,True
+lambda 1 group 2 plan,6,720129.6568127049,False
+lambda 1 group 2 plan,7,695162.011699248,False
+lambda 1 group 2 plan,8,726958.7163621823,False
+lambda 1 group 2 plan,9,742041.424183464,False
+lambda 1 group 2 plan,10,719006.6998284399,True
+lambda 1 group 2 plan,11,728458.7576065544,False
+lambda 1 group 2 plan,12,722948.0453761907,False
+lambda 1 group 2 plan,13,721521.6763570827,False
+lambda 1 group 2 plan,14,713330.5661696985,False
+lambda 1 group 2 plan,15,739418.0761326588,True
+lambda 1 group 2 plan,16,729096.9174326316,False
+lambda 1 group 2 plan,17,693752.7511999118,False
+lambda 1 group 2 plan,18,704781.3045698163,False
+lambda 1 group 2 plan,19,732891.4662902236,False
+lambda 1 group 2 plan,20,754727.4373271175,True
+lambda 1 group 2 plan,21,738536.8372257211,False
+lambda 1 group 2 plan,22,732650.8151402911,False
+lambda 1 group 2 plan,23,724880.7999549195,False
+lambda 1 group 2 plan,24,708002.8657578063,False
+lambda 1 group 2 plan,25,799075.2193324016,True
+lambda 1 group 2 plan,26,723230.7306312866,False
+lambda 1 group 2 plan,27,681833.8746715725,False
+lambda 1 group 2 plan,28,705706.1796842807,False
+lambda 1 group 2 plan,29,713089.3599944381,False
+lambda 1 group 2 plan,30,789360.1308038109,True
+lambda 1 group 3 plan,1,705735.8762457531,False
+lambda 1 group 3 plan,2,718816.1804344023,False
+lambda 1 group 3 plan,3,691526.76100107,False
+lambda 1 group 3 plan,4,706183.9772094171,False
+lambda 1 group 3 plan,5,734790.0794309989,True
+lambda 1 group 3 plan,6,722681.2128106479,False
+lambda 1 group 3 plan,7,697666.9847790232,False
+lambda 1 group 3 plan,8,729374.149688226,False
+lambda 1 group 3 plan,9,745004.9950514369,False
+lambda 1 group 3 plan,10,719752.7646895698,True
+lambda 1 group 3 plan,11,730773.9508840403,False
+lambda 1 group 3 plan,12,725981.0201764827,False
+lambda 1 group 3 plan,13,724369.4260476131,False
+lambda 1 group 3 plan,14,715924.5966257948,False
+lambda 1 group 3 plan,15,732200.9282169885,True
+lambda 1 group 3 plan,16,731675.0062807306,False
+lambda 1 group 3 plan,17,696214.9551567954,False
+lambda 1 group 3 plan,18,707710.2426983461,False
+lambda 1 group 3 plan,19,735234.7064812458,False
+lambda 1 group 3 plan,20,756540.7049647568,True
+lambda 1 group 3 plan,21,740342.3098479274,False
+lambda 1 group 3 plan,22,735453.7955178149,False
+lambda 1 group 3 plan,23,727838.1498038727,False
+lambda 1 group 3 plan,24,711142.1203742379,False
+lambda 1 group 3 plan,25,803677.4300886318,True
+lambda 1 group 3 plan,26,726274.6173495562,False
+lambda 1 group 3 plan,27,683740.9404086646,False
+lambda 1 group 3 plan,28,709185.998276379,False
+lambda 1 group 3 plan,29,716491.0792677731,False
+lambda 1 group 3 plan,30,795231.1270945406,True
+lambda 2 group 1 plan,1,718393.6295773087,False
+lambda 2 group 1 plan,2,730548.165454005,False
+lambda 2 group 1 plan,3,704940.0833654711,False
+lambda 2 group 1 plan,4,716985.442628185,False
+lambda 2 group 1 plan,5,749162.1312963597,True
+lambda 2 group 1 plan,6,732692.9676356728,False
+lambda 2 group 1 plan,7,708228.6424694043,False
+lambda 2 group 1 plan,8,740143.2533464306,False
+lambda 2 group 1 plan,9,754951.880090334,False
+lambda 2 group 1 plan,10,735906.5568583634,True
+lambda 2 group 1 plan,11,741917.9609679859,False
+lambda 2 group 1 plan,12,737131.5591860439,False
+lambda 2 group 1 plan,13,735080.095775931,False
+lambda 2 group 1 plan,14,725293.7848170811,False
+lambda 2 group 1 plan,15,754143.1465737429,True
+lambda 2 group 1 plan,16,741065.728877727,False
+lambda 2 group 1 plan,17,709105.1215849755,False
+lambda 2 group 1 plan,18,720448.2570814583,False
+lambda 2 group 1 plan,19,744541.3107809105,False
+lambda 2 group 1 plan,20,773030.1024095989,True
+lambda 2 group 1 plan,21,749310.4418657642,False
+lambda 2 group 1 plan,22,745736.6508305556,False
+lambda 2 group 1 plan,23,738236.8665656366,False
+lambda 2 group 1 plan,24,722150.7798298268,False
+lambda 2 group 1 plan,25,752642.4086046732,True
+lambda 2 group 1 plan,26,736705.0735987577,False
+lambda 2 group 1 plan,27,695608.6188778458,False
+lambda 2 group 1 plan,28,720435.9510965097,False
+lambda 2 group 1 plan,29,727730.8069754201,False
+lambda 2 group 1 plan,30,806964.9389929321,True
+lambda 2 group 2 plan,1,704456.5418083484,False
+lambda 2 group 2 plan,2,717186.6529555514,False
+lambda 2 group 2 plan,3,691415.6226361635,False
+lambda 2 group 2 plan,4,704562.0528391061,False
+lambda 2 group 2 plan,5,733976.6714968961,True
+lambda 2 group 2 plan,6,721209.8630668728,False
+lambda 2 group 2 plan,7,696157.2521358081,False
+lambda 2 group 2 plan,8,727463.5994018031,False
+lambda 2 group 2 plan,9,742242.2888617353,False
+lambda 2 group 2 plan,10,716672.4548009788,True
+lambda 2 group 2 plan,11,728032.037461801,False
+lambda 2 group 2 plan,12,723502.4741280125,False
+lambda 2 group 2 plan,13,722121.6276801003,False
+lambda 2 group 2 plan,14,714122.8992541693,False
+lambda 2 group 2 plan,15,738765.5361132784,True
+lambda 2 group 2 plan,16,728739.5608684426,False
+lambda 2 group 2 plan,17,694983.3924342,False
+lambda 2 group 2 plan,18,706169.2251680264,False
+lambda 2 group 2 plan,19,732181.1824975975,False
+lambda 2 group 2 plan,20,754174.8841560731,True
+lambda 2 group 2 plan,21,738022.7392721149,False
+lambda 2 group 2 plan,22,732910.6716853362,False
+lambda 2 group 2 plan,23,724806.5667794092,False
+lambda 2 group 2 plan,24,708972.2824168464,False
+lambda 2 group 2 plan,25,797179.4519627119,True
+lambda 2 group 2 plan,26,723674.1047170754,False
+lambda 2 group 2 plan,27,683481.1287623105,False
+lambda 2 group 2 plan,28,707304.848290898,False
+lambda 2 group 2 plan,29,714545.1466231473,False
+lambda 2 group 2 plan,30,781497.0768501419,True
+lambda 2 group 3 plan,1,703059.7982103835,False
+lambda 2 group 3 plan,2,715969.0657057547,False
+lambda 2 group 3 plan,3,690022.1877618356,False
+lambda 2 group 3 plan,4,703337.3488261991,False
+lambda 2 group 3 plan,5,733134.5576209276,True
+lambda 2 group 3 plan,6,720129.6568127049,False
+lambda 2 group 3 plan,7,695162.011699248,False
+lambda 2 group 3 plan,8,726958.7163621823,False
+lambda 2 group 3 plan,9,742041.424183464,False
+lambda 2 group 3 plan,10,719006.6998284399,True
+lambda 2 group 3 plan,11,728458.7576065544,False
+lambda 2 group 3 plan,12,722948.0453761907,False
+lambda 2 group 3 plan,13,721521.6763570827,False
+lambda 2 group 3 plan,14,713330.5661696985,False
+lambda 2 group 3 plan,15,739418.0761326588,True
+lambda 2 group 3 plan,16,729096.9174326316,False
+lambda 2 group 3 plan,17,693752.7511999118,False
+lambda 2 group 3 plan,18,704781.3045698163,False
+lambda 2 group 3 plan,19,732891.4662902236,False
+lambda 2 group 3 plan,20,754727.4373271175,True
+lambda 2 group 3 plan,21,738536.8372257211,False
+lambda 2 group 3 plan,22,732650.8151402911,False
+lambda 2 group 3 plan,23,724880.7999549195,False
+lambda 2 group 3 plan,24,708002.8657578063,False
+lambda 2 group 3 plan,25,799075.2193324016,True
+lambda 2 group 3 plan,26,723230.7306312866,False
+lambda 2 group 3 plan,27,681833.8746715725,False
+lambda 2 group 3 plan,28,705706.1796842807,False
+lambda 2 group 3 plan,29,713089.3599944381,False
+lambda 2 group 3 plan,30,789360.1308038109,True

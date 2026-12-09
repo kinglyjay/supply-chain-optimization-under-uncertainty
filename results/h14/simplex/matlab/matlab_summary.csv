@@ -1,0 +1,3 @@
+case,method,status,objective,iterations,seconds,primal_error,dual_error,duality_gap,slackness
+small,MATLAB revised simplex,optimal,64821.6582524425,42,0.1173862,1.13686837721616e-13,8.88178419700125e-16,0,1.9088852054594e-12
+medium,MATLAB revised simplex,optimal,172009.394111526,739,3.0085162,3.41060513164848e-13,2.44249065417534e-15,2.91038304567337e-11,3.16228769946833e-12

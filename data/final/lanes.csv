@@ -1,0 +1,15 @@
+lane_id,origin_node_id,dest_node_id,lane_type,great_circle_miles,road_miles,lead_time_days,cost_per_case,cost_per_trip
+P1-D1,P1,D1,plant_dc,505.17,606.21,1,0.25,1665.52
+P1-D2,P1,D2,plant_dc,922.75,1107.31,2,0.25,2918.26
+P2-D1,P2,D1,plant_dc,1269.69,1523.63,2,0.25,3959.07
+P2-D2,P2,D2,plant_dc,237.84,285.41,1,0.25,863.52
+D1-M1,D1,M1,dc_market,356.82,428.19,1,0.25,1220.47
+D1-M2,D1,M2,dc_market,652.99,783.59,1,0.25,2108.97
+D1-M3,D1,M3,dc_market,884.12,1060.94,2,0.25,2802.35
+D1-M4,D1,M4,dc_market,1013.98,1216.78,2,0.25,3191.95
+D1-M5,D1,M5,dc_market,1461.67,1754.01,2,0.25,4535.02
+D2-M1,D2,M1,dc_market,1354.09,1624.91,2,0.25,4212.28
+D2-M2,D2,M2,dc_market,1503.67,1804.41,2,0.25,4661.02
+D2-M3,D2,M3,dc_market,453.95,544.73,1,0.25,1511.84
+D2-M4,D2,M4,dc_market,646.9,776.28,1,0.25,2090.7
+D2-M5,D2,M5,dc_market,441.15,529.38,1,0.25,1473.45

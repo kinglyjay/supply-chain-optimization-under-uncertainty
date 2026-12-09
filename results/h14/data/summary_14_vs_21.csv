@@ -1,0 +1,13 @@
+Measure,21-day case,14-day case
+Planning days,21.0,14.0
+Total forecast demand (cases),67985.9034,46469.8962
+Mean daily demand (cases),3237.4239714285713,3319.2783000000004
+Forecast error spread at the last day / day 1,1.2500051847857645,1.1685988634949602
+"Opening stock and pipeline, days of mean demand",4.66947184965994,4.5543213716065925
+"Opening stock and pipeline, share of horizon demand",0.22235580236475908,0.32530866940047093
+Line hours available / hours needed (capacity cover),1.6946025624328365,1.6546173276509029
+Ending-stock targets (cases),3885.26,3885.26
+"Ending-stock targets, share of horizon demand",0.05714802342392644,0.08360810584293923
+Scenarios with an outage inside the horizon,6.0,6.0
+Scenario total demand: lowest / forecast,0.9465764972095672,0.9572303929527606
+Scenario total demand: highest / forecast,1.0321007839987018,1.0364587493957

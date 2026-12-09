@@ -1,0 +1,304 @@
+Resource,Constraint,Shadow price
+Storage (CU per case),"storage_limit[M4,3]",18.927175999999996
+Storage (CU per case),"storage_limit[M4,11]",16.6313
+Dock (CU per case),"dock_limit[M5,21]",9.638700000000002
+Ending stock (CU per case),"ending_stock[D1,F1]",11.537124
+Ending stock (CU per case),"ending_stock[D1,F2]",12.14453
+Ending stock (CU per case),"ending_stock[D2,F1]",13.8960455
+Ending stock (CU per case),"ending_stock[D2,F2]",10.079733
+Ending stock (CU per case),"ending_stock[M1,F1]",14.353124000000001
+Ending stock (CU per case),"ending_stock[M1,F2]",10.91153
+Ending stock (CU per case),"ending_stock[M2,F1]",16.3634
+Ending stock (CU per case),"ending_stock[M2,F2]",11.713005999999998
+Ending stock (CU per case),"ending_stock[M3,F1]",15.3713455
+Ending stock (CU per case),"ending_stock[M3,F2]",14.839033
+Ending stock (CU per case),"ending_stock[M4,F1]",13.593145499999999
+Ending stock (CU per case),"ending_stock[M4,F2]",11.443432999999999
+Ending stock (CU per case),"ending_stock[M5,F1]",22.784845500000003
+Ending stock (CU per case),"ending_stock[M5,F2]",19.459733
+Line hours (CU per hour),"capacity[P1,18]",450.0
+Shift time split (CU per hour),"split_time[P1,2]",700.5099658563635
+Shift time split (CU per hour),"split_time[P1,3]",450.0
+Shift time split (CU per hour),"split_time[P1,4]",1210.5385647999533
+Shift time split (CU per hour),"split_time[P1,5]",1429.4226223480316
+Shift time split (CU per hour),"split_time[P1,6]",450.0
+Shift time split (CU per hour),"split_time[P1,8]",450.0
+Shift time split (CU per hour),"split_time[P1,10]",450.0
+Shift time split (CU per hour),"split_time[P1,11]",450.0
+Shift time split (CU per hour),"split_time[P1,12]",450.0
+Shift time split (CU per hour),"split_time[P1,13]",450.0
+Shift time split (CU per hour),"split_time[P1,16]",373.3001138121226
+Shift time split (CU per hour),"split_time[P1,17]",231.1159424519217
+Shift time split (CU per hour),"split_time[P1,19]",450.0
+Shift time split (CU per hour),"split_time[P1,20]",450.0
+Shift time split (CU per hour),"split_time[P2,1]",360.61477116865706
+Shift time split (CU per hour),"split_time[P2,2]",658.224186004558
+Shift time split (CU per hour),"split_time[P2,3]",598.1610985390133
+Shift time split (CU per hour),"split_time[P2,10]",450.0
+Shift time split (CU per hour),"split_time[P2,12]",450.0
+Shift time split (CU per hour),"split_time[P2,14]",152.3905851640991
+Shift time split (CU per hour),"split_time[P2,15]",450.0
+Shift time split (CU per hour),"split_time[P2,16]",450.0
+Shift time split (CU per hour),"split_time[P2,17]",450.0
+Shift time split (CU per hour),"split_time[P2,18]",450.0
+Shift time split (CU per hour),"split_time[P2,19]",445.42363691533205
+Shift time split (CU per hour),"split_time[P2,20]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,1,4]",1210.5385647999533
+Open-shift hours (CU per hour),"staffed_time[P1,1,6]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,1,12]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,1,13]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,1,17]",231.1159424519217
+Open-shift hours (CU per hour),"staffed_time[P1,1,19]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,2,2]",700.5099658563635
+Open-shift hours (CU per hour),"staffed_time[P1,2,3]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,2,17]",231.1159424519217
+Open-shift hours (CU per hour),"staffed_time[P1,2,20]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,2]",700.5099658563635
+Open-shift hours (CU per hour),"staffed_time[P1,3,3]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,4]",1210.5385647999533
+Open-shift hours (CU per hour),"staffed_time[P1,3,5]",1429.4226223480316
+Open-shift hours (CU per hour),"staffed_time[P1,3,6]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,8]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,11]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,12]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,13]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,16]",373.3001138121226
+Open-shift hours (CU per hour),"staffed_time[P1,3,17]",231.1159424519217
+Open-shift hours (CU per hour),"staffed_time[P1,3,19]",450.0
+Open-shift hours (CU per hour),"staffed_time[P1,3,20]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,1,1]",360.61477116865706
+Open-shift hours (CU per hour),"staffed_time[P2,1,2]",658.224186004558
+Open-shift hours (CU per hour),"staffed_time[P2,1,3]",598.1610985390133
+Open-shift hours (CU per hour),"staffed_time[P2,1,10]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,1,12]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,2,1]",360.61477116865706
+Open-shift hours (CU per hour),"staffed_time[P2,2,2]",658.224186004558
+Open-shift hours (CU per hour),"staffed_time[P2,2,17]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,2,18]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,2,19]",445.42363691533205
+Open-shift hours (CU per hour),"staffed_time[P2,2,20]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,1]",360.61477116865706
+Open-shift hours (CU per hour),"staffed_time[P2,3,2]",658.224186004558
+Open-shift hours (CU per hour),"staffed_time[P2,3,3]",598.1610985390133
+Open-shift hours (CU per hour),"staffed_time[P2,3,10]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,12]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,14]",152.3905851640991
+Open-shift hours (CU per hour),"staffed_time[P2,3,16]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,17]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,18]",450.0
+Open-shift hours (CU per hour),"staffed_time[P2,3,19]",445.42363691533205
+Open-shift hours (CU per hour),"staffed_time[P2,3,20]",450.0
+Crew hours (CU per line hour),"labor_hours[P1,1,2]",58.37583048803029
+Crew hours (CU per line hour),"labor_hours[P1,1,3]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,1,5]",119.11855186233596
+Crew hours (CU per line hour),"labor_hours[P1,1,8]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,1,10]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,1,11]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,1,16]",31.108342817676885
+Crew hours (CU per line hour),"labor_hours[P1,1,20]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,4]",100.87821373332943
+Crew hours (CU per line hour),"labor_hours[P1,2,5]",119.11855186233596
+Crew hours (CU per line hour),"labor_hours[P1,2,6]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,8]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,10]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,11]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,12]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,13]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,2,16]",31.108342817676885
+Crew hours (CU per line hour),"labor_hours[P1,2,19]",37.5
+Crew hours (CU per line hour),"labor_hours[P1,3,10]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,1,14]",12.69921543034159
+Crew hours (CU per line hour),"labor_hours[P2,1,15]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,1,16]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,1,17]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,1,18]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,1,19]",37.118636409611
+Crew hours (CU per line hour),"labor_hours[P2,1,20]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,2,3]",49.846758211584444
+Crew hours (CU per line hour),"labor_hours[P2,2,10]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,2,12]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,2,14]",12.69921543034159
+Crew hours (CU per line hour),"labor_hours[P2,2,15]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,2,16]",37.5
+Crew hours (CU per line hour),"labor_hours[P2,3,15]",37.5
+Truck space (CU per case),"truck_capacity[D1-M1,1]",0.7758759999999985
+Truck space (CU per case),"truck_capacity[D1-M1,2]",0.014275999999998845
+Truck space (CU per case),"truck_capacity[D1-M1,4]",4.170876
+Truck space (CU per case),"truck_capacity[D1-M1,5]",2.389576
+Truck space (CU per case),"truck_capacity[D1-M1,6]",3.2887760000000004
+Truck space (CU per case),"truck_capacity[D1-M1,7]",4.187976000000001
+Truck space (CU per case),"truck_capacity[D1-M1,8]",9.806376
+Truck space (CU per case),"truck_capacity[D1-M1,9]",5.986376
+Truck space (CU per case),"truck_capacity[D1-M1,10]",23.778951000000003
+Truck space (CU per case),"truck_capacity[D1-M1,16]",1.7984000000000009
+Truck space (CU per case),"truck_capacity[D1-M1,17]",2.7845000000000013
+Truck space (CU per case),"truck_capacity[D1-M1,20]",3.3276000000000003
+Truck space (CU per case),"truck_capacity[D1-M2,4]",2.8543000000000003
+Truck space (CU per case),"truck_capacity[D1-M2,5]",0.08689999999999998
+Truck space (CU per case),"truck_capacity[D1-M2,8]",5.236699999999999
+Truck space (CU per case),"truck_capacity[D1-M2,10]",16.545775000000003
+Truck space (CU per case),"truck_capacity[D1-M2,12]",1.4131999999999998
+Truck space (CU per case),"truck_capacity[D1-M2,13]",3.4598999999999993
+Truck space (CU per case),"truck_capacity[D1-M2,14]",5.506599999999999
+Truck space (CU per case),"truck_capacity[D1-M2,18]",7.326699999999999
+Truck space (CU per case),"truck_capacity[D1-M2,19]",2.7736759999999983
+Truck space (CU per case),"truck_capacity[D1-M2,20]",5.719575999999998
+Truck space (CU per case),"truck_capacity[D1-M3,1]",20.474175999999993
+Truck space (CU per case),"truck_capacity[D1-M3,2]",20.902475999999993
+Truck space (CU per case),"truck_capacity[D1-M3,3]",29.130399999999995
+Truck space (CU per case),"truck_capacity[D1-M3,4]",3.410475999999999
+Truck space (CU per case),"truck_capacity[D1-M3,5]",0.7993759999999988
+Truck space (CU per case),"truck_capacity[D1-M3,6]",0.8687759999999987
+Truck space (CU per case),"truck_capacity[D1-M3,7]",0.9381759999999986
+Truck space (CU per case),"truck_capacity[D1-M3,8]",3.688075999999997
+Truck space (CU per case),"truck_capacity[D1-M3,9]",1.0769759999999984
+Truck space (CU per case),"truck_capacity[D1-M3,10]",4.8859575
+Truck space (CU per case),"truck_capacity[D1-M3,11]",4.060275999999998
+Truck space (CU per case),"truck_capacity[D1-M3,12]",0.7506214999999994
+Truck space (CU per case),"truck_capacity[D1-M3,13]",0.15406999999999993
+Truck space (CU per case),"truck_capacity[D1-M3,14]",4.762970000000001
+Truck space (CU per case),"truck_capacity[D1-M3,15]",0.5373454999999989
+Truck space (CU per case),"truck_capacity[D1-M3,16]",3.2178455
+Truck space (CU per case),"truck_capacity[D1-M3,17]",4.182945499999999
+Truck space (CU per case),"truck_capacity[D1-M3,18]",1.9507015
+Truck space (CU per case),"truck_capacity[D1-M3,19]",4.117203
+Truck space (CU per case),"truck_capacity[D1-M4,2]",20.010175999999998
+Truck space (CU per case),"truck_capacity[D1-M4,3]",26.870999999999995
+Truck space (CU per case),"truck_capacity[D1-M4,4]",3.410475999999999
+Truck space (CU per case),"truck_capacity[D1-M4,5]",3.482576
+Truck space (CU per case),"truck_capacity[D1-M4,6]",0.8687759999999987
+Truck space (CU per case),"truck_capacity[D1-M4,7]",3.6213759999999997
+Truck space (CU per case),"truck_capacity[D1-M4,8]",3.688075999999997
+Truck space (CU per case),"truck_capacity[D1-M4,9]",1.0769759999999984
+Truck space (CU per case),"truck_capacity[D1-M4,10]",37.354251000000005
+Truck space (CU per case),"truck_capacity[D1-M4,11]",37.426351000000004
+Truck space (CU per case),"truck_capacity[D1-M4,12]",0.7506214999999994
+Truck space (CU per case),"truck_capacity[D1-M4,13]",0.15406999999999993
+Truck space (CU per case),"truck_capacity[D1-M4,14]",4.40677
+Truck space (CU per case),"truck_capacity[D1-M4,15]",0.5373454999999989
+Truck space (CU per case),"truck_capacity[D1-M4,16]",7.4908455
+Truck space (CU per case),"truck_capacity[D1-M4,17]",4.182945499999999
+Truck space (CU per case),"truck_capacity[D1-M4,18]",9.235501499999998
+Truck space (CU per case),"truck_capacity[D1-M4,19]",1.0778029999999994
+Truck space (CU per case),"truck_capacity[D1-M5,1]",1.3542759999999987
+Truck space (CU per case),"truck_capacity[D1-M5,3]",0.0693999999999999
+Truck space (CU per case),"truck_capacity[D1-M5,4]",4.471276
+Truck space (CU per case),"truck_capacity[D1-M5,5]",2.9209759999999996
+Truck space (CU per case),"truck_capacity[D1-M5,6]",4.051176
+Truck space (CU per case),"truck_capacity[D1-M5,7]",0.9381759999999986
+Truck space (CU per case),"truck_capacity[D1-M5,8]",4.748875999999997
+Truck space (CU per case),"truck_capacity[D1-M5,9]",3.1985759999999956
+Truck space (CU per case),"truck_capacity[D1-M5,10]",4.588103
+Truck space (CU per case),"truck_capacity[D1-M5,11]",4.3770215
+Truck space (CU per case),"truck_capacity[D1-M5,12]",8.203021499999998
+Truck space (CU per case),"truck_capacity[D1-M5,13]",0.15406999999999993
+Truck space (CU per case),"truck_capacity[D1-M5,15]",1.5981454999999993
+Truck space (CU per case),"truck_capacity[D1-M5,16]",5.339445500000001
+Truck space (CU per case),"truck_capacity[D1-M5,17]",7.118745500000001
+Truck space (CU per case),"truck_capacity[D1-M5,18]",10.5286015
+Truck space (CU per case),"truck_capacity[D1-M5,19]",1.0778029999999994
+Truck space (CU per case),"truck_capacity[D2-M1,1]",6.6483
+Truck space (CU per case),"truck_capacity[D2-M1,2]",4.2783999999999995
+Truck space (CU per case),"truck_capacity[D2-M1,3]",6.269100000000001
+Truck space (CU per case),"truck_capacity[D2-M1,4]",4.7874
+Truck space (CU per case),"truck_capacity[D2-M1,5]",9.9479
+Truck space (CU per case),"truck_capacity[D2-M1,6]",6.388800000000002
+Truck space (CU per case),"truck_capacity[D2-M1,7]",8.579700000000003
+Truck space (CU per case),"truck_capacity[D2-M1,8]",8.048400000000003
+Truck space (CU per case),"truck_capacity[D2-M1,9]",9.874424000000001
+Truck space (CU per case),"truck_capacity[D2-M1,10]",1.963324000000001
+Truck space (CU per case),"truck_capacity[D2-M1,12]",2.9849300000000003
+Truck space (CU per case),"truck_capacity[D2-M1,13]",1.4154300000000002
+Truck space (CU per case),"truck_capacity[D2-M1,14]",2.2452300000000003
+Truck space (CU per case),"truck_capacity[D2-M1,15]",5.960597
+Truck space (CU per case),"truck_capacity[D2-M1,16]",6.7903970000000005
+Truck space (CU per case),"truck_capacity[D2-M1,19]",2.8909970000000005
+Truck space (CU per case),"truck_capacity[D2-M2,1]",5.490724000000001
+Truck space (CU per case),"truck_capacity[D2-M2,2]",2.7391240000000003
+Truck space (CU per case),"truck_capacity[D2-M2,3]",4.348124000000001
+Truck space (CU per case),"truck_capacity[D2-M2,4]",2.484724
+Truck space (CU per case),"truck_capacity[D2-M2,5]",6.659124000000001
+Truck space (CU per case),"truck_capacity[D2-M2,6]",2.113924000000001
+Truck space (CU per case),"truck_capacity[D2-M2,7]",4.0100240000000005
+Truck space (CU per case),"truck_capacity[D2-M2,8]",1.963324000000001
+Truck space (CU per case),"truck_capacity[D2-M2,9]",3.506348000000002
+Truck space (CU per case),"truck_capacity[D2-M2,10]",1.963324000000001
+Truck space (CU per case),"truck_capacity[D2-M2,11]",1.0056969999999996
+Truck space (CU per case),"truck_capacity[D2-M2,12]",5.81133
+Truck space (CU per case),"truck_capacity[D2-M2,13]",5.65503
+Truck space (CU per case),"truck_capacity[D2-M2,14]",4.02653
+Truck space (CU per case),"truck_capacity[D2-M2,15]",4.162196999999999
+Truck space (CU per case),"truck_capacity[D2-M2,16]",4.005896999999999
+Truck space (CU per case),"truck_capacity[D2-M2,17]",3.8495969999999993
+Truck space (CU per case),"truck_capacity[D2-M2,18]",0.2535729999999994
+Truck space (CU per case),"truck_capacity[D2-M2,19]",4.968954499999999
+Truck space (CU per case),"truck_capacity[D2-M3,1]",20.906399999999994
+Truck space (CU per case),"truck_capacity[D2-M3,2]",22.98219999999999
+Truck space (CU per case),"truck_capacity[D2-M3,3]",26.021599999999996
+Truck space (CU per case),"truck_capacity[D2-M3,4]",29.060999999999993
+Truck space (CU per case),"truck_capacity[D2-M3,11]",0.2978544999999997
+Truck space (CU per case),"truck_capacity[D2-M3,15]",5.9249670000000005
+Truck space (CU per case),"truck_capacity[D2-M3,20]",3.0394000000000005
+Truck space (CU per case),"truck_capacity[D2-M4,2]",2.5080240000000007
+Truck space (CU per case),"truck_capacity[D2-M4,3]",24.118399999999998
+Truck space (CU per case),"truck_capacity[D2-M4,4]",26.801599999999993
+Truck space (CU per case),"truck_capacity[D2-M4,6]",4.9471
+Truck space (CU per case),"truck_capacity[D2-M4,8]",4.273000000000001
+Truck space (CU per case),"truck_capacity[D2-M4,11]",32.766148
+Truck space (CU per case),"truck_capacity[D2-M4,12]",40.411281
+Truck space (CU per case),"truck_capacity[D2-M4,15]",5.568766999999999
+Truck space (CU per case),"truck_capacity[D2-M4,17]",4.273
+Truck space (CU per case),"truck_capacity[D2-M4,19]",7.284799999999999
+Truck space (CU per case),"truck_capacity[D2-M5,1]",29.807199999999998
+Truck space (CU per case),"truck_capacity[D2-M5,3]",1.0608000000000004
+Truck space (CU per case),"truck_capacity[D2-M5,5]",1.0608000000000004
+Truck space (CU per case),"truck_capacity[D2-M5,6]",5.560900000000001
+Truck space (CU per case),"truck_capacity[D2-M5,7]",3.1824000000000012
+Truck space (CU per case),"truck_capacity[D2-M5,9]",1.0608000000000004
+Truck space (CU per case),"truck_capacity[D2-M5,10]",2.1215999999999973
+Truck space (CU per case),"truck_capacity[D2-M5,13]",7.452399999999999
+Truck space (CU per case),"truck_capacity[D2-M5,16]",1.0608000000000004
+Truck space (CU per case),"truck_capacity[D2-M5,17]",2.121600000000001
+Truck space (CU per case),"truck_capacity[D2-M5,18]",2.935800000000002
+Truck space (CU per case),"truck_capacity[D2-M5,19]",8.577900000000001
+Truck space (CU per case),"truck_capacity[P1-D1,1]",5.119124000000001
+Truck space (CU per case),"truck_capacity[P1-D1,3]",0.6507000000000005
+Truck space (CU per case),"truck_capacity[P1-D1,9]",0.6507000000000005
+Truck space (CU per case),"truck_capacity[P1-D1,14]",2.6805000000000003
+Truck space (CU per case),"truck_capacity[P1-D1,18]",0.8992000000000004
+Truck space (CU per case),"truck_capacity[P1-D2,2]",0.0693999999999999
+Truck space (CU per case),"truck_capacity[P1-D2,3]",0.1387999999999998
+Truck space (CU per case),"truck_capacity[P1-D2,4]",0.7993759999999988
+Truck space (CU per case),"truck_capacity[P1-D2,5]",0.8687759999999987
+Truck space (CU per case),"truck_capacity[P1-D2,6]",0.9381759999999986
+Truck space (CU per case),"truck_capacity[P1-D2,7]",1.0075759999999985
+Truck space (CU per case),"truck_capacity[P1-D2,8]",1.0769760000000002
+Truck space (CU per case),"truck_capacity[P1-D2,9]",4.591321499999999
+Truck space (CU per case),"truck_capacity[P1-D2,10]",4.3770215
+Truck space (CU per case),"truck_capacity[P1-D2,11]",0.7506214999999994
+Truck space (CU per case),"truck_capacity[P1-D2,12]",0.15406999999999993
+Truck space (CU per case),"truck_capacity[P1-D2,14]",3.2178455
+Truck space (CU per case),"truck_capacity[P1-D2,15]",3.2178455
+Truck space (CU per case),"truck_capacity[P1-D2,16]",4.182945499999999
+Truck space (CU per case),"truck_capacity[P1-D2,17]",1.9507015
+Truck space (CU per case),"truck_capacity[P1-D2,18]",1.9770029999999998
+Truck space (CU per case),"truck_capacity[P1-D2,19]",2.0464029999999998
+Truck space (CU per case),"truck_capacity[P2-D1,1]",4.2783999999999995
+Truck space (CU per case),"truck_capacity[P2-D1,3]",3.7460240000000002
+Truck space (CU per case),"truck_capacity[P2-D1,4]",7.333224
+Truck space (CU per case),"truck_capacity[P2-D1,5]",2.200824000000001
+Truck space (CU per case),"truck_capacity[P2-D1,7]",1.963324000000001
+Truck space (CU per case),"truck_capacity[P2-D1,9]",1.963324000000001
+Truck space (CU per case),"truck_capacity[P2-D1,11]",2.9849300000000003
+Truck space (CU per case),"truck_capacity[P2-D1,12]",1.4154300000000002
+Truck space (CU per case),"truck_capacity[P2-D1,13]",3.35243
+Truck space (CU per case),"truck_capacity[P2-D1,14]",4.836296999999999
+Truck space (CU per case),"truck_capacity[P2-D1,15]",4.005896999999999
+Truck space (CU per case),"truck_capacity[P2-D1,17]",0.4916970000000003
+Truck space (CU per case),"truck_capacity[P2-D1,18]",1.0925969999999996
+Truck space (CU per case),"truck_capacity[P2-D1,19]",0.34909699999999955
+Truck space (CU per case),"truck_capacity[P2-D2,3]",1.3481999999999994
+Truck space (CU per case),"truck_capacity[P2-D2,4]",0.6740999999999993
+Truck space (CU per case),"truck_capacity[P2-D2,8]",0.5036759999999987
+Truck space (CU per case),"truck_capacity[P2-D2,14]",0.6741000000000001
+Truck space (CU per case),"truck_capacity[P2-D2,17]",3.011799999999999

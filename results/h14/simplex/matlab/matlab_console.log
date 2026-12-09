@@ -1,0 +1,7 @@
+      case               method              status      objective     iterations    seconds    primal_error    dual_error    duality_gap    slackness 
+    ________    ________________________    _________    __________    __________    _______    ____________    __________    ___________    __________
+
+    "small"     "MATLAB revised simplex"    "optimal"         64822        42        0.11739     1.1369e-13     8.8818e-16             0     1.9089e-12
+    "medium"    "MATLAB revised simplex"    "optimal"    1.7201e+05       739         3.0085     3.4106e-13     2.4425e-15    2.9104e-11     3.1623e-12
+
+

@@ -1,0 +1,44 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_simplex.py
+EXIT CODE: 0
+SECONDS: 105.9
+
+                                 Example Hand answer Revised simplex Match
+          E1 lead times force a shortage      1120.0          1120.0   Yes
+  E2 stock waits at the cheaper location       130.0           130.0   Yes
+ E3a no fill-rate target: lose all sales        10.0            10.0   Yes
+              E3b fill-rate target binds        50.0            50.0   Yes
+   E4 opening pipeline and opening stock         8.0             8.0   Yes
+E5 empty pipeline makes day 1 impossible  infeasible      infeasible   Yes
+E6 in-transit stock pays no holding cost        15.0            15.0   Yes
+           E7 ending stock must be built        30.0            30.0   Yes
+    E8 opening market stock serves day 1         2.0             2.0   Yes
+  E9 overtime is cheaper than lost sales       115.0           115.0   Yes
+   E10 a dock limit caps what can arrive       436.0           436.0   Yes
+small: 95 rows, 62 variables
+medium: 355 rows, 392 variables
+full: 1027 rows, 1260 variables
+MATLAB:   case                 method  status     objective  iterations  seconds
+ small MATLAB revised simplex optimal  65005.615527          42 0.108653
+medium MATLAB revised simplex optimal 172009.394112         739 2.696374
+Solving small with revised simplex...
+Solving medium with revised simplex...
+Solving full with revised simplex...
+  Case                                 Solver  Status     Objective  Iterations  Median seconds
+ small Revised simplex (Python, from scratch) optimal  65005.615527        43.0        0.018591
+ small                          HiGHS simplex optimal  65005.615527         NaN        0.013988
+ small                   HiGHS interior point optimal  65005.615527         NaN        0.013932
+ small                 MATLAB revised simplex optimal  65005.615527        42.0        0.108653
+medium Revised simplex (Python, from scratch) optimal 172009.394112       269.0        1.469325
+medium                          HiGHS simplex optimal 172009.394112         NaN        0.041905
+medium                   HiGHS interior point optimal 172009.394112         NaN        0.050247
+medium                 MATLAB revised simplex optimal 172009.394112       739.0        2.696374
+  full Revised simplex (Python, from scratch) optimal 534614.331395       779.0       68.628776
+  full                          HiGHS simplex optimal 534614.331395         NaN        0.121752
+  full                   HiGHS interior point optimal 534614.331395         NaN        0.144486
+  Case              Reference  Objective difference  Largest variable difference  Variables that differ  Reference is feasible and same cost
+ small          HiGHS simplex          0.000000e+00                 2.273737e-12                      0                                 True
+ small MATLAB revised simplex          5.093170e-11                 2.160050e-12                      0                                 True
+medium          HiGHS simplex          0.000000e+00                 1.364242e-12                      0                                 True
+medium MATLAB revised simplex          4.365575e-10                 4.092726e-12                      0                                 True
+  full          HiGHS simplex          0.000000e+00                 3.240075e-12                      0                                 True
+

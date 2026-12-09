@@ -1,0 +1,2 @@
+fleet_id,truck_capacity_cases,fleet_size_trucks,max_extra_trucks_per_day,premium_cost_per_truck_day
+FLEET1,1000,18,3,600.0

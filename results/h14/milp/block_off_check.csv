@@ -1,0 +1,3 @@
+Case,LP objective,MILP objective,Difference,Allowed,Match
+4a with zero setup cost,361447.15176824125,361447.15176824125,0.0,3.614471517682413,Yes
+4b with zero changeover cost and time,361447.15176824125,361447.15176824125,0.0,3.614471517682413,Yes

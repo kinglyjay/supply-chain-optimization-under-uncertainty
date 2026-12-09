@@ -1,0 +1,11 @@
+Case,Description,Total cost,Change from base %,Production,Holding,Transport,Shortage,Overtime
+base,Agreed base case,534614.33,0.0,275235.57,33333.9,226044.86,0.0,0.0
+no_truck_cost,Base without truck cost per case,318348.27,-40.45,262740.89,23739.84,31867.54,0.0,0.0
+no_ending_stock,Base without the ending-stock rule,489590.68,-8.42,256978.01,19013.8,213598.87,0.0,0.0
+no_overtime,Base without overtime,534614.33,0.0,275235.57,33333.9,226044.86,0.0,0.0
+no_dock,Base without dock limits,533756.37,-0.16,275251.61,32548.82,225955.93,0.0,0.0
+tight_c150,Base at C = 1.5,537624.18,0.56,275070.75,35649.66,226845.77,0.0,58.0
+loose_c200,Base at C = 2.0,533981.07,-0.12,275498.85,33635.0,224847.22,0.0,0.0
+realistic_costs,Base with the realistic-cost preset,488711.03,-8.59,275522.92,526.42,212661.69,0.0,0.0
+cost_share_70,Base with unit costs at 70% of price,1669606.5,212.3,1407458.83,32668.17,229479.5,0.0,0.0
+task2_literal,"Earlier version: Task 2 as written, with an opening pipeline",289562.18,-45.84,244884.67,14524.92,30152.6,0.0,0.0

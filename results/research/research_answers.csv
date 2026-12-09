@@ -1,0 +1,52 @@
+Question,Case,Measure,Value,Share
+Q1 integration vs siloed,normal,Saving of rolling integrated plan over siloed rules,839948.0115627686,0.5220891946227687
+Q1 integration vs siloed,normal,Saving of one-shot integrated plan over siloed rules,791436.5894539763,0.49193579351921496
+Q1 integration vs siloed,high,Saving of rolling integrated plan over siloed rules,802254.7206693165,0.48172703698995517
+Q1 integration vs siloed,high,Saving of one-shot integrated plan over siloed rules,297690.0588566852,0.17875289019770935
+Q1 integration vs siloed,low,Saving of rolling integrated plan over siloed rules,940106.4797492925,0.582882070988568
+Q1 integration vs siloed,low,Saving of one-shot integrated plan over siloed rules,537248.1081139739,0.333103001242662
+Q1 integration vs siloed,outage,Saving of rolling integrated plan over siloed rules,784898.7994946226,0.5048048156990494
+Q1 integration vs siloed,outage,Saving of one-shot integrated plan over siloed rules,501391.84412468923,0.32246834576551586
+Q1 integration vs siloed,combined,Saving of rolling integrated plan over siloed rules,756425.1063419534,0.4563515603081614
+Q1 integration vs siloed,combined,Saving of one-shot integrated plan over siloed rules,108866.46189851919,0.06567917872646471
+Q2 value of stochastic planning,Task 7 run 1,EEV,723536.1956766238,
+Q2 value of stochastic planning,Task 7 run 1,SP,723536.1956766237,
+Q2 value of stochastic planning,Task 7 run 1,WS,713841.0103585718,
+Q2 value of stochastic planning,Task 7 run 1,VSS high,16507.95861029136,
+Q2 value of stochastic planning,Task 7 run 1,EVPI,9695.185318051954,
+Q2 value of stochastic planning,Task 7 run 1,EVPI high,16507.958610291244,
+Q2 value of stochastic planning,Task 7 run 1,EEV whole trucks,775962.4168967159,
+Q3 cost vs CVaR,lambda 0,Average cost / CVaR95,722962.7815140318,792706.6399488683
+Q3 cost vs CVaR,lambda 0.25,Average cost / CVaR95,722962.7815140318,792706.6399488683
+Q3 cost vs CVaR,lambda 0.5,Average cost / CVaR95,722962.7815140318,792706.6399488683
+Q3 cost vs CVaR,lambda 1,Average cost / CVaR95,723684.3279041644,791951.9935918552
+Q3 cost vs CVaR,lambda 2,Average cost / CVaR95,739085.6835269718,778841.7170786316
+Q4 rolling horizon,normal,Cost: one-shot minus rolling (positive = rolling cheaper),48511.42210879235,0.059349587550002234
+Q4 rolling horizon,normal,Fill rate: rolling minus one-shot (percentage points),0.5526756195534555,
+Q4 rolling horizon,high,Cost: one-shot minus rolling (positive = rolling cheaper),504564.6618126313,0.36891958970203825
+Q4 rolling horizon,high,Fill rate: rolling minus one-shot (percentage points),8.86863356680816,
+Q4 rolling horizon,low,Cost: one-shot minus rolling (positive = rolling cheaper),402858.3716353186,0.3745392020226986
+Q4 rolling horizon,low,Fill rate: rolling minus one-shot (percentage points),0.0,
+Q4 rolling horizon,outage,Cost: one-shot minus rolling (positive = rolling cheaper),283506.9553699334,0.2691187471374282
+Q4 rolling horizon,outage,Fill rate: rolling minus one-shot (percentage points),5.605313836901882,
+Q4 rolling horizon,combined,Cost: one-shot minus rolling (positive = rolling cheaper),647558.6444434342,0.41813515516991984
+Q4 rolling horizon,combined,Fill rate: rolling minus one-shot (percentage points),14.968240460202809,
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Crew hours (CU per line hour),119.11855186233596,33.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Dock (CU per case),9.638700000000002,1.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Ending stock (CU per case),22.784845500000003,14.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Line hours (CU per hour),450.0,1.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Open-shift hours (CU per hour),1429.4226223480316,45.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Shift time split (CU per hour),1429.4226223480316,26.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Storage (CU per case),18.927175999999996,2.0
+Q5 shadow prices,"integrated model, Task 6 plan fixed",Truck space (CU per case),40.411281,181.0
+Q6 solve time and gap,"Layer 5: Workforce block, per-case trucks (Stage A)",seconds (HiGHS),587.9901240000036,0.0025084262957048
+Q6 solve time and gap,"Layer 5: Plan first, truck afterwards (Stage B)",seconds (HiGHS),1008.1938358999324,0.0156802215775526
+Q6 solve time and gap,"Layer 5: 4b plan, then workers and trucks",seconds (HiGHS),802.7772920000134,0.012757068762448
+Q6 solve time and gap,Layer 5: Integrated model (Stage C),seconds (HiGHS),1008.619470900041,0.0720773490909503
+Q6 solve time and gap,"Layer 5: Truck block, no workforce",seconds (HiGHS),408.9492155999178,0.028724393098228
+Q6 solve time and gap,Stochastic: EV problem,seconds (cplex),1813.5,0.0092049469437754
+Q6 solve time and gap,"Stochastic: stochastic program, 5 scenarios",seconds (cplex),1802.7,0.0301824683557684
+Q6 solve time and gap,"Stochastic: stochastic program, 30 scenarios",seconds (cplex),1804.0,0.3543862075384837
+Q6 solve time and gap,"Layer 5, 7-day horizon",seconds (cplex),8.9,0.0009999456747622
+Q6 solve time and gap,"Layer 5, 14-day horizon",seconds (cplex),604.3,0.0155251857960591
+Q6 solve time and gap,"Layer 5, 21-day horizon",seconds (cplex),602.9,0.0243021270666041

@@ -1,0 +1,2 @@
+case,expected,status
+No market stock and an empty pipeline,infeasible,infeasible

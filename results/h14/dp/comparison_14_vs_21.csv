@@ -1,0 +1,3 @@
+Days,Deterministic DP,Deterministic MILP,Orders,Stochastic DP policy,Fixed mean-demand plan,Fixed plan costs more by (as in dynamic_programming.md),s range,S range,Median S - s,"Days with (s, S) structure"
+21,200134.37399999995,200134.374,19,211096.73259144017,224181.7640005016,0.061985949514369754,"1,110-1,810","1,230-1,970",130.0,21 of 21
+14,135614.12600000002,135614.126,12,143209.5801363198,150021.06672120313,0.04756306511337827,"1,110-1,770","1,250-1,880",135.0,14 of 14

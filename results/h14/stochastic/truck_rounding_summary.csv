@@ -1,0 +1,4 @@
+Problem,Simple rounding: expected cost added,Scenarios within the premium limit after rounding,Scenarios,Expected extra trips (continuous)
+EEV,127764.19737732352,0,30,9.38664486749523
+SP,133177.09285222672,0,30,9.529774384184446
+WS,138411.814308515,0,30,9.754674473935053

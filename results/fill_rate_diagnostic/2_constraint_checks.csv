@@ -1,0 +1,41 @@
+Market,Check,Obtained,Expected,Passed
+M1,"Row sums exactly this market's lost sales, both families, all 21 days",42 terms,42 terms,True
+M1,Every coefficient in the row is 1,1 to 1,1,True
+M1,Right-hand side = (1 - 0.95) x total demand,709.0764,709.0764,True
+M1,"Row is an upper limit, with no lower limit","has upper True, has lower False","True, False",True
+M1,Demand in the solution table equals the data's forecast,"14,181.5271","14,181.5271",True
+M1,Supplied + lost = demand. Supplied = opening + arrivals - ending stock,"14,181.5271 + 0.0000 = 14,181.5271","14,181.5271",True
+M1,Fill rate agrees: supplied / demand = 1 - lost / demand,1.00000000,1.00000000,True
+M1,The row's value equals the table's lost sales,0.000000,0.000000,True
+M2,"Row sums exactly this market's lost sales, both families, all 21 days",42 terms,42 terms,True
+M2,Every coefficient in the row is 1,1 to 1,1,True
+M2,Right-hand side = (1 - 0.95) x total demand,702.7352,702.7352,True
+M2,"Row is an upper limit, with no lower limit","has upper True, has lower False","True, False",True
+M2,Demand in the solution table equals the data's forecast,"14,054.7044","14,054.7044",True
+M2,Supplied + lost = demand. Supplied = opening + arrivals - ending stock,"14,054.7044 + 0.0000 = 14,054.7044","14,054.7044",True
+M2,Fill rate agrees: supplied / demand = 1 - lost / demand,1.00000000,1.00000000,True
+M2,The row's value equals the table's lost sales,0.000000,0.000000,True
+M3,"Row sums exactly this market's lost sales, both families, all 21 days",42 terms,42 terms,True
+M3,Every coefficient in the row is 1,1 to 1,1,True
+M3,Right-hand side = (1 - 0.95) x total demand,584.9213,584.9213,True
+M3,"Row is an upper limit, with no lower limit","has upper True, has lower False","True, False",True
+M3,Demand in the solution table equals the data's forecast,"11,698.4266","11,698.4266",True
+M3,Supplied + lost = demand. Supplied = opening + arrivals - ending stock,"11,698.4266 + 0.0000 = 11,698.4266","11,698.4266",True
+M3,Fill rate agrees: supplied / demand = 1 - lost / demand,1.00000000,1.00000000,True
+M3,The row's value equals the table's lost sales,0.000000,0.000000,True
+M4,"Row sums exactly this market's lost sales, both families, all 21 days",42 terms,42 terms,True
+M4,Every coefficient in the row is 1,1 to 1,1,True
+M4,Right-hand side = (1 - 0.95) x total demand,306.5463,306.5463,True
+M4,"Row is an upper limit, with no lower limit","has upper True, has lower False","True, False",True
+M4,Demand in the solution table equals the data's forecast,"6,130.9251","6,130.9251",True
+M4,Supplied + lost = demand. Supplied = opening + arrivals - ending stock,"6,130.9251 + 0.0000 = 6,130.9251","6,130.9251",True
+M4,Fill rate agrees: supplied / demand = 1 - lost / demand,1.00000000,1.00000000,True
+M4,The row's value equals the table's lost sales,0.000000,0.000000,True
+M5,"Row sums exactly this market's lost sales, both families, all 21 days",42 terms,42 terms,True
+M5,Every coefficient in the row is 1,1 to 1,1,True
+M5,Right-hand side = (1 - 0.95) x total demand,"1,096.0160","1,096.0160",True
+M5,"Row is an upper limit, with no lower limit","has upper True, has lower False","True, False",True
+M5,Demand in the solution table equals the data's forecast,"21,920.3202","21,920.3202",True
+M5,Supplied + lost = demand. Supplied = opening + arrivals - ending stock,"21,920.3202 + 0.0000 = 21,920.3202","21,920.3202",True
+M5,Fill rate agrees: supplied / demand = 1 - lost / demand,1.00000000,1.00000000,True
+M5,The row's value equals the table's lost sales,0.000000,0.000000,True

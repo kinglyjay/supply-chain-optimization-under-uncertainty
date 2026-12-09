@@ -1,0 +1,252 @@
+case,group,check,passed,detail
+base,Solver,solver proved optimality,True,optimal
+base,Non-negativity,production are not negative,True,lowest 0.00e+00
+base,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+base,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+base,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+base,Non-negativity,overtime is not negative,True,
+base,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+base,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+base,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+base,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+base,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+base,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+base,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+base,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+base,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+base,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+base,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+base,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+base,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+base,Transportation timing,no shipment is dated outside the horizon,True,
+base,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+base,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+base,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+base,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+base,Objective,objective matches a recalculation from the tables,True,"solver 534,614.3314, recalculated 534,614.3314"
+base,Objective,interior-point solve gives the same objective,True,"simplex 534,614.3314, interior point 534,614.3314"
+no_truck_cost,Solver,solver proved optimality,True,optimal
+no_truck_cost,Non-negativity,production are not negative,True,lowest 0.00e+00
+no_truck_cost,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+no_truck_cost,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+no_truck_cost,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+no_truck_cost,Non-negativity,overtime is not negative,True,
+no_truck_cost,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+no_truck_cost,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+no_truck_cost,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+no_truck_cost,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+no_truck_cost,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+no_truck_cost,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+no_truck_cost,Capacity,plant storage is within capacity every day,True,largest excess -4411.82 cases
+no_truck_cost,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+no_truck_cost,Capacity,market storage is within capacity every day,True,largest excess -281.61 cases
+no_truck_cost,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+no_truck_cost,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+no_truck_cost,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+no_truck_cost,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+no_truck_cost,Transportation timing,no shipment is dated outside the horizon,True,
+no_truck_cost,Transportation timing,cases in transit are never negative,True,lowest -4.55e-13
+no_truck_cost,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+no_truck_cost,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+no_truck_cost,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+no_truck_cost,Objective,objective matches a recalculation from the tables,True,"solver 318,348.2684, recalculated 318,348.2684"
+no_truck_cost,Objective,interior-point solve gives the same objective,True,"simplex 318,348.2684, interior point 318,348.2684"
+no_ending_stock,Solver,solver proved optimality,True,optimal
+no_ending_stock,Non-negativity,production are not negative,True,lowest 0.00e+00
+no_ending_stock,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+no_ending_stock,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+no_ending_stock,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+no_ending_stock,Non-negativity,overtime is not negative,True,
+no_ending_stock,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+no_ending_stock,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 67,985.90, sold 67,985.90, ending stock 0.00, gap 1.46e-11"
+no_ending_stock,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 5.68e-14 cases
+no_ending_stock,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+no_ending_stock,Capacity,line hours are within capacity every day,True,largest excess -1.50e+00 hours
+no_ending_stock,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+no_ending_stock,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+no_ending_stock,Capacity,DC storage is within capacity every day,True,largest excess -8663.32 cases
+no_ending_stock,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+no_ending_stock,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+no_ending_stock,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+no_ending_stock,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+no_ending_stock,Transportation timing,no shipment is dated outside the horizon,True,
+no_ending_stock,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+no_ending_stock,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+no_ending_stock,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+no_ending_stock,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+no_ending_stock,Objective,objective matches a recalculation from the tables,True,"solver 489,590.6835, recalculated 489,590.6835"
+no_ending_stock,Objective,interior-point solve gives the same objective,True,"simplex 489,590.6835, interior point 489,590.6835"
+no_overtime,Solver,solver proved optimality,True,optimal
+no_overtime,Non-negativity,production are not negative,True,lowest 0.00e+00
+no_overtime,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+no_overtime,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+no_overtime,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+no_overtime,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+no_overtime,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+no_overtime,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+no_overtime,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+no_overtime,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+no_overtime,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+no_overtime,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+no_overtime,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+no_overtime,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+no_overtime,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+no_overtime,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+no_overtime,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+no_overtime,Transportation timing,no shipment is dated outside the horizon,True,
+no_overtime,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+no_overtime,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+no_overtime,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+no_overtime,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+no_overtime,Objective,objective matches a recalculation from the tables,True,"solver 534,614.3314, recalculated 534,614.3314"
+no_overtime,Objective,interior-point solve gives the same objective,True,"simplex 534,614.3314, interior point 534,614.3314"
+no_dock,Solver,solver proved optimality,True,optimal
+no_dock,Non-negativity,production are not negative,True,lowest 0.00e+00
+no_dock,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+no_dock,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+no_dock,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+no_dock,Non-negativity,overtime is not negative,True,
+no_dock,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+no_dock,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+no_dock,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+no_dock,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+no_dock,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+no_dock,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+no_dock,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+no_dock,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+no_dock,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+no_dock,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+no_dock,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+no_dock,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+no_dock,Transportation timing,no shipment is dated outside the horizon,True,
+no_dock,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+no_dock,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+no_dock,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+no_dock,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+no_dock,Objective,objective matches a recalculation from the tables,True,"solver 533,756.3651, recalculated 533,756.3651"
+no_dock,Objective,interior-point solve gives the same objective,True,"simplex 533,756.3651, interior point 533,756.3651"
+tight_c150,Solver,solver proved optimality,True,optimal
+tight_c150,Non-negativity,production are not negative,True,lowest 0.00e+00
+tight_c150,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+tight_c150,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+tight_c150,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+tight_c150,Non-negativity,overtime is not negative,True,
+tight_c150,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+tight_c150,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+tight_c150,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+tight_c150,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+tight_c150,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+tight_c150,Capacity,overtime is within its cap,True,largest excess -3.87e+00 hours
+tight_c150,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+tight_c150,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+tight_c150,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+tight_c150,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+tight_c150,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+tight_c150,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+tight_c150,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+tight_c150,Transportation timing,no shipment is dated outside the horizon,True,
+tight_c150,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+tight_c150,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+tight_c150,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+tight_c150,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+tight_c150,Objective,objective matches a recalculation from the tables,True,"solver 537,624.1834, recalculated 537,624.1834"
+tight_c150,Objective,interior-point solve gives the same objective,True,"simplex 537,624.1834, interior point 537,624.1834"
+loose_c200,Solver,solver proved optimality,True,optimal
+loose_c200,Non-negativity,production are not negative,True,lowest 0.00e+00
+loose_c200,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+loose_c200,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+loose_c200,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+loose_c200,Non-negativity,overtime is not negative,True,
+loose_c200,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+loose_c200,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+loose_c200,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+loose_c200,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+loose_c200,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+loose_c200,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+loose_c200,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+loose_c200,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+loose_c200,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+loose_c200,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+loose_c200,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+loose_c200,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+loose_c200,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+loose_c200,Transportation timing,no shipment is dated outside the horizon,True,
+loose_c200,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+loose_c200,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+loose_c200,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+loose_c200,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+loose_c200,Objective,objective matches a recalculation from the tables,True,"solver 533,981.0659, recalculated 533,981.0659"
+loose_c200,Objective,interior-point solve gives the same objective,True,"simplex 533,981.0659, interior point 533,981.0659"
+realistic_costs,Solver,solver proved optimality,True,optimal
+realistic_costs,Non-negativity,production are not negative,True,lowest 0.00e+00
+realistic_costs,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+realistic_costs,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+realistic_costs,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+realistic_costs,Non-negativity,overtime is not negative,True,
+realistic_costs,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+realistic_costs,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+realistic_costs,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+realistic_costs,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+realistic_costs,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+realistic_costs,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+realistic_costs,Capacity,plant storage is within capacity every day,True,largest excess -3584.81 cases
+realistic_costs,Capacity,DC storage is within capacity every day,True,largest excess -6515.15 cases
+realistic_costs,Capacity,market storage is within capacity every day,True,largest excess -123.25 cases
+realistic_costs,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+realistic_costs,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+realistic_costs,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+realistic_costs,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+realistic_costs,Transportation timing,no shipment is dated outside the horizon,True,
+realistic_costs,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+realistic_costs,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+realistic_costs,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+realistic_costs,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+realistic_costs,Objective,objective matches a recalculation from the tables,True,"solver 488,711.0301, recalculated 488,711.0301"
+realistic_costs,Objective,interior-point solve gives the same objective,True,"simplex 488,711.0301, interior point 488,711.0301"
+cost_share_70,Solver,solver proved optimality,True,optimal
+cost_share_70,Non-negativity,production are not negative,True,lowest 0.00e+00
+cost_share_70,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+cost_share_70,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+cost_share_70,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+cost_share_70,Non-negativity,overtime is not negative,True,
+cost_share_70,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+cost_share_70,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+cost_share_70,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+cost_share_70,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+cost_share_70,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+cost_share_70,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+cost_share_70,Capacity,plant storage is within capacity every day,True,largest excess -4187.26 cases
+cost_share_70,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+cost_share_70,Capacity,market storage is within capacity every day,True,largest excess -28.88 cases
+cost_share_70,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+cost_share_70,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+cost_share_70,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+cost_share_70,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+cost_share_70,Transportation timing,no shipment is dated outside the horizon,True,
+cost_share_70,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+cost_share_70,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+cost_share_70,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+cost_share_70,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+cost_share_70,Objective,objective matches a recalculation from the tables,True,"solver 1,669,606.4982, recalculated 1,669,606.4982"
+cost_share_70,Objective,interior-point solve gives the same objective,True,"simplex 1,669,606.4982, interior point 1,669,606.4982"
+task2_literal,Solver,solver proved optimality,True,optimal
+task2_literal,Non-negativity,production are not negative,True,lowest 0.00e+00
+task2_literal,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+task2_literal,Non-negativity,inventory are not negative,True,lowest -0.00e+00
+task2_literal,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+task2_literal,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+task2_literal,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 67,985.90, sold 67,985.90, ending stock 0.00, gap 0.00e+00"
+task2_literal,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 0.00e+00 cases
+task2_literal,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+task2_literal,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+task2_literal,Capacity,plant storage is within capacity every day,True,largest excess -4161.13 cases
+task2_literal,Capacity,DC storage is within capacity every day,True,largest excess -7261.39 cases
+task2_literal,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+task2_literal,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+task2_literal,Transportation timing,no shipment is dated outside the horizon,True,
+task2_literal,Transportation timing,cases in transit are never negative,True,lowest -2.27e-13
+task2_literal,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+task2_literal,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+task2_literal,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+task2_literal,Objective,objective matches a recalculation from the tables,True,"solver 289,562.1804, recalculated 289,562.1804"
+task2_literal,Objective,interior-point solve gives the same objective,True,"simplex 289,562.1804, interior point 289,562.1804"

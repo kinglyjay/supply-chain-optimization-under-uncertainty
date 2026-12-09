@@ -1,0 +1,25 @@
+
+=== Task 8 full run (14 days): started 2026-11-11 04:18 ===
+CVaR hand example and arithmetic: all pass
+Task 7 plans loaded: EEV, Group 1 plan, Group 2 plan, Group 3 plan, SP
+Solving 12 small CVaR problems (3 at a time)
+Scoring 12 plans on all 30 scenarios (3 solves at a time)
+  lambda 0.25 group 1 plan: expected 482,573.70 
+  lambda 0.25 group 2 plan: expected 480,267.98 
+  lambda 0.25 group 3 plan: expected 485,862.43 
+  lambda 0.5 group 1 plan: expected 490,933.86 
+  lambda 0.5 group 2 plan: expected 479,996.82 
+  lambda 0.5 group 3 plan: expected 484,721.36 
+  lambda 1 group 1 plan: expected 493,129.56 
+  lambda 1 group 2 plan: expected 479,988.63 
+  lambda 1 group 3 plan: expected 486,447.00 
+  lambda 2 group 1 plan: expected 493,297.56 
+  lambda 2 group 2 plan: expected 480,177.51 
+  lambda 2 group 3 plan: expected 487,447.05 
+lambda 0: SP; E 479,622.36; CVaR95 532,929.47; worst 533,669.90 (scenario 30); gap 1.85%
+lambda 0.25: SP; E 479,622.36; CVaR95 532,929.47; worst 533,669.90 (scenario 30); gap 2.90%
+lambda 0.5: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 3.56%
+lambda 1: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 4.31%
+lambda 2: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 5.03%
+Checks: 81 of 81 passed
+=== Task 8 full run (14 days): finished 2026-11-11 05:41 after 1.38 h, exit code 0 ===

@@ -1,0 +1,8 @@
+numpy==2.4.2
+pandas==2.3.3
+matplotlib==3.10.8
+pyomo==6.10.1
+highspy==1.15.1
+openpyxl==3.1.5
+gurobipy==13.0.3
+# CPLEX (academic licence) was used for the stochastic, CVaR and rolling layers; it is not installed by pip.

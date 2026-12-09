@@ -1,0 +1,19 @@
+
+=== Task 7 full run (14 days): started 2026-11-10 21:15 ===
+Scenarios written
+Hand examples: all pass
+Feasibility: 30 of 30 scenarios
+Solving with cplex on 30 scenarios
+EV 470,250.42 (maxTimeLimit, gap 0.0018154801102672148)
+EEV 481,435.97 
+WS 472,764.24, bound 470,757.02
+Group 1 [25, 27, 7, 24, 8]: small problem 480,641.49 (maxTimeLimit); scored on all 30 scenarios: 481,450.14 
+Group 2 [10, 3, 29, 2, 22]: small problem 472,778.11 (maxTimeLimit); scored on all 30 scenarios: 480,036.39 
+Group 3 [15, 28, 14, 12, 16]: small problem 481,612.86 (maxTimeLimit); scored on all 30 scenarios: 482,980.35 
+SP search starts from: Group 2 plan (480,036.39)
+SP 479,622.36, bound 465,974.57 (maxTimeLimit) 
+EEV plan with whole trucks: 514,066.81 
+SP plan with whole trucks: 511,997.68 
+VSS 1,813.61 in [1,437.98, 10,678.96]; EVPI 6,858.12 in [0.00, 8,865.35]
+Checks: 15284 of 15284 passed
+=== Task 7 full run (14 days): finished 2026-11-11 04:18 after 7.05 h, exit code 0 ===

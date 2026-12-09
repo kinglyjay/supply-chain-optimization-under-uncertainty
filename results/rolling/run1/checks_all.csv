@@ -1,0 +1,63 @@
+group,check,passed,detail
+Experiments,base scenario is the lower median of the no-outage scenarios by total demand (R2),True,scenario 2
+Experiments,normal: demand = scenario 2 x 1,True,
+Experiments,normal: outages last 2-4 days inside the horizon,True,[]
+Experiments,high: demand = scenario 2 x 1.15,True,
+Experiments,high: outages last 2-4 days inside the horizon,True,[]
+Experiments,low: demand = scenario 2 x 0.85,True,
+Experiments,low: outages last 2-4 days inside the horizon,True,[]
+Experiments,outage: demand = scenario 2 x 1,True,
+Experiments,outage: outages last 2-4 days inside the horizon,True,"[('P1', 8, 11)]"
+Experiments,combined: demand = scenario 2 x 1.15,True,
+Experiments,combined: outages last 2-4 days inside the horizon,True,"[('P1', 8, 11)]"
+Baseline,siloed baseline on the forecast with no outage reproduces Week 5's lost sales,True,0.0000 cases
+Accounts,normal / Rolling horizon: cases in = cases out (opening + production = delivered + closing),True,"in 71,553.47, out 71,553.47"
+Accounts,"normal / Rolling horizon: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,normal / Rolling horizon: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Solves,normal: rolling plan solved on all 21 days,True,21 solves
+Accounts,normal / One-shot: cases in = cases out (opening + production = delivered + closing),True,"in 71,871.16, out 71,871.16"
+Accounts,"normal / One-shot: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,normal / One-shot: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Accounts,normal / Siloed rules: cases in = cases out (opening + production = delivered + closing),True,"in 82,184.93, out 82,184.93"
+Accounts,"normal / Siloed rules: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,normal / Siloed rules: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Accounts,high / Rolling horizon: cases in = cases out (opening + production = delivered + closing),True,"in 81,446.62, out 81,446.62"
+Accounts,"high / Rolling horizon: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,high / Rolling horizon: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"
+Solves,high: rolling plan solved on all 21 days,True,21 solves
+Accounts,high / One-shot: cases in = cases out (opening + production = delivered + closing),True,"in 71,871.16, out 71,871.16"
+Accounts,"high / One-shot: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,high / One-shot: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"
+Accounts,high / Siloed rules: cases in = cases out (opening + production = delivered + closing),True,"in 91,664.66, out 91,664.66"
+Accounts,"high / Siloed rules: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,high / Siloed rules: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"
+Accounts,low / Rolling horizon: cases in = cases out (opening + production = delivered + closing),True,"in 61,446.84, out 61,446.84"
+Accounts,"low / Rolling horizon: every case of demand is served on time, late, or lost, once",True,"demand 57,553.20, accounted 57,553.20"
+Accounts,low / Rolling horizon: demand faced = the experiment's realized demand,True,"57,553.20 vs 57,553.20"
+Solves,low: rolling plan solved on all 21 days,True,21 solves
+Accounts,low / One-shot: cases in = cases out (opening + production = delivered + closing),True,"in 71,871.16, out 71,871.16"
+Accounts,"low / One-shot: every case of demand is served on time, late, or lost, once",True,"demand 57,553.20, accounted 57,553.20"
+Accounts,low / One-shot: demand faced = the experiment's realized demand,True,"57,553.20 vs 57,553.20"
+Accounts,low / Siloed rules: cases in = cases out (opening + production = delivered + closing),True,"in 74,630.78, out 74,630.78"
+Accounts,"low / Siloed rules: every case of demand is served on time, late, or lost, once",True,"demand 57,553.20, accounted 57,553.20"
+Accounts,low / Siloed rules: demand faced = the experiment's realized demand,True,"57,553.20 vs 57,553.20"
+Accounts,outage / Rolling horizon: cases in = cases out (opening + production = delivered + closing),True,"in 71,391.88, out 71,391.88"
+Accounts,"outage / Rolling horizon: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,outage / Rolling horizon: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Solves,outage: rolling plan solved on all 21 days,True,21 solves
+Accounts,outage / One-shot: cases in = cases out (opening + production = delivered + closing),True,"in 67,121.64, out 67,121.64"
+Accounts,"outage / One-shot: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,outage / One-shot: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Accounts,outage / Siloed rules: cases in = cases out (opening + production = delivered + closing),True,"in 80,887.01, out 80,887.01"
+Accounts,"outage / Siloed rules: every case of demand is served on time, late, or lost, once",True,"demand 67,709.65, accounted 67,709.65"
+Accounts,outage / Siloed rules: demand faced = the experiment's realized demand,True,"67,709.65 vs 67,709.65"
+Accounts,combined / Rolling horizon: cases in = cases out (opening + production = delivered + closing),True,"in 81,447.43, out 81,447.43"
+Accounts,"combined / Rolling horizon: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,combined / Rolling horizon: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"
+Solves,combined: rolling plan solved on all 21 days,True,21 solves
+Accounts,combined / One-shot: cases in = cases out (opening + production = delivered + closing),True,"in 67,121.64, out 67,121.64"
+Accounts,"combined / One-shot: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,combined / One-shot: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"
+Accounts,combined / Siloed rules: cases in = cases out (opening + production = delivered + closing),True,"in 90,782.54, out 90,782.54"
+Accounts,"combined / Siloed rules: every case of demand is served on time, late, or lost, once",True,"demand 77,866.09, accounted 77,866.09"
+Accounts,combined / Siloed rules: demand faced = the experiment's realized demand,True,"77,866.09 vs 77,866.09"

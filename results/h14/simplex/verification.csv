@@ -1,0 +1,30 @@
+Case,check,value,passed
+small,Primal feasibility: largest row violation,1.1368683772161603e-12,True
+small,Non-negativity: lowest variable,0.0,True
+small,Dual feasibility: lowest reduced cost,-8.881784197001252e-16,True
+small,Dual signs match each row's direction: largest error,0.0,True
+small,Strong duality: |primal - dual|,0.0,True
+small,"Complementary slackness, rows: largest product",2.0310153558966706e-12,True
+small,"Complementary slackness, variables: largest product",1.908885205459399e-12,True
+small,MATLAB: largest primal violation,1.13686837721616e-13,True
+small,MATLAB: largest dual violation,8.881784197001249e-16,True
+small,MATLAB: duality gap,0.0,True
+small,MATLAB: complementary slackness,1.9088852054593997e-12,True
+medium,Primal feasibility: largest row violation,6.821210263296962e-13,True
+medium,Non-negativity: lowest variable,-1.1368683772161603e-13,True
+medium,Dual feasibility: lowest reduced cost,-1.5543122344752192e-15,True
+medium,Dual signs match each row's direction: largest error,0.0,True
+medium,Strong duality: |primal - dual|,0.0,True
+medium,"Complementary slackness, rows: largest product",5.470658379636006e-12,True
+medium,"Complementary slackness, variables: largest product",1.5519030976364033e-12,True
+medium,MATLAB: largest primal violation,3.41060513164848e-13,True
+medium,MATLAB: largest dual violation,2.44249065417534e-15,True
+medium,MATLAB: duality gap,2.9103830456733697e-11,True
+medium,MATLAB: complementary slackness,3.1622876994683298e-12,True
+full,Primal feasibility: largest row violation,6.821210263296962e-13,True
+full,Non-negativity: lowest variable,0.0,True
+full,Dual feasibility: lowest reduced cost,-3.552713678800501e-15,True
+full,Dual signs match each row's direction: largest error,0.0,True
+full,Strong duality: |primal - dual|,5.820766091346741e-11,True
+full,"Complementary slackness, rows: largest product",2.3210736799228475e-12,True
+full,"Complementary slackness, variables: largest product",4.922765128867468e-12,True

@@ -1,0 +1,13 @@
+group,check,passed,detail
+Experiments,base scenario is the lower median of the no-outage scenarios by total demand (R2),True,scenario 2
+Experiments,normal: demand = scenario 2 x 1,True,
+Experiments,normal: outages last 2-4 days inside the horizon,True,[]
+Experiments,high: demand = scenario 2 x 1.15,True,
+Experiments,high: outages last 2-4 days inside the horizon,True,[]
+Experiments,low: demand = scenario 2 x 0.85,True,
+Experiments,low: outages last 2-4 days inside the horizon,True,[]
+Experiments,outage: demand = scenario 2 x 1,True,
+Experiments,outage: outages last 2-4 days inside the horizon,True,"[('P1', 8, 11)]"
+Experiments,combined: demand = scenario 2 x 1.15,True,
+Experiments,combined: outages last 2-4 days inside the horizon,True,"[('P1', 8, 11)]"
+Baseline,siloed baseline on the forecast with no outage reproduces Week 5's lost sales,True,0.0000 cases

@@ -1,0 +1,36 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_dp.py
+EXIT CODE: 0
+SECONDS: 4.7
+
+Node D2 / F1, markets ['M3', 'M4', 'M5']; K 863.52, c 6.3838, h 4.7983, pi 30.9036, order limit 3412, storage 11942, opening 3764.4
+                                                           Case  Expected cost  Seconds  Orders
+                                              Deterministic: DP  200134.374000 0.093792    19.0
+            Deterministic: MILP (Wagner-Whitin with lost sales)  200134.374000 0.100860    19.0
+                      Stochastic: DP policy (exact expectation)  211096.732591 0.103485     NaN
+   Stochastic: mean-demand MILP plan, fixed (exact expectation)  224181.764001 0.085670    19.0
+       Stochastic: DP policy on the 30 scenario paths (average)  211035.757541      NaN     NaN
+Stochastic: mean-demand plan on the 30 scenario paths (average)  235528.154091      NaN     NaN
+ day      s      S  violations  capacity_capped
+   1 1410.0 1530.0           0                0
+   2 1380.0 1520.0           0                0
+   3 1110.0 1270.0           0                0
+   4 1370.0 1480.0           0                0
+   5 1540.0 1690.0           0                0
+   6 1570.0 1680.0           0                0
+   7 1720.0 1840.0           0                0
+   8 1470.0 1620.0           0                0
+   9 1130.0 1250.0           0                0
+  10 1360.0 1490.0           0                0
+  11 1390.0 1540.0           0                0
+  12 1350.0 1510.0           0                0
+  13 1710.0 1860.0           0                0
+  14 1810.0 1970.0           0                0
+  15 1190.0 1300.0           0                0
+  16 1120.0 1250.0           0                0
+  17 1110.0 1230.0           0                0
+  18 1180.0 1270.0           0                0
+  19 1260.0 1410.0           0                0
+  20 1440.0 1580.0           0                0
+  21 1470.0 1570.0           0                0
+Checks: 6 of 6 passed
+

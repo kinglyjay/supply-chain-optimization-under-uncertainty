@@ -1,0 +1,138 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_h14.py
+EXIT CODE: 0
+SECONDS: 687.2
+
+Task 1: data and scenarios on 14 days
+                                             Measure  21-day case  14-day case
+                                       Planning days    21.000000    14.000000
+                       Total forecast demand (cases) 67985.903400 46469.896200
+                           Mean daily demand (cases)  3237.423971  3319.278300
+       Forecast error spread at the last day / day 1     1.250005     1.168599
+     Opening stock and pipeline, days of mean demand     4.669472     4.554321
+ Opening stock and pipeline, share of horizon demand     0.222356     0.325309
+Line hours available / hours needed (capacity cover)     1.694603     1.654617
+                        Ending-stock targets (cases)  3885.260000  3885.260000
+       Ending-stock targets, share of horizon demand     0.057148     0.083608
+         Scenarios with an outage inside the horizon     6.000000     6.000000
+            Scenario total demand: lowest / forecast     0.946576     0.957230
+           Scenario total demand: highest / forecast     1.032101     1.036459
+Task 2: Layer 1 LP on 14 and 21 days
+  base             21 days:     534,614.33
+  base             14 days:     361,447.15
+  no_ending_stock  21 days:     489,590.68
+  no_ending_stock  14 days:     314,907.29
+  no_truck_cost    21 days:     318,348.27
+  no_truck_cost    14 days:     209,930.29
+  tight_c150       21 days:     537,624.18
+  tight_c150       14 days:     364,307.27
+  loose_c200       21 days:     533,981.07
+  loose_c200       14 days:     360,180.67
+  realistic_costs  21 days:     488,711.03
+  realistic_costs  14 days:     314,056.99
+           Case  Days     Objective  Cost per case of demand  Cost per day    Production      Holding     Transport  Produced / demand  Fill rate  P1 utilization  P2 utilization  Plant-days at full line hours
+           base    21 534614.331395                 7.863606  25457.825305 275235.570221 33333.903172 226044.858002           0.834792        1.0        0.437072        0.597019                              3
+           base    14 361447.151768                 7.778093  25817.653698 172005.408260 34850.739804 154591.003704           0.758299        1.0        0.403268        0.558202                              3
+no_ending_stock    21 489590.683466                 7.201356  23313.842070 256978.007608 19013.801110 213598.874747           0.777644        1.0        0.395022        0.567970                              0
+no_ending_stock    14 314907.290182                 6.776587  22493.377870 153767.193776 19013.801110 142126.295296           0.674691        1.0        0.340193        0.514629                              0
+  no_truck_cost    21 318348.268424                 4.682563  15159.441354 262740.886386 23739.837888  31867.544150           0.834792        1.0        0.853150        0.180941                             17
+  no_truck_cost    14 209930.285826                 4.517554  14995.020416 164242.218041 24578.527235  21109.540550           0.758299        1.0        0.779725        0.181745                             10
+     tight_c150    21 537624.183394                 7.907877  25601.151590 275070.753792 35649.660955 226845.769608           0.834792        1.0        0.519047        0.687396                              9
+     tight_c150    14 364307.273418                 7.839640  26021.948101 171892.426221 35406.205668 155163.804590           0.758299        1.0        0.480261        0.641457                              7
+     loose_c200    21 533981.065853                 7.854291  25427.669803 275498.849976 33634.999283 224847.216594           0.834792        1.0        0.372606        0.532223                              1
+     loose_c200    14 360180.672042                 7.750839  25727.190860 172071.952046 33917.924768 154190.795228           0.758299        1.0        0.347754        0.493530                              2
+realistic_costs    21 488711.030093                 7.188417  23271.953814 275522.917015   526.423370 212661.689708           0.834792        1.0        0.425972        0.608119                              2
+realistic_costs    14 314056.992613                 6.758289  22432.642330 172312.103183   555.779173 141189.110257           0.758299        1.0        0.386618        0.574852                              3
+Task 3: duality and sensitivity on 14 days
+Days                                                                    21                               14
+LP cost                                                      534614.331395                    361447.151768
+Capacity rows priced                                                     3                                3
+Sum of capacity prices                                           799.73495                        799.73495
+Where capacity is priced                   P1 day 18, P2 day 18, P2 day 19  P1 day 11, P2 day 11, P2 day 12
+Capacity prices without ending-stock rule                              0.0                              0.0
+Ending-stock rows priced                                                14                               14
+Sum of ending-stock prices                                       172.67997                        174.80157
+Dock rows priced                                                         6                                7
+Cost +% if capacity -10%                                           0.33328                         0.512488
+Cost +% if holding +10%                                           0.593095                         0.916032
+Cost +% if transport +10%                                         4.220283                         4.264936
+Cost +% if demand +10%                                           11.411183                        12.210082
+Cost +% with DC opening stock x 0.25                              5.770201                          8.53467
+Cost +% with DC opening stock x 0.75                             -0.296569                        -0.438654
+Task 4: revised simplex on 14 days
+ Days Case  Rows  Variables                                 Solver     Objective  Iterations  Median seconds
+   21 full  1027       1260 Revised simplex (Python, from scratch) 534614.331395       779.0       68.628776
+   21 full  1027       1260                          HiGHS simplex 534614.331395         NaN        0.121752
+   21 full  1027       1260                   HiGHS interior point 534614.331395         NaN        0.144486
+   14 full   691        826 Revised simplex (Python, from scratch) 361447.151768       529.0       18.637366
+   14 full   691        826                          HiGHS simplex 361447.151768         NaN        0.139995
+   14 full   691        826                   HiGHS interior point 361447.151768         NaN        0.091405
+Task 5: lot-sizing MILP on 14 days
+                 Case  Days            LP   4a (setups)  4b (changeovers)  4a above LP  4b above LP  Setups (4a)  Changeovers (4b)  Changeovers per day (4b)  4a seconds  4b seconds
+       Base, C = 1.75    21 534614.331395 707272.229992     549590.297132     0.322958     0.028013           27                32                  1.523810   35.941724    1.798998
+              C = 1.5    21 537624.183394 714388.279248     555807.627826     0.328787     0.033822           27                30                  1.428571   35.688493    9.228005
+              C = 2.0    21 533981.065853 705629.150547     547443.636593     0.321450     0.025212           27                34                  1.619048   79.902843    1.765275
+Realistic-cost preset    21 488711.030093 498795.659432     492773.037313     0.020635     0.008312           24                 6                  0.285714  268.515688   23.360283
+       Base, C = 1.75    14 361447.151768 464308.053452     370901.467205     0.284581     0.026157           17                20                  1.428571    8.044211    3.397858
+              C = 1.5    14 364307.273418 470694.766238     376091.040291     0.292027     0.032346           16                18                  1.285714   10.357343    4.686493
+              C = 2.0    14 360180.672042 462309.479368     368514.880535     0.283549     0.023139           17                19                  1.357143    8.750877    1.407770
+Realistic-cost preset    14 314056.992613 320309.530572     316528.253734     0.019909     0.007869           15                 4                  0.285714   19.154836    2.944242
+Week 5: siloed baseline on 14 days
+                 Case  Days  Baseline (per-case)  Baseline (whole-truck)            LP       4b MILP  Baseline above 4b       Holding  Holding share  Changeovers  Lost cases  Lowest market fill  Ending shortfall (cases)
+       Base, C = 1.75    21         1.345917e+06            1.454342e+06 534614.331395 549590.297132           1.448946 729311.631096       0.541870           34         0.0                 1.0                  740.9264
+              C = 1.5    21         1.324352e+06            1.432777e+06 537624.183394 555807.627826           1.382753 705019.210813       0.532350           37         0.0                 1.0                  740.9264
+              C = 2.0    21         1.355322e+06            1.463747e+06 533981.065853 547443.636593           1.475729 749773.230054       0.553207           28         0.0                 1.0                  740.9264
+Realistic-cost preset    21         6.217659e+05            7.301906e+05 488711.030093 492773.037313           0.261769   5160.523971       0.008300           34         0.0                 1.0                  740.9264
+       Base, C = 1.75    14         9.226698e+05            9.883036e+05 361447.151768 370901.467205           1.487641 504638.343503       0.546933           23         0.0                 1.0                 1073.2301
+              C = 1.5    14         9.148343e+05            9.804681e+05 364307.273418 376091.040291           1.432481 490644.775151       0.536321           25         0.0                 1.0                 1073.2301
+              C = 2.0    14         9.285543e+05            9.941881e+05 360180.672042 368514.880535           1.519720 517247.166994       0.557046           20         0.0                 1.0                 1073.2301
+Realistic-cost preset    14         4.216138e+05            4.872476e+05 314056.992613 316528.253734           0.331994   3582.354138       0.008497           23         0.0                 1.0                 1073.2301
+Task 6: integrated MILP on 14 days
+Days                                                   21.000000      14.000000
+LP                                                 534614.331395  361447.151768
+4b MILP                                            549590.297132  370901.467205
+Plan first, truck afterwards (Stage B)             798604.819230  532701.382361
+Plan first, truck afterwards (Stage B): gap             0.015680       0.000999
+4b plan, then workers and trucks                   785198.165366  519418.421493
+4b plan, then workers and trucks: gap                   0.012757       0.000998
+Integrated model (Stage C)                         774047.617312  494743.128666
+Integrated model (Stage C): gap                         0.072077       0.034465
+Integrated below plan-then-truck                        0.030750       0.071256
+Integrated above 4b (adds labor and whole trucks)       0.408408       0.333894
+Integrated: cost_production                        273215.989183  171778.532108
+Integrated: cost_transport                          31776.472450   21099.007100
+Integrated: cost_holding                            98591.746570   61831.992915
+Integrated: cost_labor                             110800.000000   70200.000000
+Integrated: cost_trips                             232356.090000  156970.000000
+Integrated: cost_premium                                0.000000     600.000000
+Integrated: cost_setup_or_changeover                 5532.850000    4071.510000
+Integrated: changeovers                                15.000000      11.000000
+Integrated: lost_sales_cases                          182.143400      21.066900
+Integrated: average_stock_cases                      1980.350403    1715.698067
+Integrated cost per day                             36859.410348   35338.794905
+Additional Task 1: late delivery on 14 days
+ Days                                  Plan     Objective      Late off        Change  On-time fill  Eventual fill  Late cases     Lost  Late penalty  Expected churn
+   21                         Continuous LP 534610.758625 534614.331400     -3.572775      0.999806       1.000000   13.179198   0.0000     26.358395       26.309738
+   21                               4b MILP 549493.129499 549590.297100    -97.167601      0.998155       1.000000  125.416200   0.0000    250.832400      431.943670
+   21                    Layer 5 integrated 758574.271370 774047.617312 -15473.345941      0.948241       1.000000 3518.874640   0.0000   7134.052680     9015.089616
+   21 Layer 5 integrated, late off (Task 6) 774047.617312           NaN           NaN      0.997321       0.997321    0.000000 182.1434      0.000000        0.000000
+   14                         Continuous LP 361384.859805 361447.151768    -62.291963      0.995601       1.000000  204.416600   0.0000    408.833200      407.881655
+   14                               4b MILP 370756.983723 370901.467205   -144.483482      0.995601       1.000000  204.416600   0.0000    408.833200      407.881655
+   14                    Layer 5 integrated 489750.808250 494743.128666  -4992.320416      0.960343       1.000000 1842.862600   0.0000   3748.059200     4709.540837
+   14 Layer 5 integrated, late off (Task 6) 494743.128666           NaN           NaN      0.999547       0.999547    0.000000  21.0669      0.000000        0.000000
+Task 7: re-check the saved 14-day CPLEX results
+Task 8: re-check the saved 14-day CPLEX results
+Task 9: re-check the saved 14-day CPLEX results
+Task 10: dynamic programming on 14 days
+Days                                                                21             14
+Deterministic DP                                            200134.374     135614.126
+Deterministic MILP                                          200134.374     135614.126
+Orders                                                              19             12
+Stochastic DP policy                                     211096.732591  143209.580136
+Fixed mean-demand plan                                   224181.764001  150021.066721
+Fixed plan costs more by (as in dynamic_programming.md)       0.061986       0.047563
+s range                                                    1,110-1,810    1,110-1,770
+S range                                                    1,230-1,970    1,250-1,880
+Median S - s                                                     130.0          135.0
+Days with (s, S) structure                                    21 of 21       14 of 14
+Checks: 54 of 54 passed
+

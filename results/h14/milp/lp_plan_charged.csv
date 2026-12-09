@@ -1,0 +1,3 @@
+Model,Status,LP plan's cost when charged,Setups,Changeovers,Setup or changeover cost,Overtime hours,Cost of this model's own plan,Saving from planning with it
+4a MILP: setups,optimal,518802.95176824124,41,0,157355.8,0.0,464308.0534519908,54494.898316250416
+4b MILP: changeovers,optimal,373978.3202741596,0,21,7724.860000000001,10.680685568707355,370901.4672047336,3076.853069426026

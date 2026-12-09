@@ -1,0 +1,55 @@
+group,check,passed,detail
+Task 1 (14-day data),the 14-day demand is exactly the first 14 days of the 21-day demand,True,
+Task 1 (14-day data),"physical network unchanged (line hours, docks, storage, opening stock, ending-stock targets) (H2)",True,
+Task 1 (14-day data),opening pipeline keeps only arrivals within 14 days,True,
+Task 1 (14-day data),"all 6 outages lie inside the first 14 days, so every outage scenario is kept",True,"[('P1', 13, 14), ('P2', 1, 3), ('P1', 5, 8), ('P2', 12, 13), ('P1', 11, 13), ('P2', 2, 5)]"
+Task 1 (14-day data),scenario probabilities still sum to 1,True,
+Task 1 (14-day data),forecast error spread still grows every day over the 14 days,True,1.1686
+"Task 2 (LP, 21 days)","base, 21 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 14 days)","base, 14 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 21 days)","no_ending_stock, 21 days: every independent LP check passes (25 checks)",True,0 failed
+"Task 2 (LP, 14 days)","no_ending_stock, 14 days: every independent LP check passes (25 checks)",True,0 failed
+"Task 2 (LP, 21 days)","no_truck_cost, 21 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 14 days)","no_truck_cost, 14 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 21 days)","tight_c150, 21 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 14 days)","tight_c150, 14 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 21 days)","loose_c200, 21 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 14 days)","loose_c200, 14 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 21 days)","realistic_costs, 21 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 14 days)","realistic_costs, 14 days: every independent LP check passes (26 checks)",True,0 failed
+"Task 2 (LP, 21 days)","the 21-day base reproduces the logged baseline 534,614.33",True,"534,614.3314"
+"Task 3 (duality, 14 days)",run_duality.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_duality.log
+"Task 3 (duality, 14 days)","every primal-dual verification passes (12 checks: strong duality, signs, complementary slackness)",True,
+"Task 3 (duality, 14 days)",every non-zero shadow price is confirmed by re-solving,True,25 of 25
+"Task 3 (duality, 14 days)",the dual objective terms sum to the 14-day LP cost from Task 2,True,"361,447.1518 vs 361,447.1518"
+"Task 3 (duality, 14 days)","envelope theorem: -sum of capacity prices = measured slope both ways, each plant",True,
+"Task 3 (duality, 14 days)",without the ending-stock rule no plant hour is priced on 14 days either (the bottleneck comes from the end-of-plan rule),True,
+"Task 4 (revised simplex, 14 days)",run_simplex.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_simplex.log
+"Task 4 (revised simplex, 14 days)","every optimality and feasibility check passes (29 checks, revised simplex and MATLAB)",True,
+"Task 4 (revised simplex, 14 days)",small: all 4 solvers reach the same cost,True,"64,821.658252, spread 4.37e-11"
+"Task 4 (revised simplex, 14 days)",medium: all 4 solvers reach the same cost,True,"172,009.394112, spread 4.37e-10"
+"Task 4 (revised simplex, 14 days)",full: all 3 solvers reach the same cost,True,"361,447.151768, spread 0.00e+00"
+"Task 4 (revised simplex, 14 days)",revised simplex gives the same plan as HiGHS and MATLAB (no variable differs),True,
+"Task 4 (revised simplex, 14 days)","medium (first 7 days) is identical on both horizons, as it should be",True,"172,009.394112"
+"Task 4 (revised simplex, 14 days)",the complete 14-day LP by revised simplex equals Task 2's 14-day LP,True,"361,447.1518"
+"Task 5 (lot-sizing MILP, 14 days)",run_milp.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_milp.log
+"Task 5 (lot-sizing MILP, 14 days)","every plan passes its independent checks, and every base-case model is proved optimal",True,1233 of 1233
+"Task 5 (lot-sizing MILP, 14 days)","with setups or changeovers made free, both MILPs give back the 14-day LP",True,
+"Task 5 (lot-sizing MILP, 14 days)","on 14 days, 4b costs no less than the LP and 4a no less than 4b (base case)",True,"LP 361,447.15, 4b 370,901.47, 4a 464,308.05"
+Week 5 baseline (14 days),run_baseline.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_baseline.log
+Week 5 baseline (14 days),"every physical rule holds in every baseline plan (outcome checks are reported, not enforced)",True,124 of 124
+Week 5 baseline (14 days),the siloed baseline costs more than 4b on every 14-day dataset,True,
+"Task 6 (integrated MILP, 14 days)",run_integrated.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_integrated.log
+"Task 6 (integrated MILP, 14 days)",every saved plan passes the independent checks; the integrated plan is no worse than any other complete plan,True,228 of 228
+"Task 7 (stochastic, 14 days)",run_stochastic.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_stochastic.log
+"Task 7 (stochastic, 14 days)",the saved CPLEX results pass every independent re-check on this machine,True,15284 of 15284
+"Task 8 (CVaR, 14 days)",run_cvar.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_cvar.log
+"Task 8 (CVaR, 14 days)",the saved CPLEX results pass every independent re-check on this machine,True,81 of 81
+"Task 9 (rolling horizon, 14 days)",run_rolling.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_rolling.log
+"Task 9 (rolling horizon, 14 days)",the saved CPLEX results pass every independent re-check on this machine,True,62 of 62
+"Task 10 (dynamic programming, 14 days)",run_dp.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_dp.log
+"Task 10 (dynamic programming, 14 days)","DP = MILP with known demand, (s, S) structure and every other DP check hold",True,6 of 6
+"Additional Task 1 (late delivery, 14 days)",run_late_delivery.py --days 14 runs and passes its own checks,True,exit code 0; log results/h14/logs/run_late_delivery.log
+"Additional Task 1 (late delivery, 14 days)",every plan with late delivery passes the independent checks,True,389 of 389
+"Additional Task 1 (late delivery, 14 days)","with late delivery switched off, the 14-day LP and 4b reproduce Tasks 2 and 5 exactly",True,
+"Additional Task 1 (late delivery, 14 days)",every plan's cost parts add up to its objective,True,

@@ -1,0 +1,50 @@
+                                  Example  Hand answer  Solver answer Match
+             H1 4a: dear setup, one batch        145.0          145.0   Yes
+          H2 4a: cheap setup, two batches        130.0          130.0   Yes
+            H3 4b: staying set up is free        120.0          120.0   Yes
+             H4 4b: initial setup matters        129.0          129.0   Yes
+                  H5 4b: direction A to B        124.0          124.0   Yes
+                  H6 4b: direction B to A        129.0          129.0   Yes
+    H7 4b: changeover time takes capacity        218.0          218.0   Yes
+H8 4b: overtime can cover changeover time        129.0          129.0   Yes
+       H9 4b: switch back when it's cheap        193.0          193.0   Yes
+              H10 4b: avoid a dear return        194.0          194.0   Yes
+Logic table: 32 of 32 rows match the physical rule
+Enumeration: 13 of 13 agree
+Base, C = 1.75     4a MILP: setups          optimal      obj   464,308.05 gap 9.8e-06     8.0s  checks 32/32
+Base, C = 1.75     4b MILP: changeovers     optimal      obj   370,901.47 gap 1.6e-16     3.4s  checks 35/35
+C = 1.5            4a MILP: setups          optimal      obj   470,694.77 gap 5.9e-06    10.4s  checks 32/32
+C = 1.5            4b MILP: changeovers     optimal      obj   376,091.04 gap 5.5e-06     4.7s  checks 35/35
+C = 2.0            4a MILP: setups          optimal      obj   462,309.48 gap 4.8e-06     8.8s  checks 32/32
+C = 2.0            4b MILP: changeovers     optimal      obj   368,514.88 gap 1.6e-16     1.4s  checks 35/35
+Realistic-cost preset 4a MILP: setups          optimal      obj   320,309.53 gap 9.9e-06    19.2s  checks 32/32
+Realistic-cost preset 4b MILP: changeovers     optimal      obj   316,528.25 gap 1.8e-16     2.9s  checks 35/35
+Big-M tight        4a MILP: setups          optimal      obj   464,308.05 gap 9.8e-06     8.2s  checks 32/32
+Big-M capacity     4a MILP: setups          optimal      obj   464,308.05 gap 4.1e-06     6.8s  checks 32/32
+Big-M loose        4a MILP: setups          optimal      obj   464,308.05 gap 1.0e-06     7.0s  checks 32/32
+Big-M tight        4b MILP: changeovers     optimal      obj   370,901.47 gap 1.6e-16     3.8s  checks 35/35
+Big-M capacity     4b MILP: changeovers     optimal      obj   370,901.47 gap 4.2e-06     1.8s  checks 35/35
+Big-M loose        4b MILP: changeovers     optimal      obj   370,901.47 gap 1.7e-06     2.5s  checks 35/35
+Cost x 0           4b MILP: changeovers     optimal      obj   363,351.01 gap 1.6e-16     0.9s  checks 35/35
+Cost x 0.5         4b MILP: changeovers     optimal      obj   367,248.12 gap 4.3e-08     1.7s  checks 35/35
+Cost x 1           4b MILP: changeovers     optimal      obj   370,901.47 gap 1.6e-16     3.8s  checks 35/35
+Cost x 2           4b MILP: changeovers     optimal      obj   377,323.76 gap 6.7e-06     3.5s  checks 35/35
+Cost x 4           4b MILP: changeovers     optimal      obj   385,435.66 gap 5.6e-06     9.7s  checks 35/35
+Cost x 8           4b MILP: changeovers     optimal      obj   392,859.20 gap 0.0e+00     5.6s  checks 35/35
+Cost x 12          4b MILP: changeovers     optimal      obj   394,531.84 gap 0.0e+00     2.4s  checks 35/35
+Cost x 18          4b MILP: changeovers     optimal      obj   396,160.06 gap 1.5e-16     1.6s  checks 35/35
+4a with setup time 4a MILP: setups          optimal      obj   472,864.45 gap 9.3e-06     8.5s  checks 32/32
+base: As assumed: P1 on F1, P2 on F2 4b MILP: changeovers     optimal      obj   370,901.47 gap 1.6e-16     3.3s  checks 35/35
+base: Swapped: P1 on F2, P2 on F1 4b MILP: changeovers     optimal      obj   370,608.21 gap 9.4e-06     1.9s  checks 35/35
+base: Both on F1   4b MILP: changeovers     optimal      obj   370,483.31 gap 0.0e+00     2.4s  checks 35/35
+base: Both on F2   4b MILP: changeovers     optimal      obj   371,026.37 gap 2.3e-08     2.6s  checks 35/35
+base: As assumed, and each line must end where it started 4b MILP: changeovers     optimal      obj   370,901.47 gap 1.6e-16     3.3s  checks 35/35
+realistic_costs: As assumed: P1 on F1, P2 on F2 4b MILP: changeovers     optimal      obj   316,528.25 gap 1.8e-16     2.8s  checks 35/35
+realistic_costs: Swapped: P1 on F2, P2 on F1 4b MILP: changeovers     optimal      obj   316,446.13 gap 0.0e+00     2.7s  checks 35/35
+realistic_costs: Both on F1 4b MILP: changeovers     optimal      obj   316,495.67 gap 0.0e+00     2.9s  checks 35/35
+realistic_costs: Both on F2 4b MILP: changeovers     optimal      obj   316,478.72 gap 1.8e-16     2.2s  checks 35/35
+realistic_costs: As assumed, and each line must end where it started 4b MILP: changeovers     optimal      obj   316,528.25 gap 4.6e-06     1.8s  checks 35/35
+4a with zero setup cost 4a MILP: setups          optimal      obj   361,447.15 gap 0.0e+00     0.1s  checks 32/32
+4b with zero changeover cost and time 4b MILP: changeovers     optimal      obj   361,447.15 gap 0.0e+00     0.2s  checks 35/35
+
+Reports written to C:\Users\Jayaram\Downloads\matheconproject\results\h14\milp

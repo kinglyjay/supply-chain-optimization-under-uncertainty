@@ -1,0 +1,8 @@
+Constraint,Rows,Binding,Non-zero price,Largest price (CU),Sum of prices (CU),Unit,Meaning
+Plant capacity,28,3,3,416.38257852107904,799.7349497327017,CU per line hour,Cost saved by one more line hour at that plant on that day
+Storage,126,1,1,1.0730000000000004,1.0730000000000004,CU per case of space,Cost saved by room for one more case at end of that day
+Dock,91,7,7,2.7480499999999983,8.65422166553031,CU per case/day,Cost saved by being able to receive one more case that day
+Market fill rate,5,0,0,0.0,0.0,CU per case of allowance,Cost saved if one more case may go unserved
+Ending stock,14,14,14,17.429569167234842,174.8015697918087,CU per case,Cost of requiring one more case at the end of the last day
+Overtime cap,28,0,0,0.0,0.0,CU per line hour,Cost saved by one more allowed overtime hour
+Lost-sales limit,140,0,0,0.0,0.0,CU per case,Value of relaxing lost sales <= demand

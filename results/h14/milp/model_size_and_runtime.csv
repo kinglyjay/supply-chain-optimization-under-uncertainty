@@ -1,0 +1,4 @@
+Model,Binary variables,Continuous variables,Constraints,Median seconds,Fastest,Slowest,Repeats,Objective spread across repeats,Same objective every time
+Continuous LP,0,826,691,0.08691839990206063,0.07700980012305081,0.10994330001994967,3,0.0,Yes
+4a MILP: setups,56,826,747,8.273694700095803,8.131528900004923,8.519539600005373,3,0.0,Yes
+4b MILP: changeovers,116,826,837,3.4991301000118256,3.3841750998981297,3.533287600148469,3,0.0,Yes

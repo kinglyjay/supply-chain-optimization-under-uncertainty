@@ -1,0 +1,12 @@
+ Day Hand: M, D, P stock  Simulated Hand: made, P-D, D-M Simulated  Match
+   1             0, 0, 0    0, 0, 0           65, 65, 20 65, 65, 20   Yes
+   2           10, 40, 0  10, 40, 0             0, 0, 25   0, 0, 25   Yes
+   3           25, 20, 0  25, 20, 0           20, 20, 20 20, 20, 20   Yes
+   4           35, 40, 0  35, 40, 0              0, 0, 0    0, 0, 0   Yes
+   5          25, 40, 20 25, 40, 20             20, 0, 0   20, 0, 0   Yes
+Base, C = 1.75           per-case    922,669.75  whole-truck    988,303.56  changeovers  23  lowest fill 1.0000  physical checks pass
+C = 1.5                  per-case    914,834.27  whole-truck    980,468.07  changeovers  25  lowest fill 1.0000  physical checks pass
+C = 2.0                  per-case    928,554.28  whole-truck    994,188.08  changeovers  20  lowest fill 1.0000  physical checks pass
+Realistic-cost preset    per-case    421,613.76  whole-truck    487,247.57  changeovers  23  lowest fill 1.0000  physical checks pass
+
+Reports written to C:\Users\Jayaram\Downloads\matheconproject\results\h14\baseline

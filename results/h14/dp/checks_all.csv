@@ -1,0 +1,7 @@
+group,check,passed,detail
+DP vs MILP,deterministic DP cost = MILP cost (identical assumptions),True,"DP 135,614.1260, MILP 135,614.1260"
+DP vs MILP,"the MILP's order plan, evaluated with the DP's arithmetic, costs the same",True,
+DP vs MILP,MILP solved to optimality,True,optimal
+Stochastic,DP expected cost <= the mean-demand MILP plan's expected cost (the DP policy can always copy the plan),True,"DP 143,209.58, plan 150,021.07"
+Stochastic,a grid twice as coarse changes the expected cost by under 1%,True,"step 10: 143,209.58; step 20: 143,196.25"
+Policy,"stochastic policy is (s, S)-type on every day (order only below s, up to S or the order limit)",True,14 of 14 days

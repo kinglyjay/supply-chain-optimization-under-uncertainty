@@ -1,0 +1,11 @@
+Example,Hand answer,Solver answer,Hand count,Solver count,Match,Working
+"H1 4a: dear setup, one batch",145.0,145.0,1,1,Yes,One batch on day 1: 20 x 6 + setup 15 + 10 cases wait one day at the plant 10 = 145. Two batches cost 120 + 30 = 150.
+"H2 4a: cheap setup, two batches",130.0,130.0,2,2,Yes,Two batches: 120 + 2 x 5 = 130. One batch costs 120 + 5 + 10 = 135. The tipping point is a setup cost of 10.
+H3 4b: staying set up is free,120.0,120.0,0,0,Yes,"The line starts on A and stays there, so days 1 and 2 cost 20 x 6 = 120 with no charge. 4a would pay for each day."
+H4 4b: initial setup matters,129.0,129.0,1,1,Yes,"Same demand, line starts on B. It must switch B to A once, at 9: 120 + 9 = 129."
+H5 4b: direction A to B,124.0,124.0,1,1,Yes,"Both families are due day 3, so both must be made on day 1. Starting on A needs A to B at 4: 120 + 4 = 124."
+H6 4b: direction B to A,129.0,129.0,1,1,Yes,"Same demand, starting on B needs B to A at 9: 120 + 9 = 129. Only the direction changed, and cost rose 5."
+H7 4b: changeover time takes capacity,218.0,218.0,1,1,Yes,"Day 1 has 20 hours, and the changeover takes 1, leaving 19 cases. One is lost: 19 x 6 + 4 + 100 = 218. Without the time it would be 124."
+H8 4b: overtime can cover changeover time,129.0,129.0,1,1,Yes,One overtime hour at 5 is cheaper than one lost case: 20 x 6 + 4 + 5 = 129.
+H9 4b: switch back when it's cheap,193.0,193.0,2,2,Yes,"A day 1, B day 2, A day 3: 30 x 6 + 4 + 9 = 193. Avoiding the return (H10's plan) costs 194, so the return just wins."
+H10 4b: avoid a dear return,194.0,194.0,1,1,Yes,"With B to A at 30, the return costs 214. Instead make A on days 1 and 2, then switch to B on day 2, with no return. 10 cases of A wait one day: 180 + 4 + 10 = 194."

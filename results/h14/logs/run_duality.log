@@ -1,0 +1,93 @@
+PASS  Strong duality: separate dual LP equals primal: primal 361,447.1518, dual LP 361,447.1518 (optimal)
+PASS  Strong duality: HiGHS duals in the hand-derived objective: primal 361,447.1518, dual objective 361,447.1518
+PASS  Dual feasibility: no reduced cost is negative: lowest -8.88e-16
+PASS  Dual sign: xi is not negative: lowest 0.00e+00
+PASS  Dual sign: mu is not negative: lowest 0.00e+00
+PASS  Dual sign: psi is not negative: lowest 0.00e+00
+PASS  Dual sign: nu is not negative: lowest 0.00e+00
+PASS  Dual sign: delta is not negative: lowest 0.00e+00
+PASS  Dual sign: phi is not negative: lowest 0.00e+00
+PASS  Dual sign: eps is not negative: lowest 4.41e+00
+PASS  Complementary slackness: variable x reduced cost = 0: largest 2.11e-12
+PASS  Complementary slackness: price x slack = 0: largest 0.00e+00
+{'basic variables': 277, 'basic variables at zero (primal degeneracy)': 20, 'non-basic variables': 549, 'non-basic with zero reduced cost (alternative plans may exist)': 0}
+Shadow prices checked by re-solve: 25, matching: 25, at a kink: 0
+
+uniqueness
+ Dual  Rows  Rows that differ  Largest difference (CU)
+  lam   252                10                 51.00621
+   mu    28                 0                  0.00000
+   nu   126                 0                  0.00000
+delta    91                 0                  0.00000
+  phi     5                 0                  0.00000
+  eps    14                 0                  0.00000
+  psi    28                 0                  0.00000
+   xi   140                 0                  0.00000
+
+kinks
+Node Family  Day  HiGHS value  Dual LP value  Measured slope, one case less  Measured slope, one case more  Both values lie within the slopes
+  P1     F1    2      4.07906        4.09376                        4.07906                        4.09376                               True
+  P1     F1    3      4.23055        5.62990                        4.23055                        5.62990                               True
+  P2     F1    2      2.50740        3.72655                        2.50740                        3.72655                               True
+  P2     F2    3      0.19225        1.54045                        0.19225                        1.54045                               True
+  M1     F1    1     -2.67231       31.96330                       -2.67231                       31.96330                               True
+  M2     F1    1     -1.40211       31.97890                       -1.40211                       31.97890                               True
+  M2     F2    1     -2.23481       48.77140                       -2.23481                       48.77140                               True
+  M4     F1    1     -4.21009       31.81110                       -4.21009                       31.81110                               True
+  M5     F1    1     -4.38034       30.70110                       -4.38034                       30.70110                               True
+  M5     F2    1     -4.30958       42.65720                       -4.30958                       42.65720                               True
+
+opening_stock
+ DC opening stock multiplier  Status    Total cost  Change from base %
+                        0.25 optimal 392295.474375            8.534670
+                        0.50 optimal 363322.822108            0.518933
+                        0.75 optimal 359861.651101           -0.438654
+                        0.90 optimal 360040.862845           -0.389072
+                        1.00 optimal 361447.151768            0.000000
+                        1.10 optimal 363812.754373            0.654481
+                        1.25 optimal 368112.652514            1.844115
+
+causes
+                         Case    Total cost  Priced capacity rows  Sum of capacity prices  Largest capacity price                                                                               Where
+                         Base 361447.151768                     3              799.734950              416.382579                                                     P1 day 11, P2 day 11, P2 day 12
+Without the ending-stock rule 314907.290182                     0                0.000000                0.000000                                                                                None
+          Holding costs x 0.1 319375.604005                     3              149.945497               87.488110                                                     P2 day 10, P2 day 11, P2 day 12
+        Realistic-cost preset 314056.992613                     3               21.370621               10.685310                                                     P2 day 10, P2 day 11, P2 day 12
+                 Demand x 1.3 500237.348185                     8             2243.621011              450.000000 P1 day 10, P1 day 11, P2 day 10, P2 day 11, P2 day 12, P2 day 4, P2 day 5, P2 day 9
+
+envelope_check
+Plant  Base hours per day  Sum of shadow prices  Envelope prediction, -sum  Measured slope, hours lower  Measured slope, hours higher
+   P1             15.2381            175.161082                -175.161082                  -175.161082                   -175.161082
+   P2             16.7619            624.573868                -624.573868                  -624.573868                   -624.573868
+
+lanes
+ Lane  Lead days  Cost per case  Total cases Days used (of possible)  Smallest reduced cost  Price cut needed to be used more
+P1-D1          1        1.91552 15054.610000                 23 / 26          -8.881784e-16                      0.000000e+00
+P1-D2          2        3.16826  1156.522778                  2 / 24           0.000000e+00                      0.000000e+00
+P2-D1          2        4.20907   431.459800                  1 / 24           0.000000e+00                      5.435000e-01
+P2-D2          1        1.11352 21570.043522                 23 / 26          -4.440892e-16                      0.000000e+00
+D1-M1          1        1.47047  8482.241300                 23 / 26          -6.661338e-16                      5.752500e-01
+D1-M2          1        2.35897  7885.811700                 21 / 26          -4.440892e-16                      8.690000e-02
+D1-M3          2        3.05235  1266.455000                  3 / 24          -4.440892e-16                      1.721710e-01
+D1-M4          2        3.44195  1247.751800                  6 / 24          -4.440892e-16                     -4.440892e-16
+D1-M5          2        4.78502     0.000000                  0 / 24           1.234700e-01                      1.234700e-01
+D2-M1          2        4.46228  1045.413200                  1 / 24           0.000000e+00                      3.703600e-01
+D2-M2          2        4.91102  1555.301600                  2 / 24           0.000000e+00                      1.563000e-01
+D2-M3          1        1.76184  6681.993700                 22 / 26          -4.440892e-16                      5.684000e-02
+D2-M4          1        2.34070  2943.636000                 21 / 26           0.000000e+00                      1.708896e-02
+D2-M5          1        1.72345 15116.921800                 26 / 26          -4.440892e-16                      0.000000e+00
+
+terms
+            Dual objective term            CU
+Demand served, valued at lambda 303946.554125
+Opening stock, valued at lambda  34447.281096
+        Plant capacity, -H x mu -13138.166797
+                   Overtime cap     -0.000000
+               Storage, -S x nu  -1392.754000
+               Dock, -B x delta -15898.458072
+                      Fill rate     -0.000000
+               Lost-sales limit     -0.000000
+         Ending stock, +E x eps  53482.695417
+
+Dual objective terms sum to 361,447.1518
+Written to C:\Users\Jayaram\Downloads\matheconproject\results\h14\duality

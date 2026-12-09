@@ -1,0 +1,65 @@
+group,check,passed,detail
+Scenarios,scenario probabilities sum to 1,True,1.000000000000
+Scenarios,every scenario has a probability above 0,True,
+Scenarios,"30 scenarios, as approved (B6)",True,30 found
+Scenarios,every outage lasts 2-4 days (B5),True,"lengths [2, 2, 3, 3, 4, 4]"
+Scenarios,every outage lies inside days 1-21 (O3),True,
+Scenarios,at most one outage per scenario (O5),True,
+Scenarios,total outage probability is 20% (O1),True,0.2000
+Scenarios,plant hours fall to zero during an outage (O4),True,
+Scenarios,forecast error spread grows with the horizon,True,day 21 / day 1 = 1.2500
+Scenarios,error growth matches the imposed 1.25 (D10),True,1.2500
+Scenarios,scenario forecasts equal the demand every earlier layer used,True,largest gap 0.00e+00
+Scenarios,forecast is the same in every scenario,True,
+Scenarios,"scenarios cover only the 21 planning days, never history",True,
+Scenarios,scenario demand is never negative,True,
+Scenarios,"candidate groups use known scenarios, none twice",True,3 groups
+Scenarios,each candidate group has one outage scenario and one normal scenario from each demand quarter,True,25 27 18 14 22; 10 17 4 12 11; 15 3 24 13 16
+Hand examples,S1 uncertain demand: staff for the high case: EV = 32,True,obtained 32.000000
+Hand examples,S1 uncertain demand: staff for the high case: EEV = 47,True,obtained 47.000000
+Hand examples,S1 uncertain demand: staff for the high case: WS = 36,True,obtained 36.000000
+Hand examples,S1 uncertain demand: staff for the high case: SP = 40,True,obtained 40.000000
+Hand examples,S1 uncertain demand: staff for the high case: VSS = 7,True,obtained 7.000000
+Hand examples,S1 uncertain demand: staff for the high case: EVPI = 4,True,obtained 4.000000
+Hand examples,S1 uncertain demand: staff for the high case: every EEV plan passes the independent checks,True,0 failed
+Hand examples,S1 uncertain demand: staff for the high case: every WS plan passes the independent checks,True,0 failed
+Hand examples,S1 uncertain demand: staff for the high case: every SP plan passes the independent checks,True,0 failed
+Hand examples,S2 outage risk: don't staff the risky day: EV = 32,True,obtained 32.000000
+Hand examples,S2 outage risk: don't staff the risky day: EEV = 52,True,obtained 52.000000
+Hand examples,S2 outage risk: don't staff the risky day: WS = 34,True,obtained 34.000000
+Hand examples,S2 outage risk: don't staff the risky day: SP = 36,True,obtained 36.000000
+Hand examples,S2 outage risk: don't staff the risky day: VSS = 16,True,obtained 16.000000
+Hand examples,S2 outage risk: don't staff the risky day: EVPI = 2,True,obtained 2.000000
+Hand examples,S2 outage risk: don't staff the risky day: every EEV plan passes the independent checks,True,0 failed
+Hand examples,S2 outage risk: don't staff the risky day: every WS plan passes the independent checks,True,0 failed
+Hand examples,S2 outage risk: don't staff the risky day: every SP plan passes the independent checks,True,0 failed
+Feasibility,scenario 1 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 2 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 3 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 4 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 5 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 6 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 7 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 8 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 9 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 10 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 11 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 12 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 13 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 14 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 15 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 16 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 17 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 18 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 19 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 20 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 21 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 22 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 23 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 24 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 25 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 26 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 27 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 28 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 29 has a plan with whole numbers relaxed,True,optimal
+Feasibility,scenario 30 has a plan with whole numbers relaxed,True,optimal

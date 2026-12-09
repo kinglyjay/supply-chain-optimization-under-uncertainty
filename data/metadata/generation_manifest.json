@@ -1,0 +1,105 @@
+{
+  "calibration": {
+    "F1": {
+      "a": 0.0077921622231910456,
+      "b": 0.00022549665597658972,
+      "empirical_fit_a": 0.009335875308102747,
+      "empirical_fit_b": 8.515910280279906e-05,
+      "empirical_fit_sigma_ratio": 1.0866393316825258,
+      "empirical_sigma_h1": 0.09500722115249748,
+      "empirical_sigma_h21": 0.10111177256819784,
+      "growth_source": "assumed",
+      "mean_bias_log": -0.0019336497391353462,
+      "model_sigma_ratio": 1.25,
+      "rho": 0.5591981123391616
+    },
+    "F2": {
+      "a": 0.01037698151556222,
+      "b": 0.00030029850045035363,
+      "empirical_fit_a": 0.012378969480904587,
+      "empirical_fit_b": 0.00011829959451013832,
+      "empirical_fit_sigma_ratio": 1.0905598162702321,
+      "empirical_sigma_h1": 0.10378496874216374,
+      "empirical_sigma_h21": 0.11708162427030003,
+      "growth_source": "assumed",
+      "mean_bias_log": 0.0014706160214953774,
+      "model_sigma_ratio": 1.25,
+      "rho": 0.5959605934927048
+    }
+  },
+  "family_prices_per_case": {
+    "F1": 31.3619,
+    "F2": 46.8768
+  },
+  "files": {
+    "calendar.csv": {
+      "rows": 1941,
+      "sha256": "9310112412366a148ae3433af81bb1f9b61c8fa5ade62eb9ca917bef1db00cad"
+    },
+    "changeover.csv": {
+      "rows": 4,
+      "sha256": "b733f60d029d24a917300e5a4774c401fd4b18347f853e7a78ffb52a157a9cd9"
+    },
+    "demand_history.csv": {
+      "rows": 19410,
+      "sha256": "a7a454b06823ce6b25911bd64d8b03aa83b149575298380cd48dd8e9cd7d1e45"
+    },
+    "demand_scenarios.csv": {
+      "rows": 6300,
+      "sha256": "a07c13e7fed05809085f5321330b6d5565a899e4f4c84f540e9f6433db798203"
+    },
+    "disruptions.csv": {
+      "rows": 6,
+      "sha256": "ea46a1e17f2763ec6383786f44e123194413983d9b187e2f4ade92209915e9f7"
+    },
+    "fleet.csv": {
+      "rows": 1,
+      "sha256": "0ccee34869daa4b8ce799baa7aafc0e5e684a2dc3d5f4fde1e4e9d002fdb3109"
+    },
+    "inventory_params.csv": {
+      "rows": 18,
+      "sha256": "2cbbb5f79d3e1b69e689e1b692ae0fcdac9b1bda75961d1e721c12187e46d107"
+    },
+    "labor.csv": {
+      "rows": 6,
+      "sha256": "7553aa1047812057aab1f85cff354e6622963ce7aa4bc1f54f226999277f710c"
+    },
+    "lanes.csv": {
+      "rows": 14,
+      "sha256": "77b5bbc362caa22e8b5436fd97b8f17ad0281a56feb5e00e185fe2616bd274c2"
+    },
+    "market_params.csv": {
+      "rows": 10,
+      "sha256": "fbb1bcadcce1a659b117e839a60d23760537f5ee628d6101d9b3ee5fa612c4b8"
+    },
+    "nodes.csv": {
+      "rows": 9,
+      "sha256": "c9978d30fbeee8a37d187547334ed8caa4f09725437c3c23e569470b0b13eb2c"
+    },
+    "production_params.csv": {
+      "rows": 12,
+      "sha256": "8cb6a9f51daac7775f77ef9a39700eb09f95ed892059448198c772cc33d27ecf"
+    },
+    "products.csv": {
+      "rows": 2,
+      "sha256": "ba018b236392278fb5831255af2e106e23302d568f662fc41cbfc90aa3333897"
+    }
+  },
+  "m5_md5": "86f57416a314197f40a17cc6fc60cbb4",
+  "mean_truck_days_need": 14.872697429008264,
+  "nearest_dc_sizing_rule": {
+    "M1": "D1",
+    "M2": "D1",
+    "M3": "D2",
+    "M4": "D2",
+    "M5": "D2"
+  },
+  "preset_files": {
+    "cost_share_70/production_params.csv": "69bf686c68a413329b39639c753d068f00ed83f506897d4c342f339a12e289e1",
+    "empirical_error_growth/demand_scenarios.csv": "4bd52432b6f1360554f9eae20833045cfba6e299ebbc3dba32abfa5afaea6990",
+    "realistic_costs/changeover.csv": "b733f60d029d24a917300e5a4774c401fd4b18347f853e7a78ffb52a157a9cd9",
+    "realistic_costs/inventory_params.csv": "b338508cb5fa6787f37e26eafba544ad0415eebe3acf75d658d7351ebc424fb6",
+    "realistic_costs/production_params.csv": "d9fa8122fc004f7d450b46cd0b86866cbf54ea9e6f41b6cf6e9a95d08c800229"
+  },
+  "seed": 20261106
+}

@@ -1,0 +1,4 @@
+when,engine,problem,scenarios,variables,constraints,status,objective,bound,gap,nodes,solve_seconds,build_seconds,threads,node_limit,time_limit_minutes,machine,cpu,cores,ram_gb
+2026-11-08T20:17:30,cplex,EV problem,1,3570,2840,maxTimeLimit,712404.6069090995,705846.9603,0.009204946943775449,996030,1813.5,0.1,12,,30,aman,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",12,15.6
+2026-11-08T20:47:34,cplex,"stochastic program, 5 scenarios",5,18390,16484,maxTimeLimit,717319.6049679165,695669.12869,0.030182468355768443,15106,1802.7,0.4,12,,30,aman,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",12,15.6
+2026-11-08T21:17:40,cplex,"stochastic program, 30 scenarios",30,107640,98916,maxTimeLimit,1075548.1147986643,694388.69737,0.35438620753848377,0,1804.0,1.9,12,,30,aman,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",12,15.6

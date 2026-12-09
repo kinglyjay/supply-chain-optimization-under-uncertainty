@@ -1,0 +1,19 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_integrated.py
+EXIT CODE: 0
+SECONDS: 9.4
+
+                                Example  Hand answer  Solver answer Match
+    L1 a part shift needs fewer workers         26.0           26.0   Yes
+     L2 a long day needs a second shift         96.0           96.0   Yes
+      L3 overtime extends an open shift         86.0           86.0   Yes
+              L4 trips are whole trucks        114.0          114.0   Yes
+L5 one full truck beats two half trucks         99.0           99.0   Yes
+  L6 premium trucks cover a short fleet        154.0          154.0   Yes
+stage_a_workforce      objective     672,667.23  checks 41/41
+trucks_only            objective     622,930.52  checks 39/39
+fourb_plan_workable    objective     785,198.17  checks 47/47
+plan_then_truck        objective     798,604.82  checks 47/47
+integrated             objective     774,047.62  checks 47/47
+
+Reports written to C:\Users\Jayaram\Downloads\matheconproject\results\integrated
+

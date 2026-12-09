@@ -1,0 +1,7 @@
+Experiment,Reported status,HiGHS status,Relaxed model status,Fewest cases the network can lose,Total allowed at the targets,Lowest best-possible market fill,That market,Required fill,Conclusion
+Capacity x 0.2,infeasible,kInfeasible,optimal,9436.482432653012,3399.295170000003,1.0,M1,0.95,Proven infeasible: the network must lose more than the total allowance
+Capacity x 0.1,infeasible,kInfeasible,optimal,18818.738751574165,3399.295170000003,1.0,M1,0.95,Proven infeasible: the network must lose more than the total allowance
+Capacity x 0.05,infeasible,kInfeasible,optimal,24099.39984027407,3399.295170000003,1.0,M1,0.95,Proven infeasible: the network must lose more than the total allowance
+"Capacity x 0.5, no overtime",infeasible,kInfeasible,optimal,5259.959545857193,3399.295170000003,1.0,M1,0.95,Proven infeasible: the network must lose more than the total allowance
+"Capacity x 0.4, no overtime",infeasible,kInfeasible,optimal,13709.016229443809,3399.295170000003,1.0,M1,0.95,Proven infeasible: the network must lose more than the total allowance
+"No opening market stock, target 95%",infeasible,kInfeasible,optimal,3218.9001,3399.295170000003,0.9497252891352166,M2,0.95,Proven infeasible: M2 can't reach its target even with absolute priority

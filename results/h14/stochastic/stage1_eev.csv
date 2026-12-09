@@ -1,0 +1,19 @@
+Item,Value
+P1 shift-days open,15
+P1 worker-shifts,133
+P2 shift-days open,24
+P2 worker-shifts,223
+D1-M1 booked trips,8
+D1-M2 booked trips,7
+D1-M3 booked trips,1
+D1-M4 booked trips,0
+D1-M5 booked trips,0
+D2-M1 booked trips,1
+D2-M2 booked trips,2
+D2-M3 booked trips,6
+D2-M4 booked trips,1
+D2-M5 booked trips,15
+P1-D1 booked trips,13
+P1-D2 booked trips,1
+P2-D1 booked trips,0
+P2-D2 booked trips,24

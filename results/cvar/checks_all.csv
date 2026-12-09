@@ -1,0 +1,5 @@
+group,check,passed,detail
+Hand example and CVaR arithmetic,"lambda 0: 1 worker, expected cost 27.2 (hand-worked)",True,27.2000
+Hand example and CVaR arithmetic,"lambda 0.25: 2 workers, objective 29.2 + 0.25 x 58 = 43.7 (hand-worked)",True,43.7000
+Hand example and CVaR arithmetic,model's CVaR (Rockafellar-Uryasev) = CVaR computed directly from the scenario costs,True,
+Hand example and CVaR arithmetic,30 equal scenarios: CVaR95 = (worst + half the second worst) / 1.5,True,

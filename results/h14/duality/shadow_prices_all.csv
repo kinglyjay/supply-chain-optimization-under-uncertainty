@@ -1,0 +1,433 @@
+type,symbol,key,shadow_price,unit,slack,binding
+Plant capacity,mu,P1-1,0.0,CU per line hour,15.2381,False
+Plant capacity,mu,P1-2,0.0,CU per line hour,15.2381,False
+Plant capacity,mu,P1-3,0.0,CU per line hour,15.2381,False
+Plant capacity,mu,P1-4,0.0,CU per line hour,7.5690062759800005,False
+Plant capacity,mu,P1-5,0.0,CU per line hour,4.985543677532,False
+Plant capacity,mu,P1-6,0.0,CU per line hour,7.329898414583999,False
+Plant capacity,mu,P1-7,0.0,CU per line hour,8.098317522472,False
+Plant capacity,mu,P1-8,0.0,CU per line hour,8.660047955256,False
+Plant capacity,mu,P1-9,0.0,CU per line hour,8.667078310044,False
+Plant capacity,mu,P1-10,0.0,CU per line hour,7.8360433871919986,False
+Plant capacity,mu,P1-11,175.1610819510831,CU per line hour,0.0,True
+Plant capacity,mu,P1-12,0.0,CU per line hour,0.38337414124799984,False
+Plant capacity,mu,P1-13,0.0,CU per line hour,12.8211388356,False
+Plant capacity,mu,P1-14,0.0,CU per line hour,15.2381,False
+Plant capacity,mu,P2-1,0.0,CU per line hour,16.7619,False
+Plant capacity,mu,P2-2,0.0,CU per line hour,16.7619,False
+Plant capacity,mu,P2-3,0.0,CU per line hour,12.500222742498,False
+Plant capacity,mu,P2-4,0.0,CU per line hour,2.8270836011480007,False
+Plant capacity,mu,P2-5,0.0,CU per line hour,2.1193305676669993,False
+Plant capacity,mu,P2-6,0.0,CU per line hour,4.33211703003,False
+Plant capacity,mu,P2-7,0.0,CU per line hour,6.740846752188,False
+Plant capacity,mu,P2-8,0.0,CU per line hour,5.216985615154,False
+Plant capacity,mu,P2-9,0.0,CU per line hour,4.886336543661001,False
+Plant capacity,mu,P2-10,0.0,CU per line hour,1.216609722377644,False
+Plant capacity,mu,P2-11,208.19128926053955,CU per line hour,0.0,True
+Plant capacity,mu,P2-12,416.38257852107904,CU per line hour,0.0,True
+Plant capacity,mu,P2-13,0.0,CU per line hour,13.5500959612,False
+Plant capacity,mu,P2-14,0.0,CU per line hour,16.7619,False
+Storage,nu,P1-1,0.0,CU per case of space,4083.5094999999997,False
+Storage,nu,P1-2,0.0,CU per case of space,4289.1257,False
+Storage,nu,P1-3,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-4,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-5,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-6,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-7,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-8,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-9,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-10,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-11,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-12,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-13,0.0,CU per case of space,4462.0,False
+Storage,nu,P1-14,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-1,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-2,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-3,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-4,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-5,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-6,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-7,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-8,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-9,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-10,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-11,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-12,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-13,0.0,CU per case of space,4462.0,False
+Storage,nu,P2-14,0.0,CU per case of space,4462.0,False
+Storage,nu,D1-1,0.0,CU per case of space,8663.3171,False
+Storage,nu,D1-2,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-3,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-4,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-5,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-6,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-7,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-8,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-9,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-10,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-11,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-12,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-13,0.0,CU per case of space,8880.0,False
+Storage,nu,D1-14,0.0,CU per case of space,8470.39,False
+Storage,nu,D2-1,0.0,CU per case of space,10988.0895,False
+Storage,nu,D2-2,0.0,CU per case of space,11031.4399,False
+Storage,nu,D2-3,0.0,CU per case of space,11453.7157,False
+Storage,nu,D2-4,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-5,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-6,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-7,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-8,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-9,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-10,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-11,0.0,CU per case of space,11488.334199184565,False
+Storage,nu,D2-12,0.0,CU per case of space,11782.164510015553,False
+Storage,nu,D2-13,0.0,CU per case of space,11942.0,False
+Storage,nu,D2-14,0.0,CU per case of space,11440.88,False
+Storage,nu,M1-1,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-2,0.0,CU per case of space,796.4443999999996,False
+Storage,nu,M1-3,0.0,CU per case of space,296.8194000000001,False
+Storage,nu,M1-4,0.0,CU per case of space,728.5194,False
+Storage,nu,M1-5,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-6,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-7,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-8,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-9,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-10,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-11,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-12,0.0,CU per case of space,1240.0,False
+Storage,nu,M1-13,0.0,CU per case of space,989.3832,False
+Storage,nu,M1-14,0.0,CU per case of space,620.22,False
+Storage,nu,M2-1,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-2,0.0,CU per case of space,679.0264000000002,False
+Storage,nu,M2-3,1.0730000000000004,CU per case of space,0.0,True
+Storage,nu,M2-4,0.0,CU per case of space,295.00279999999975,False
+Storage,nu,M2-5,0.0,CU per case of space,949.2056999999998,False
+Storage,nu,M2-6,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-7,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-8,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-9,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-10,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-11,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-12,0.0,CU per case of space,1298.0,False
+Storage,nu,M2-13,0.0,CU per case of space,1164.0700000000002,False
+Storage,nu,M2-14,0.0,CU per case of space,649.1899999999999,False
+Storage,nu,M3-1,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-2,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-3,0.0,CU per case of space,475.33090000000004,False
+Storage,nu,M3-4,0.0,CU per case of space,857.9098,False
+Storage,nu,M3-5,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-6,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-7,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-8,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-9,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-10,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-11,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-12,0.0,CU per case of space,1064.0,False
+Storage,nu,M3-13,0.0,CU per case of space,877.8634,False
+Storage,nu,M3-14,0.0,CU per case of space,531.85,False
+Storage,nu,M4-1,0.0,CU per case of space,563.0,False
+Storage,nu,M4-2,0.0,CU per case of space,563.0,False
+Storage,nu,M4-3,0.0,CU per case of space,563.0,False
+Storage,nu,M4-4,0.0,CU per case of space,563.0,False
+Storage,nu,M4-5,0.0,CU per case of space,563.0,False
+Storage,nu,M4-6,0.0,CU per case of space,563.0,False
+Storage,nu,M4-7,0.0,CU per case of space,563.0,False
+Storage,nu,M4-8,0.0,CU per case of space,563.0,False
+Storage,nu,M4-9,0.0,CU per case of space,563.0,False
+Storage,nu,M4-10,0.0,CU per case of space,563.0,False
+Storage,nu,M4-11,0.0,CU per case of space,563.0,False
+Storage,nu,M4-12,0.0,CU per case of space,563.0,False
+Storage,nu,M4-13,0.0,CU per case of space,563.0,False
+Storage,nu,M4-14,0.0,CU per case of space,281.61,False
+Storage,nu,M5-1,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-2,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-3,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-4,0.0,CU per case of space,1543.3035,False
+Storage,nu,M5-5,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-6,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-7,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-8,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-9,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-10,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-11,0.0,CU per case of space,1785.0,False
+Storage,nu,M5-12,0.0,CU per case of space,1766.7200000000003,False
+Storage,nu,M5-13,0.0,CU per case of space,1362.1770000000001,False
+Storage,nu,M5-14,0.0,CU per case of space,892.6,False
+Dock,delta,D1-2,0.0,CU per case/day,2511.9005000000006,False
+Dock,delta,D1-3,0.0,CU per case/day,1899.9239999999995,False
+Dock,delta,D1-4,0.0,CU per case/day,2364.1257,False
+Dock,delta,D1-5,0.0,CU per case/day,1201.7907000000002,False
+Dock,delta,D1-6,0.0,CU per case/day,788.1723,False
+Dock,delta,D1-7,0.0,CU per case/day,1185.9122,False
+Dock,delta,D1-8,0.0,CU per case/day,1316.0172,False
+Dock,delta,D1-9,0.0,CU per case/day,1413.4722,False
+Dock,delta,D1-10,0.0,CU per case/day,1413.7523,False
+Dock,delta,D1-11,0.0,CU per case/day,1272.4731,False
+Dock,delta,D1-12,0.13440104095644534,CU per case/day,0.0,True
+Dock,delta,D1-13,2.7480499999999983,CU per case/day,0.0,True
+Dock,delta,D1-14,0.0,CU per case/day,2127.39,False
+Dock,delta,D2-2,0.0,CU per case/day,2356.1898,False
+Dock,delta,D2-3,0.0,CU per case/day,2328.3199999999997,False
+Dock,delta,D2-4,0.0,CU per case/day,2705.3702000000003,False
+Dock,delta,D2-5,0.0,CU per case/day,1242.6102,False
+Dock,delta,D2-6,0.0,CU per case/day,1117.5108,False
+Dock,delta,D2-7,0.0,CU per case/day,1459.4895,False
+Dock,delta,D2-8,0.0,CU per case/day,1847.7062,False
+Dock,delta,D2-9,0.0,CU per case/day,1598.8296,False
+Dock,delta,D2-10,0.0,CU per case/day,1548.4789,False
+Dock,delta,D2-11,0.0,CU per case/day,1072.8049991845646,False
+Dock,delta,D2-12,0.0,CU per case/day,801.6727108309879,False
+Dock,delta,D2-13,0.0,CU per case/day,639.5707899844479,False
+Dock,delta,D2-14,0.0,CU per case/day,2910.88,False
+Dock,delta,M1-2,0.0,CU per case/day,216.24539999999968,False
+Dock,delta,M1-3,0.0,CU per case/day,169.48730000000046,False
+Dock,delta,M1-4,0.0,CU per case/day,1097.0014,False
+Dock,delta,M1-5,0.0,CU per case/day,1067.1257,False
+Dock,delta,M1-6,0.0,CU per case/day,345.46439999999996,False
+Dock,delta,M1-7,0.0,CU per case/day,325.19939999999997,False
+Dock,delta,M1-8,0.0,CU per case/day,595.5084,False
+Dock,delta,M1-9,0.0,CU per case/day,659.8009999999999,False
+Dock,delta,M1-10,0.0,CU per case/day,696.7547999999999,False
+Dock,delta,M1-11,0.0,CU per case/day,693.1763000000001,False
+Dock,delta,M1-12,0.0,CU per case/day,588.778,False
+Dock,delta,M1-13,0.0,CU per case/day,137.8034,False
+Dock,delta,M1-14,0.775110208191288,CU per case/day,0.0,True
+Dock,delta,M2-2,0.0,CU per case/day,38.24260000000004,False
+Dock,delta,M2-3,0.05805999999999889,CU per case/day,0.0,True
+Dock,delta,M2-4,0.0,CU per case/day,978.0807999999997,False
+Dock,delta,M2-5,0.0,CU per case/day,1298.0,False
+Dock,delta,M2-6,0.0,CU per case/day,857.3263000000003,False
+Dock,delta,M2-7,0.0,CU per case/day,463.9729000000001,False
+Dock,delta,M2-8,0.0,CU per case/day,591.4038,False
+Dock,delta,M2-9,0.0,CU per case/day,657.2162000000001,False
+Dock,delta,M2-10,0.0,CU per case/day,717.7174,False
+Dock,delta,M2-11,0.0,CU per case/day,721.576,False
+Dock,delta,M2-12,0.0,CU per case/day,684.6951,False
+Dock,delta,M2-13,0.0,CU per case/day,423.65560000000005,False
+Dock,delta,M2-14,0.0,CU per case/day,1.0,False
+Dock,delta,M3-2,0.0,CU per case/day,549.2805000000001,False
+Dock,delta,M3-3,0.0,CU per case/day,5.940200000000004,False
+Dock,delta,M3-4,0.0,CU per case/day,921.8479,False
+Dock,delta,M3-5,0.0,CU per case/day,699.0646999999999,False
+Dock,delta,M3-6,0.0,CU per case/day,383.8844,False
+Dock,delta,M3-7,0.0,CU per case/day,406.7338,False
+Dock,delta,M3-8,0.0,CU per case/day,485.8108,False
+Dock,delta,M3-9,0.0,CU per case/day,593.0469,False
+Dock,delta,M3-10,0.0,CU per case/day,551.2133,False
+Dock,delta,M3-11,0.0,CU per case/day,539.269,False
+Dock,delta,M3-12,0.0,CU per case/day,492.97450000000003,False
+Dock,delta,M3-13,0.0,CU per case/day,254.48529999999994,False
+Dock,delta,M3-14,1.756200416382578,CU per case/day,0.0,True
+Dock,delta,M4-2,0.0,CU per case/day,715.2900999999999,False
+Dock,delta,M4-3,0.0,CU per case/day,752.4547,False
+Dock,delta,M4-4,0.0,CU per case/day,709.2329,False
+Dock,delta,M4-5,0.0,CU per case/day,696.6001,False
+Dock,delta,M4-6,0.0,CU per case/day,652.0572,False
+Dock,delta,M4-7,0.0,CU per case/day,678.2,False
+Dock,delta,M4-8,0.0,CU per case/day,683.9250999999999,False
+Dock,delta,M4-9,0.0,CU per case/day,747.1817,False
+Dock,delta,M4-10,0.0,CU per case/day,721.204,False
+Dock,delta,M4-11,0.0,CU per case/day,709.2329,False
+Dock,delta,M4-12,0.0,CU per case/day,696.6001,False
+Dock,delta,M4-13,0.0,CU per case/day,690.3571,False
+Dock,delta,M4-14,0.0,CU per case/day,356.2763,False
+Dock,delta,M5-2,0.0,CU per case/day,763.9331,False
+Dock,delta,M5-3,0.0,CU per case/day,943.1410000000001,False
+Dock,delta,M5-4,0.0,CU per case/day,495.28049999999985,False
+Dock,delta,M5-5,0.0,CU per case/day,826.9613,False
+Dock,delta,M5-6,0.0,CU per case/day,643.6686,False
+Dock,delta,M5-7,0.0,CU per case/day,469.577,False
+Dock,delta,M5-8,0.0,CU per case/day,726.7536,False
+Dock,delta,M5-9,0.0,CU per case/day,944.4775999999999,False
+Dock,delta,M5-10,0.0,CU per case/day,763.4123,False
+Dock,delta,M5-11,0.0,CU per case/day,736.9769999999999,False
+Dock,delta,M5-12,0.0,CU per case/day,773.8962000000001,False
+Dock,delta,M5-13,1.0608000000000004,CU per case/day,0.0,True
+Dock,delta,M5-14,2.121600000000001,CU per case/day,0.0,True
+Market fill rate,phi,M1,0.0,CU per case of allowance,477.61830500000036,False
+Market fill rate,phi,M2,0.0,CU per case of allowance,474.9449750000004,False
+Market fill rate,phi,M3,0.0,CU per case of allowance,397.2631400000003,False
+Market fill rate,phi,M4,0.0,CU per case of allowance,209.52998000000017,False
+Market fill rate,phi,M5,0.0,CU per case of allowance,764.1384100000007,False
+Ending stock,eps,D1-F1,10.73542,CU per case,0.0,True
+Ending stock,eps,D1-F2,7.72582,CU per case,0.0,True
+Ending stock,eps,D2-F1,12.04562,CU per case,0.0,True
+Ending stock,eps,D2-F2,4.41182,CU per case,0.0,True
+Ending stock,eps,M1-F1,14.967450208191288,CU per case,0.0,True
+Ending stock,eps,M1-F2,10.938150208191285,CU per case,0.0,True
+Ending stock,eps,M2-F1,14.699139999999998,CU per case,0.0,True
+Ending stock,eps,M2-F2,10.065439999999997,CU per case,0.0,True
+Ending stock,eps,M3-F1,16.28835958361742,CU per case,0.0,True
+Ending stock,eps,M3-F2,14.108260416382578,CU per case,0.0,True
+Ending stock,eps,M4-F1,16.355130208191287,CU per case,0.0,True
+Ending stock,eps,M4-F2,12.57472,CU per case,0.0,True
+Ending stock,eps,M5-F1,17.429569167234842,CU per case,0.0,True
+Ending stock,eps,M5-F2,12.45667,CU per case,0.0,True
+Overtime cap,psi,P1-1,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-2,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-3,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-4,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-5,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-6,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-7,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-8,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-9,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-10,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-11,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-12,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-13,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P1-14,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-1,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-2,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-3,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-4,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-5,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-6,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-7,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-8,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-9,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-10,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-11,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-12,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-13,0.0,CU per line hour,4.0,False
+Overtime cap,psi,P2-14,0.0,CU per line hour,4.0,False
+Lost-sales limit,xi,M1-F1-1,0.0,CU per case,478.7904,False
+Lost-sales limit,xi,M1-F1-2,0.0,CU per case,434.1385,False
+Lost-sales limit,xi,M1-F1-3,0.0,CU per case,426.8101,False
+Lost-sales limit,xi,M1-F1-4,0.0,CU per case,431.7,False
+Lost-sales limit,xi,M1-F1-5,0.0,CU per case,511.4806,False
+Lost-sales limit,xi,M1-F1-6,0.0,CU per case,653.4949,False
+Lost-sales limit,xi,M1-F1-7,0.0,CU per case,669.7907,False
+Lost-sales limit,xi,M1-F1-8,0.0,CU per case,478.7904,False
+Lost-sales limit,xi,M1-F1-9,0.0,CU per case,434.1385,False
+Lost-sales limit,xi,M1-F1-10,0.0,CU per case,403.6209,False
+Lost-sales limit,xi,M1-F1-11,0.0,CU per case,408.2451,False
+Lost-sales limit,xi,M1-F1-12,0.0,CU per case,483.6911,False
+Lost-sales limit,xi,M1-F1-13,0.0,CU per case,617.9896,False
+Lost-sales limit,xi,M1-F1-14,0.0,CU per case,633.4,False
+Lost-sales limit,xi,M1-F2-1,0.0,CU per case,165.7012,False
+Lost-sales limit,xi,M1-F2-2,0.0,CU per case,146.0605,False
+Lost-sales limit,xi,M1-F2-3,0.0,CU per case,144.0776,False
+Lost-sales limit,xi,M1-F2-4,0.0,CU per case,142.9986,False
+Lost-sales limit,xi,M1-F2-5,0.0,CU per case,172.8743,False
+Lost-sales limit,xi,M1-F2-6,0.0,CU per case,241.0407,False
+Lost-sales limit,xi,M1-F2-7,0.0,CU per case,245.0099,False
+Lost-sales limit,xi,M1-F2-8,0.0,CU per case,165.7012,False
+Lost-sales limit,xi,M1-F2-9,0.0,CU per case,146.0605,False
+Lost-sales limit,xi,M1-F2-10,0.0,CU per case,139.6243,False
+Lost-sales limit,xi,M1-F2-11,0.0,CU per case,138.5786,False
+Lost-sales limit,xi,M1-F2-12,0.0,CU per case,167.5309,False
+Lost-sales limit,xi,M1-F2-13,0.0,CU per case,233.5902,False
+Lost-sales limit,xi,M1-F2-14,0.0,CU per case,237.4368,False
+Lost-sales limit,xi,M2-F1-1,0.0,CU per case,507.1024,False
+Lost-sales limit,xi,M2-F1-2,0.0,CU per case,461.8409,False
+Lost-sales limit,xi,M2-F1-3,0.0,CU per case,446.6415,False
+Lost-sales limit,xi,M2-F1-4,0.0,CU per case,445.6774,False
+Lost-sales limit,xi,M2-F1-5,0.0,CU per case,472.2197,False
+Lost-sales limit,xi,M2-F1-6,0.0,CU per case,560.0733,False
+Lost-sales limit,xi,M2-F1-7,0.0,CU per case,594.4427,False
+Lost-sales limit,xi,M2-F1-8,0.0,CU per case,507.1024,False
+Lost-sales limit,xi,M2-F1-9,0.0,CU per case,461.8409,False
+Lost-sales limit,xi,M2-F1-10,0.0,CU per case,414.9023,False
+Lost-sales limit,xi,M2-F1-11,0.0,CU per case,414.0067,False
+Lost-sales limit,xi,M2-F1-12,0.0,CU per case,438.6628,False
+Lost-sales limit,xi,M2-F1-13,0.0,CU per case,520.2734,False
+Lost-sales limit,xi,M2-F1-14,0.0,CU per case,552.2004,False
+Lost-sales limit,xi,M2-F2-1,0.0,CU per case,199.4938,False
+Lost-sales limit,xi,M2-F2-2,0.0,CU per case,178.9429,False
+Lost-sales limit,xi,M2-F2-3,0.0,CU per case,172.3321,False
+Lost-sales limit,xi,M2-F2-4,0.0,CU per case,169.2446,False
+Lost-sales limit,xi,M2-F2-5,0.0,CU per case,181.9832,False
+Lost-sales limit,xi,M2-F2-6,0.0,CU per case,229.3947,False
+Lost-sales limit,xi,M2-F2-7,0.0,CU per case,239.5844,False
+Lost-sales limit,xi,M2-F2-8,0.0,CU per case,199.4938,False
+Lost-sales limit,xi,M2-F2-9,0.0,CU per case,178.9429,False
+Lost-sales limit,xi,M2-F2-10,0.0,CU per case,165.3803,False
+Lost-sales limit,xi,M2-F2-11,0.0,CU per case,162.4173,False
+Lost-sales limit,xi,M2-F2-12,0.0,CU per case,174.6421,False
+Lost-sales limit,xi,M2-F2-13,0.0,CU per case,220.141,False
+Lost-sales limit,xi,M2-F2-14,0.0,CU per case,229.9196,False
+Lost-sales limit,xi,M3-F1-1,0.0,CU per case,377.6769,False
+Lost-sales limit,xi,M3-F1-2,0.0,CU per case,377.4758,False
+Lost-sales limit,xi,M3-F1-3,0.0,CU per case,332.5412,False
+Lost-sales limit,xi,M3-F1-4,0.0,CU per case,382.5789,False
+Lost-sales limit,xi,M3-F1-5,0.0,CU per case,414.4854,False
+Lost-sales limit,xi,M3-F1-6,0.0,CU per case,487.4025,False
+Lost-sales limit,xi,M3-F1-7,0.0,CU per case,465.2308,False
+Lost-sales limit,xi,M3-F1-8,0.0,CU per case,424.6676,False
+Lost-sales limit,xi,M3-F1-9,0.0,CU per case,335.707,False
+Lost-sales limit,xi,M3-F1-10,0.0,CU per case,373.9161,False
+Lost-sales limit,xi,M3-F1-11,0.0,CU per case,382.5789,False
+Lost-sales limit,xi,M3-F1-12,0.0,CU per case,414.4854,False
+Lost-sales limit,xi,M3-F1-13,0.0,CU per case,433.4699,False
+Lost-sales limit,xi,M3-F1-14,0.0,CU per case,523.115,False
+Lost-sales limit,xi,M3-F2-1,0.0,CU per case,151.2872,False
+Lost-sales limit,xi,M3-F2-2,0.0,CU per case,137.2437,False
+Lost-sales limit,xi,M3-F2-3,0.0,CU per case,136.8495,False
+Lost-sales limit,xi,M3-F2-4,0.0,CU per case,142.1521,False
+Lost-sales limit,xi,M3-F2-5,0.0,CU per case,156.5401,False
+Lost-sales limit,xi,M3-F2-6,0.0,CU per case,192.7131,False
+Lost-sales limit,xi,M3-F2-7,0.0,CU per case,192.0354,False
+Lost-sales limit,xi,M3-F2-8,0.0,CU per case,153.5216,False
+Lost-sales limit,xi,M3-F2-9,0.0,CU per case,135.2461,False
+Lost-sales limit,xi,M3-F2-10,0.0,CU per case,138.8706,False
+Lost-sales limit,xi,M3-F2-11,0.0,CU per case,142.1521,False
+Lost-sales limit,xi,M3-F2-12,0.0,CU per case,156.5401,False
+Lost-sales limit,xi,M3-F2-13,0.0,CU per case,189.9082,False
+Lost-sales limit,xi,M3-F2-14,0.0,CU per case,194.8716,False
+Lost-sales limit,xi,M4-F1-1,0.0,CU per case,204.4915,False
+Lost-sales limit,xi,M4-F1-2,0.0,CU per case,212.3217,False
+Lost-sales limit,xi,M4-F1-3,0.0,CU per case,180.0081,False
+Lost-sales limit,xi,M4-F1-4,0.0,CU per case,216.6829,False
+Lost-sales limit,xi,M4-F1-5,0.0,CU per case,223.0646,False
+Lost-sales limit,xi,M4-F1-6,0.0,CU per case,252.0767,False
+Lost-sales limit,xi,M4-F1-7,0.0,CU per case,233.176,False
+Lost-sales limit,xi,M4-F1-8,0.0,CU per case,236.4598,False
+Lost-sales limit,xi,M4-F1-9,0.0,CU per case,183.6168,False
+Lost-sales limit,xi,M4-F1-10,0.0,CU per case,208.1488,False
+Lost-sales limit,xi,M4-F1-11,0.0,CU per case,216.6829,False
+Lost-sales limit,xi,M4-F1-12,0.0,CU per case,223.0646,False
+Lost-sales limit,xi,M4-F1-13,0.0,CU per case,217.997,False
+Lost-sales limit,xi,M4-F1-14,0.0,CU per case,269.6286,False
+Lost-sales limit,xi,M4-F2-1,0.0,CU per case,76.1103,False
+Lost-sales limit,xi,M4-F2-2,0.0,CU per case,72.3882,False
+Lost-sales limit,xi,M4-F2-3,0.0,CU per case,67.5372,False
+Lost-sales limit,xi,M4-F2-4,0.0,CU per case,74.0842,False
+Lost-sales limit,xi,M4-F2-5,0.0,CU per case,80.3353,False
+Lost-sales limit,xi,M4-F2-6,0.0,CU per case,95.8661,False
+Lost-sales limit,xi,M4-F2-7,0.0,CU per case,88.624,False
+Lost-sales limit,xi,M4-F2-8,0.0,CU per case,79.6151,False
+Lost-sales limit,xi,M4-F2-9,0.0,CU per case,69.2015,False
+Lost-sales limit,xi,M4-F2-10,0.0,CU per case,70.6472,False
+Lost-sales limit,xi,M4-F2-11,0.0,CU per case,74.0842,False
+Lost-sales limit,xi,M4-F2-12,0.0,CU per case,80.3353,False
+Lost-sales limit,xi,M4-F2-13,0.0,CU per case,91.6459,False
+Lost-sales limit,xi,M4-F2-14,0.0,CU per case,92.7051,False
+Lost-sales limit,xi,M5-F1-1,0.0,CU per case,857.4838,False
+Lost-sales limit,xi,M5-F1-2,0.0,CU per case,831.2293,False
+Lost-sales limit,xi,M5-F1-3,0.0,CU per case,652.2202,False
+Lost-sales limit,xi,M5-F1-4,0.0,CU per case,841.9835,False
+Lost-sales limit,xi,M5-F1-5,0.0,CU per case,948.3263,False
+Lost-sales limit,xi,M5-F1-6,0.0,CU per case,865.3288,False
+Lost-sales limit,xi,M5-F1-7,0.0,CU per case,1062.4873,False
+Lost-sales limit,xi,M5-F1-8,0.0,CU per case,857.4838,False
+Lost-sales limit,xi,M5-F1-9,0.0,CU per case,655.7722,False
+Lost-sales limit,xi,M5-F1-10,0.0,CU per case,826.7269,False
+Lost-sales limit,xi,M5-F1-11,0.0,CU per case,841.9835,False
+Lost-sales limit,xi,M5-F1-12,0.0,CU per case,748.1523,False
+Lost-sales limit,xi,M5-F1-13,0.0,CU per case,1096.8543,False
+Lost-sales limit,xi,M5-F1-14,0.0,CU per case,1062.4873,False
+Lost-sales limit,xi,M5-F2-1,0.0,CU per case,200.7626,False
+Lost-sales limit,xi,M5-F2-2,0.0,CU per case,189.8376,False
+Lost-sales limit,xi,M5-F2-3,0.0,CU per case,189.6388,False
+Lost-sales limit,xi,M5-F2-4,0.0,CU per case,206.0395,False
+Lost-sales limit,xi,M5-F2-5,0.0,CU per case,251.4089,False
+Lost-sales limit,xi,M5-F2-6,0.0,CU per case,276.0026,False
+Lost-sales limit,xi,M5-F2-7,0.0,CU per case,252.9357,False
+Lost-sales limit,xi,M5-F2-8,0.0,CU per case,200.7626,False
+Lost-sales limit,xi,M5-F2-9,0.0,CU per case,184.7502,False
+Lost-sales limit,xi,M5-F2-10,0.0,CU per case,194.8608,False
+Lost-sales limit,xi,M5-F2-11,0.0,CU per case,206.0395,False
+Lost-sales limit,xi,M5-F2-12,0.0,CU per case,244.6715,False
+Lost-sales limit,xi,M5-F2-13,0.0,CU per case,283.6027,False
+Lost-sales limit,xi,M5-F2-14,0.0,CU per case,252.9357,False

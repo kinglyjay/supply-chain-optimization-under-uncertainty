@@ -1,0 +1,12 @@
+Model,Engine,Variables,Seconds,Gap
+"Layer 5: Workforce block, per-case trucks (Stage A)",HiGHS,,587.9901240000036,0.0025084262957048
+"Layer 5: Plan first, truck afterwards (Stage B)",HiGHS,,1008.1938358999324,0.0156802215775526
+"Layer 5: 4b plan, then workers and trucks",HiGHS,,802.7772920000134,0.012757068762448
+Layer 5: Integrated model (Stage C),HiGHS,,1008.619470900041,0.0720773490909503
+"Layer 5: Truck block, no workforce",HiGHS,,408.9492155999178,0.028724393098228
+Stochastic: EV problem,cplex,3570.0,1813.5,0.0092049469437754
+"Stochastic: stochastic program, 5 scenarios",cplex,18390.0,1802.7,0.0301824683557684
+"Stochastic: stochastic program, 30 scenarios",cplex,107640.0,1804.0,0.3543862075384837
+"Layer 5, 7-day horizon",cplex,1069.0,8.9,0.0009999456747622
+"Layer 5, 14-day horizon",cplex,2133.0,604.3,0.0155251857960591
+"Layer 5, 21-day horizon",cplex,3197.0,602.9,0.0243021270666041

@@ -1,0 +1,17 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_baseline.py
+EXIT CODE: 0
+SECONDS: 10.9
+
+ Day Hand: M, D, P stock  Simulated Hand: made, P-D, D-M Simulated  Match
+   1             0, 0, 0    0, 0, 0           65, 65, 20 65, 65, 20   Yes
+   2           10, 40, 0  10, 40, 0             0, 0, 25   0, 0, 25   Yes
+   3           25, 20, 0  25, 20, 0           20, 20, 20 20, 20, 20   Yes
+   4           35, 40, 0  35, 40, 0              0, 0, 0    0, 0, 0   Yes
+   5          25, 40, 20 25, 40, 20             20, 0, 0   20, 0, 0   Yes
+Base, C = 1.75           per-case  1,345,916.98  whole-truck  1,454,341.75  changeovers  34  lowest fill 1.0000  physical checks pass
+C = 1.5                  per-case  1,324,352.47  whole-truck  1,432,777.24  changeovers  37  lowest fill 1.0000  physical checks pass
+C = 2.0                  per-case  1,355,321.94  whole-truck  1,463,746.71  changeovers  28  lowest fill 1.0000  physical checks pass
+Realistic-cost preset    per-case    621,765.87  whole-truck    730,190.64  changeovers  34  lowest fill 1.0000  physical checks pass
+
+Reports written to C:\Users\Jayaram\Downloads\matheconproject\results\baseline
+

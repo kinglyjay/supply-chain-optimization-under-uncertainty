@@ -1,0 +1,9 @@
+Resource,Binding rows,Largest price,Average price
+Crew hours (CU per line hour),33,119.11855186233596,43.471868456462545
+Dock (CU per case),1,9.638700000000002,9.638700000000002
+Ending stock (CU per case),14,22.784845500000003,14.177859142857143
+Line hours (CU per hour),1,450.0,450.0
+Open-shift hours (CU per hour),45,1429.4226223480316,508.09432338713304
+Shift time split (CU per hour),26,1429.4226223480316,513.8346725792328
+Storage (CU per case),2,18.927175999999996,17.779238
+Truck space (CU per case),181,40.411281,5.670691983425414

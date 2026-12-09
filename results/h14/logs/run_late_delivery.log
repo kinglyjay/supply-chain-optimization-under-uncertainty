@@ -1,0 +1,18 @@
+                          Model  Existing objective  Late delivery switched off           Same
+                  Continuous LP       361447.151768               361447.151768            Yes
+                        4b MILP       370901.467205               370901.467205            Yes
+Continuous LP, late delivery on       361447.151768                         NaN  change -62.29
+      4b MILP, late delivery on       370901.467205                         NaN change -144.48
+                                 Plan  Total objective  On-time fill rate  Eventual fill rate  Late cases    Lost  Total late-delivery penalty  Total expected churn cost  Total lost-sales penalty
+                        Continuous LP    361384.859805           0.995601            1.000000    204.4166  0.0000                     408.8332                 407.881655                  0.000000
+                              4b MILP    370756.983723           0.995601            1.000000    204.4166  0.0000                     408.8332                 407.881655                  0.000000
+                   Layer 5 integrated    489750.808250           0.960343            1.000000   1842.8626  0.0000                    3748.0592                4709.540837                  0.000000
+Layer 5 integrated, late off (Task 6)    494743.128666           0.999547            0.999547      0.0000 21.0669                       0.0000                   0.000000                646.777004
+                          Case  Total objective  On-time fill rate  Late cases  Lost cases  Late-delivery cost  Expected churn cost
+                 Base settings    370756.983723           0.995601  204.416600         0.0          408.833200           407.881655
+           Late penalties x0.5    370378.649464           0.982046  834.298458         0.0          834.298458          2010.812530
+             Late penalties x2    370901.467205           1.000000    0.000000         0.0            0.000000             0.000000
+      Churn probabilities x0.5    370186.634602           0.981503  859.576400         0.0         1719.152800          1154.368813
+        Churn probabilities x2    370901.467205           1.000000    0.000000         0.0            0.000000             0.000000
+CLV 12 x margin (illustrative)    370901.467205           1.000000    0.000000         0.0            0.000000             0.000000
+Checks: 389 of 389 passed; reconciliation all pass

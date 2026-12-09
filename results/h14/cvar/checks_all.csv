@@ -1,0 +1,82 @@
+group,check,passed,detail
+Hand example and CVaR arithmetic,"lambda 0: 1 worker, expected cost 27.2 (hand-worked)",True,27.2000
+Hand example and CVaR arithmetic,"lambda 0.25: 2 workers, objective 29.2 + 0.25 x 58 = 43.7 (hand-worked)",True,43.7000
+Hand example and CVaR arithmetic,model's CVaR (Rockafellar-Uryasev) = CVaR computed directly from the scenario costs,True,
+Hand example and CVaR arithmetic,30 equal scenarios: CVaR95 = (worst + half the second worst) / 1.5,True,
+SP: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+SP: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 479,622.3635, recalculated 479,622.3635"
+SP: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+SP: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,SP: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.25 group 1 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.25 group 1 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 482,573.7020, recalculated 482,573.7020"
+lambda 0.25 group 1 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.25 group 1 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.25 group 1 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.25 group 2 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.25 group 2 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 480,267.9782, recalculated 480,267.9782"
+lambda 0.25 group 2 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.25 group 2 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.25 group 2 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.25 group 3 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.25 group 3 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 485,862.4296, recalculated 485,862.4296"
+lambda 0.25 group 3 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.25 group 3 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.25 group 3 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.5 group 1 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.5 group 1 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 490,933.8559, recalculated 490,933.8559"
+lambda 0.5 group 1 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.5 group 1 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.5 group 1 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.5 group 2 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.5 group 2 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 479,996.8151, recalculated 479,996.8151"
+lambda 0.5 group 2 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.5 group 2 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.5 group 2 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 0.5 group 3 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 0.5 group 3 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 484,721.3582, recalculated 484,721.3582"
+lambda 0.5 group 3 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 0.5 group 3 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 0.5 group 3 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 1 group 1 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 1 group 1 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 493,129.5625, recalculated 493,129.5625"
+lambda 1 group 1 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 1 group 1 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 1 group 1 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 1 group 2 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 1 group 2 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 479,988.6268, recalculated 479,988.6268"
+lambda 1 group 2 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 1 group 2 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 1 group 2 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 1 group 3 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 1 group 3 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 486,446.9977, recalculated 486,446.9977"
+lambda 1 group 3 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 1 group 3 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 1 group 3 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 2 group 1 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 2 group 1 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 493,297.5649, recalculated 493,297.5649"
+lambda 2 group 1 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 2 group 1 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 2 group 1 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 2 group 2 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 2 group 2 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 480,177.5059, recalculated 480,177.5059"
+lambda 2 group 2 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 2 group 2 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 2 group 2 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+lambda 2 group 3 plan: Stochastic structure,scenario probabilities sum to 1,True,sum 1.000000000000
+lambda 2 group 3 plan: Stochastic structure,expected cost = sum of probability x scenario cost,True,"reported 487,447.0519, recalculated 487,447.0519"
+lambda 2 group 3 plan: Stochastic structure,nonanticipativity: stage-1 decisions are identical in every scenario,True,largest difference 0.0 (none)
+lambda 2 group 3 plan: Stochastic structure,every scenario uses the reported stage-1 plan,True,largest difference 0
+Candidate plans,lambda 2 group 3 plan: every scenario plan passes the independent checks (1894 checks),True,0 failed
+CVaR results,lambda 0: chosen objective is at or above the proven lower bound,True,"objective 479,622.36, bound 470,757.02"
+CVaR results,lambda 0: CVaR from the Rockafellar-Uryasev LP = CVaR computed directly,True,"LP 532,929.4731, direct 532,929.4731"
+CVaR results,lambda 0.25: chosen objective is at or above the proven lower bound,True,"objective 612,854.73, bound 595,070.54"
+CVaR results,lambda 0.25: CVaR from the Rockafellar-Uryasev LP = CVaR computed directly,True,"LP 532,929.4731, direct 532,929.4731"
+CVaR results,lambda 0.5: chosen objective is at or above the proven lower bound,True,"objective 745,918.83, bound 719,384.07"
+CVaR results,lambda 0.5: CVaR from the Rockafellar-Uryasev LP = CVaR computed directly,True,"LP 531,301.6937, direct 531,301.6937"
+CVaR results,lambda 1: chosen objective is at or above the proven lower bound,True,"objective 1,011,569.67, bound 968,011.12"
+CVaR results,lambda 1: CVaR from the Rockafellar-Uryasev LP = CVaR computed directly,True,"LP 531,301.6937, direct 531,301.6937"
+CVaR results,lambda 2: chosen objective is at or above the proven lower bound,True,"objective 1,542,871.37, bound 1,465,265.22"
+CVaR results,lambda 2: CVaR from the Rockafellar-Uryasev LP = CVaR computed directly,True,"LP 531,301.6937, direct 531,301.6937"
+CVaR results,"as lambda rises, the chosen plan's expected cost never falls and its CVaR never rises",True,
+CVaR results,lambda 0 chooses the plan with the lowest expected cost (Task 7's SP or better),True,"SP: 479,622.36; SP 479,622.36"

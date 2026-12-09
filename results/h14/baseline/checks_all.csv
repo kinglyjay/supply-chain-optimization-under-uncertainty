@@ -1,0 +1,133 @@
+case,kind,group,check,passed,detail
+"Base, C = 1.75",physical rule,Non-negativity,production are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",physical rule,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",physical rule,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",physical rule,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",physical rule,Non-negativity,overtime is not negative,True,
+"Base, C = 1.75",physical rule,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+"Base, C = 1.75",physical rule,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 63,288.46, sold 46,469.90, ending stock 16,818.56, gap 0.00e+00"
+"Base, C = 1.75",physical rule,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+"Base, C = 1.75",physical rule,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Base, C = 1.75",physical rule,Capacity,line hours are within capacity every day,True,largest excess -1.50e+00 hours
+"Base, C = 1.75",physical rule,Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+"Base, C = 1.75",physical rule,Capacity,plant storage is within capacity every day,True,largest excess -240.46 cases
+"Base, C = 1.75",physical rule,Capacity,DC storage is within capacity every day,True,largest excess -3748.78 cases
+"Base, C = 1.75",physical rule,Capacity,market storage is within capacity every day,True,largest excess -247.55 cases
+"Base, C = 1.75",physical rule,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Base, C = 1.75",outcome of the rules,Ending stock,every node ends the horizon at or above its target,False,largest shortfall 3.35e+02 cases
+"Base, C = 1.75",physical rule,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Base, C = 1.75",physical rule,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Base, C = 1.75",physical rule,Transportation timing,no shipment is dated outside the horizon,True,
+"Base, C = 1.75",physical rule,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+"Base, C = 1.75",physical rule,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Base, C = 1.75",physical rule,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Base, C = 1.75",outcome of the rules,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Base, C = 1.75",physical rule,Objective,objective matches a recalculation from the tables,True,"solver 914,319.8741, recalculated 914,319.8741"
+"Base, C = 1.75",physical rule,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"Base, C = 1.75",physical rule,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Base, C = 1.75",physical rule,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Base, C = 1.75",physical rule,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Base, C = 1.75",physical rule,Setup logic,the state after day 21 matches the walk,True,0 violations
+"Base, C = 1.75",physical rule,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Base, C = 1.75",physical rule,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+"Base, C = 1.75",physical rule,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 8,349.8800, recalculated 8,349.8800"
+"Base, C = 1.75",physical rule,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 922,669.7541"
+C = 1.5,physical rule,Non-negativity,production are not negative,True,lowest 0.00e+00
+C = 1.5,physical rule,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+C = 1.5,physical rule,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+C = 1.5,physical rule,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 1.5,physical rule,Non-negativity,overtime is not negative,True,
+C = 1.5,physical rule,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+C = 1.5,physical rule,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 63,288.46, sold 46,469.90, ending stock 16,818.56, gap 0.00e+00"
+C = 1.5,physical rule,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+C = 1.5,physical rule,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 1.5,physical rule,Capacity,line hours are within capacity every day,True,largest excess -1.50e+00 hours
+C = 1.5,physical rule,Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+C = 1.5,physical rule,Capacity,plant storage is within capacity every day,True,largest excess -240.46 cases
+C = 1.5,physical rule,Capacity,DC storage is within capacity every day,True,largest excess -3748.78 cases
+C = 1.5,physical rule,Capacity,market storage is within capacity every day,True,largest excess -247.55 cases
+C = 1.5,physical rule,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 1.5,outcome of the rules,Ending stock,every node ends the horizon at or above its target,False,largest shortfall 3.35e+02 cases
+C = 1.5,physical rule,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 1.5,physical rule,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 1.5,physical rule,Transportation timing,no shipment is dated outside the horizon,True,
+C = 1.5,physical rule,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+C = 1.5,physical rule,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 1.5,physical rule,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 1.5,outcome of the rules,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 1.5,physical rule,Objective,objective matches a recalculation from the tables,True,"solver 905,648.0693, recalculated 905,648.0693"
+C = 1.5,physical rule,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+C = 1.5,physical rule,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+C = 1.5,physical rule,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+C = 1.5,physical rule,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+C = 1.5,physical rule,Setup logic,the state after day 21 matches the walk,True,0 violations
+C = 1.5,physical rule,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 1.5,physical rule,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+C = 1.5,physical rule,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 9,186.2000, recalculated 9,186.2000"
+C = 1.5,physical rule,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 914,834.2693"
+C = 2.0,physical rule,Non-negativity,production are not negative,True,lowest 0.00e+00
+C = 2.0,physical rule,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+C = 2.0,physical rule,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+C = 2.0,physical rule,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 2.0,physical rule,Non-negativity,overtime is not negative,True,
+C = 2.0,physical rule,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+C = 2.0,physical rule,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 63,288.46, sold 46,469.90, ending stock 16,818.56, gap -3.64e-12"
+C = 2.0,physical rule,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+C = 2.0,physical rule,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 2.0,physical rule,Capacity,line hours are within capacity every day,True,largest excess -1.50e+00 hours
+C = 2.0,physical rule,Capacity,overtime is within its cap,True,largest excess 3.55e-15 hours
+C = 2.0,physical rule,Capacity,plant storage is within capacity every day,True,largest excess -240.46 cases
+C = 2.0,physical rule,Capacity,DC storage is within capacity every day,True,largest excess -3748.78 cases
+C = 2.0,physical rule,Capacity,market storage is within capacity every day,True,largest excess -247.55 cases
+C = 2.0,physical rule,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 2.0,outcome of the rules,Ending stock,every node ends the horizon at or above its target,False,largest shortfall 3.35e+02 cases
+C = 2.0,physical rule,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 2.0,physical rule,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 2.0,physical rule,Transportation timing,no shipment is dated outside the horizon,True,
+C = 2.0,physical rule,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+C = 2.0,physical rule,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 2.0,physical rule,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 2.0,outcome of the rules,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 2.0,physical rule,Objective,objective matches a recalculation from the tables,True,"solver 921,247.5779, recalculated 921,247.5779"
+C = 2.0,physical rule,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+C = 2.0,physical rule,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+C = 2.0,physical rule,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+C = 2.0,physical rule,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+C = 2.0,physical rule,Setup logic,the state after day 21 matches the walk,True,0 violations
+C = 2.0,physical rule,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 2.0,physical rule,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+C = 2.0,physical rule,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+C = 2.0,physical rule,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 928,554.2779"
+Realistic-cost preset,physical rule,Non-negativity,production are not negative,True,lowest 0.00e+00
+Realistic-cost preset,physical rule,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+Realistic-cost preset,physical rule,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+Realistic-cost preset,physical rule,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Realistic-cost preset,physical rule,Non-negativity,overtime is not negative,True,
+Realistic-cost preset,physical rule,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+Realistic-cost preset,physical rule,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 63,288.46, sold 46,469.90, ending stock 16,818.56, gap 0.00e+00"
+Realistic-cost preset,physical rule,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+Realistic-cost preset,physical rule,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Realistic-cost preset,physical rule,Capacity,line hours are within capacity every day,True,largest excess -1.50e+00 hours
+Realistic-cost preset,physical rule,Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+Realistic-cost preset,physical rule,Capacity,plant storage is within capacity every day,True,largest excess -240.46 cases
+Realistic-cost preset,physical rule,Capacity,DC storage is within capacity every day,True,largest excess -3748.78 cases
+Realistic-cost preset,physical rule,Capacity,market storage is within capacity every day,True,largest excess -247.55 cases
+Realistic-cost preset,physical rule,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Realistic-cost preset,outcome of the rules,Ending stock,every node ends the horizon at or above its target,False,largest shortfall 3.35e+02 cases
+Realistic-cost preset,physical rule,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Realistic-cost preset,physical rule,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Realistic-cost preset,physical rule,Transportation timing,no shipment is dated outside the horizon,True,
+Realistic-cost preset,physical rule,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+Realistic-cost preset,physical rule,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Realistic-cost preset,physical rule,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Realistic-cost preset,outcome of the rules,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Realistic-cost preset,physical rule,Objective,objective matches a recalculation from the tables,True,"solver 413,263.8847, recalculated 413,263.8847"
+Realistic-cost preset,physical rule,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+Realistic-cost preset,physical rule,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Realistic-cost preset,physical rule,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Realistic-cost preset,physical rule,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Realistic-cost preset,physical rule,Setup logic,the state after day 21 matches the walk,True,0 violations
+Realistic-cost preset,physical rule,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Realistic-cost preset,physical rule,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Realistic-cost preset,physical rule,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 8,349.8800, recalculated 8,349.8800"
+Realistic-cost preset,physical rule,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 421,613.7647"

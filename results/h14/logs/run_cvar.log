@@ -1,0 +1,9 @@
+CVaR hand example and arithmetic: all pass
+Task 7 plans loaded: EEV, Group 1 plan, Group 2 plan, Group 3 plan, SP
+Saved CVaR plans reloaded: 12
+lambda 0: SP; E 479,622.36; CVaR95 532,929.47; worst 533,669.90 (scenario 30); gap 1.85%
+lambda 0.25: SP; E 479,622.36; CVaR95 532,929.47; worst 533,669.90 (scenario 30); gap 2.90%
+lambda 0.5: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 3.56%
+lambda 1: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 4.31%
+lambda 2: lambda 0.25 group 2 plan; E 480,267.98; CVaR95 531,301.69; worst 532,285.92 (scenario 25); gap 5.03%
+Checks: 81 of 81 passed

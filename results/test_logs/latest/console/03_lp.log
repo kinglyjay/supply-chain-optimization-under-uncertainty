@@ -1,0 +1,31 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_lp.py
+EXIT CODE: 0
+SECONDS: 12.7
+
+                                 Example Hand answer Solver answer Match
+          E1 lead times force a shortage      1120.0        1120.0   Yes
+  E2 stock waits at the cheaper location       130.0         130.0   Yes
+ E3a no fill-rate target: lose all sales        10.0          10.0   Yes
+              E3b fill-rate target binds        50.0          50.0   Yes
+   E4 opening pipeline and opening stock         8.0           8.0   Yes
+E5 empty pipeline makes day 1 impossible  infeasible    infeasible   Yes
+E6 in-transit stock pays no holding cost        15.0          15.0   Yes
+           E7 ending stock must be built        30.0          30.0   Yes
+    E8 opening market stock serves day 1         2.0           2.0   Yes
+  E9 overtime is cheaper than lost sales       115.0         115.0   Yes
+   E10 a dock limit caps what can arrive       436.0         436.0   Yes
+
+No market stock and an empty pipeline: infeasible
+base               optimal  objective     534,614.33  checks 26/26  0.11s
+no_truck_cost      optimal  objective     318,348.27  checks 26/26  0.12s
+no_ending_stock    optimal  objective     489,590.68  checks 25/25  0.12s
+no_overtime        optimal  objective     534,614.33  checks 24/24  0.11s
+no_dock            optimal  objective     533,756.37  checks 25/25  0.11s
+tight_c150         optimal  objective     537,624.18  checks 26/26  0.11s
+loose_c200         optimal  objective     533,981.07  checks 26/26  0.11s
+realistic_costs    optimal  objective     488,711.03  checks 26/26  0.11s
+cost_share_70      optimal  objective   1,669,606.50  checks 26/26  0.12s
+task2_literal      optimal  objective     289,562.18  checks 21/21  0.08s
+
+Reports written to C:\Users\Jayaram\Downloads\matheconproject\results\lp
+

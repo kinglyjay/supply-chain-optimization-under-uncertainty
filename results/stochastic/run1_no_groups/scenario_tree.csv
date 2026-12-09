@@ -1,0 +1,32 @@
+node,stage,parent,scenario_id,probability,information
+root,1,,,1.0,"Forecasts only. Shifts, workers and regular truck trips are fixed here."
+leaf_1,2,root,1,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_2,2,root,2,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_3,2,root,3,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_4,2,root,4,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_5,2,root,5,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P1, days 13-14"
+leaf_6,2,root,6,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_7,2,root,7,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_8,2,root,8,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_9,2,root,9,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_10,2,root,10,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P2, days 1-3"
+leaf_11,2,root,11,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_12,2,root,12,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_13,2,root,13,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_14,2,root,14,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_15,2,root,15,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P1, days 5-8"
+leaf_16,2,root,16,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_17,2,root,17,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_18,2,root,18,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_19,2,root,19,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_20,2,root,20,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P2, days 12-13"
+leaf_21,2,root,21,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_22,2,root,22,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_23,2,root,23,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_24,2,root,24,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_25,2,root,25,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P1, days 11-13"
+leaf_26,2,root,26,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_27,2,root,27,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_28,2,root,28,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_29,2,root,29,0.0333333333333333,All demand for days 1-21 and any outage revealed before day 1; no outage
+leaf_30,2,root,30,0.0333333333333333,"All demand for days 1-21 and any outage revealed before day 1; outage at P2, days 2-5"

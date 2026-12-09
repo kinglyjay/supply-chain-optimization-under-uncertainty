@@ -1,0 +1,13 @@
+check,passed,detail
+Strong duality: separate dual LP equals primal,True,"primal 361,447.1518, dual LP 361,447.1518 (optimal)"
+Strong duality: HiGHS duals in the hand-derived objective,True,"primal 361,447.1518, dual objective 361,447.1518"
+Dual feasibility: no reduced cost is negative,True,lowest -8.88e-16
+Dual sign: xi is not negative,True,lowest 0.00e+00
+Dual sign: mu is not negative,True,lowest 0.00e+00
+Dual sign: psi is not negative,True,lowest 0.00e+00
+Dual sign: nu is not negative,True,lowest 0.00e+00
+Dual sign: delta is not negative,True,lowest 0.00e+00
+Dual sign: phi is not negative,True,lowest 0.00e+00
+Dual sign: eps is not negative,True,lowest 4.41e+00
+Complementary slackness: variable x reduced cost = 0,True,largest 2.11e-12
+Complementary slackness: price x slack = 0,True,largest 0.00e+00

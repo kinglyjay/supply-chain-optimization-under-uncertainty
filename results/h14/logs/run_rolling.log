@@ -1,0 +1,18 @@
+Saved results reloaded: normal, high, low, outage, combined
+Experiment          Policy  Total realized cost  Fill rate (eventual)  Lost sales (cases)
+    normal Rolling horizon         4.998494e+05              1.000000            0.000000
+    normal        One-shot         5.135506e+05              0.997972           93.623500
+    normal    Siloed rules         1.119553e+06              0.996309          170.363305
+      high Rolling horizon         5.619185e+05              1.000000            0.000000
+      high        One-shot         7.341308e+05              0.931388         3642.365655
+      high    Siloed rules         1.134928e+06              0.985966          745.003341
+       low Rolling horizon         4.449222e+05              1.000000            0.000000
+       low        One-shot         6.402573e+05              1.000000            0.000000
+       low    Siloed rules         1.071818e+06              1.000000            0.000000
+    outage Rolling horizon         5.121316e+05              1.000000            0.000000
+    outage        One-shot         6.456290e+05              0.905882         4344.736980
+    outage    Siloed rules         1.088365e+06              0.980766          887.893929
+  combined Rolling horizon         6.080064e+05              0.996248          199.191664
+  combined        One-shot         8.854929e+05              0.826807         9194.248335
+  combined    Siloed rules         1.112453e+06              0.964878         1864.525608
+Checks: 62 of 62 passed

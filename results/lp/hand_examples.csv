@@ -1,0 +1,12 @@
+Example,Hand answer,Solver answer,Match,Lesson
+E1 lead times force a shortage,1120.0,1120.0,Yes,"Goods made on day 3 can't reach the market by day 4, so 10 cases are lost despite spare capacity."
+E2 stock waits at the cheaper location,130.0,130.0,Yes,"The day 1 batch must wait one day and waits at the plant, where holding is cheaper."
+E3a no fill-rate target: lose all sales,10.0,10.0,Yes,"Serving costs 6 per case and the penalty is 1, so the cheapest choice is to serve nobody."
+E3b fill-rate target binds,50.0,50.0,Yes,"An 80% target forces 8 cases to be served, leaving only 2 lost."
+E4 opening pipeline and opening stock,8.0,8.0,Yes,"Day 1 is served by the pipeline, whose cost is already paid; day 2 by opening DC stock."
+E5 empty pipeline makes day 1 impossible,infeasible,infeasible,Yes,"Nothing can reach the market on day 1, so a 95% target can't be met. Mirrors San Francisco in the real data."
+E6 in-transit stock pays no holding cost,15.0,15.0,Yes,Shipping on day 1 avoids that day's holding cost entirely. Shows a real feature of this formulation.
+E7 ending stock must be built,30.0,30.0,Yes,"With no demand at all, 5 cases are still made and moved, purely to meet the day 2 stock target."
+E8 opening market stock serves day 1,2.0,2.0,Yes,"Day 1 is served from the shelf, with no shipment possible. The remaining 2 cases wait one night."
+E9 overtime is cheaper than lost sales,115.0,115.0,Yes,"Only day 1 production reaches the market by day 3, so 5 overtime hours are worth paying for."
+E10 a dock limit caps what can arrive,436.0,436.0,Yes,"The market can only receive 6 cases a day, so 4 are lost even though supply is plentiful."

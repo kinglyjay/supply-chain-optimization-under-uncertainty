@@ -1,0 +1,390 @@
+plan,group,check,passed,detail
+"Continuous LP, late delivery on",Solver,solver proved optimality,True,optimal
+"Continuous LP, late delivery on",Non-negativity,production are not negative,True,lowest 0.00e+00
+"Continuous LP, late delivery on",Non-negativity,shipments are not negative,True,lowest 0.00e+00
+"Continuous LP, late delivery on",Non-negativity,inventory are not negative,True,lowest 0.00e+00
+"Continuous LP, late delivery on",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Continuous LP, late delivery on",Non-negativity,overtime is not negative,True,
+"Continuous LP, late delivery on",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+"Continuous LP, late delivery on",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap 1.82e-12"
+"Continuous LP, late delivery on",Demand satisfaction,deliveries table is present,True,
+"Continuous LP, late delivery on",Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+"Continuous LP, late delivery on",Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+"Continuous LP, late delivery on",Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+"Continuous LP, late delivery on",Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 0.00e+00 cases
+"Continuous LP, late delivery on",Demand satisfaction,lost sales never exceed demand,True,
+"Continuous LP, late delivery on",Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 1.14e-13 cases
+"Continuous LP, late delivery on",Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+"Continuous LP, late delivery on",Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"Continuous LP, late delivery on",Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+"Continuous LP, late delivery on",Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"Continuous LP, late delivery on",Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"Continuous LP, late delivery on",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Continuous LP, late delivery on",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"Continuous LP, late delivery on",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Continuous LP, late delivery on",Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+"Continuous LP, late delivery on",Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+"Continuous LP, late delivery on",Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+"Continuous LP, late delivery on",Capacity,dock receipts after the horizon are within capacity,True,largest excess -877.86 cases
+"Continuous LP, late delivery on",Transportation timing,no shipment is dated outside the horizon,True,
+"Continuous LP, late delivery on",Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+"Continuous LP, late delivery on",Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 204.4166, backlog shipments 204.4166"
+"Continuous LP, late delivery on",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Continuous LP, late delivery on",Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Continuous LP, late delivery on",Objective,objective matches a recalculation from the tables,True,"solver 361,384.8598, recalculated 361,384.8598"
+"4b MILP, late delivery on",Solver,solver proved optimality,True,optimal
+"4b MILP, late delivery on",Non-negativity,production are not negative,True,lowest -6.99e-13
+"4b MILP, late delivery on",Non-negativity,shipments are not negative,True,lowest -4.92e-12
+"4b MILP, late delivery on",Non-negativity,inventory are not negative,True,lowest -8.53e-13
+"4b MILP, late delivery on",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"4b MILP, late delivery on",Non-negativity,overtime is not negative,True,
+"4b MILP, late delivery on",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.01e-12 cases
+"4b MILP, late delivery on",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.46e-12"
+"4b MILP, late delivery on",Demand satisfaction,deliveries table is present,True,
+"4b MILP, late delivery on",Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+"4b MILP, late delivery on",Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+"4b MILP, late delivery on",Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+"4b MILP, late delivery on",Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 2.07e-12 cases
+"4b MILP, late delivery on",Demand satisfaction,lost sales never exceed demand,True,
+"4b MILP, late delivery on",Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 1.14e-13 cases
+"4b MILP, late delivery on",Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+"4b MILP, late delivery on",Capacity,overtime is within its cap,True,largest excess -3.94e+00 hours
+"4b MILP, late delivery on",Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+"4b MILP, late delivery on",Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"4b MILP, late delivery on",Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"4b MILP, late delivery on",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"4b MILP, late delivery on",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"4b MILP, late delivery on",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"4b MILP, late delivery on",Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+"4b MILP, late delivery on",Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 2.07e-12 cases
+"4b MILP, late delivery on",Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 2.07e-12 cases
+"4b MILP, late delivery on",Capacity,dock receipts after the horizon are within capacity,True,largest excess -877.86 cases
+"4b MILP, late delivery on",Transportation timing,no shipment is dated outside the horizon,True,
+"4b MILP, late delivery on",Transportation timing,cases in transit are never negative,True,lowest -4.92e-12
+"4b MILP, late delivery on",Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 204.4166, backlog shipments 204.4166"
+"4b MILP, late delivery on",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"4b MILP, late delivery on",Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"4b MILP, late delivery on",Objective,objective matches a recalculation from the tables,True,"solver 363,450.2837, recalculated 363,450.2837"
+"4b MILP, late delivery on",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 5.33e-15
+"4b MILP, late delivery on",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"4b MILP, late delivery on",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"4b MILP, late delivery on",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"4b MILP, late delivery on",Setup logic,the state after day 21 matches the walk,True,0 violations
+"4b MILP, late delivery on",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"4b MILP, late delivery on",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.07e-14 hours
+"4b MILP, late delivery on",Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"4b MILP, late delivery on",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+"4b MILP, late delivery on",Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,756.9837"
+4b sensitivity: Base settings,Solver,solver proved optimality,True,optimal
+4b sensitivity: Base settings,Non-negativity,production are not negative,True,lowest -6.99e-13
+4b sensitivity: Base settings,Non-negativity,shipments are not negative,True,lowest -4.92e-12
+4b sensitivity: Base settings,Non-negativity,inventory are not negative,True,lowest -8.53e-13
+4b sensitivity: Base settings,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: Base settings,Non-negativity,overtime is not negative,True,
+4b sensitivity: Base settings,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.01e-12 cases
+4b sensitivity: Base settings,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.46e-12"
+4b sensitivity: Base settings,Demand satisfaction,deliveries table is present,True,
+4b sensitivity: Base settings,Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: Base settings,Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: Base settings,Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: Base settings,Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 2.07e-12 cases
+4b sensitivity: Base settings,Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: Base settings,Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 1.14e-13 cases
+4b sensitivity: Base settings,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+4b sensitivity: Base settings,Capacity,overtime is within its cap,True,largest excess -3.94e+00 hours
+4b sensitivity: Base settings,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: Base settings,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: Base settings,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Base settings,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Base settings,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: Base settings,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: Base settings,Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: Base settings,Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 2.07e-12 cases
+4b sensitivity: Base settings,Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 2.07e-12 cases
+4b sensitivity: Base settings,Capacity,dock receipts after the horizon are within capacity,True,largest excess -877.86 cases
+4b sensitivity: Base settings,Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: Base settings,Transportation timing,cases in transit are never negative,True,lowest -4.92e-12
+4b sensitivity: Base settings,Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 204.4166, backlog shipments 204.4166"
+4b sensitivity: Base settings,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: Base settings,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: Base settings,Objective,objective matches a recalculation from the tables,True,"solver 363,450.2837, recalculated 363,450.2837"
+4b sensitivity: Base settings,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 5.33e-15
+4b sensitivity: Base settings,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: Base settings,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: Base settings,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: Base settings,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: Base settings,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: Base settings,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.07e-14 hours
+4b sensitivity: Base settings,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: Base settings,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: Base settings,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,756.9837"
+4b sensitivity: Late penalties x0.5,Solver,solver proved optimality,True,optimal
+4b sensitivity: Late penalties x0.5,Non-negativity,production are not negative,True,lowest 0.00e+00
+4b sensitivity: Late penalties x0.5,Non-negativity,shipments are not negative,True,lowest -1.59e-12
+4b sensitivity: Late penalties x0.5,Non-negativity,inventory are not negative,True,lowest -2.96e-12
+4b sensitivity: Late penalties x0.5,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: Late penalties x0.5,Non-negativity,overtime is not negative,True,
+4b sensitivity: Late penalties x0.5,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.53e-12 cases
+4b sensitivity: Late penalties x0.5,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap 1.82e-12"
+4b sensitivity: Late penalties x0.5,Demand satisfaction,deliveries table is present,True,
+4b sensitivity: Late penalties x0.5,Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: Late penalties x0.5,Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: Late penalties x0.5,Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: Late penalties x0.5,Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 2.27e-13 cases
+4b sensitivity: Late penalties x0.5,Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: Late penalties x0.5,Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 1.89e-12 cases
+4b sensitivity: Late penalties x0.5,Capacity,line hours are within capacity every day,True,largest excess -3.55e-15 hours
+4b sensitivity: Late penalties x0.5,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+4b sensitivity: Late penalties x0.5,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: Late penalties x0.5,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: Late penalties x0.5,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Late penalties x0.5,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Late penalties x0.5,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: Late penalties x0.5,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: Late penalties x0.5,Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: Late penalties x0.5,Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x0.5,Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+4b sensitivity: Late penalties x0.5,Capacity,dock receipts after the horizon are within capacity,True,largest excess -877.86 cases
+4b sensitivity: Late penalties x0.5,Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: Late penalties x0.5,Transportation timing,cases in transit are never negative,True,lowest -1.59e-12
+4b sensitivity: Late penalties x0.5,Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 834.2985, backlog shipments 834.2985"
+4b sensitivity: Late penalties x0.5,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x0.5,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: Late penalties x0.5,Objective,objective matches a recalculation from the tables,True,"solver 363,071.9495, recalculated 363,071.9495"
+4b sensitivity: Late penalties x0.5,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 7.66e-15
+4b sensitivity: Late penalties x0.5,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: Late penalties x0.5,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: Late penalties x0.5,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: Late penalties x0.5,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: Late penalties x0.5,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: Late penalties x0.5,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.55e-15 hours
+4b sensitivity: Late penalties x0.5,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x0.5,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: Late penalties x0.5,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,378.6495"
+4b sensitivity: Late penalties x2,Solver,solver proved optimality,True,optimal
+4b sensitivity: Late penalties x2,Non-negativity,production are not negative,True,lowest 0.00e+00
+4b sensitivity: Late penalties x2,Non-negativity,shipments are not negative,True,lowest -3.64e-12
+4b sensitivity: Late penalties x2,Non-negativity,inventory are not negative,True,lowest -4.28e-13
+4b sensitivity: Late penalties x2,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: Late penalties x2,Non-negativity,overtime is not negative,True,
+4b sensitivity: Late penalties x2,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+4b sensitivity: Late penalties x2,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.46e-12"
+4b sensitivity: Late penalties x2,Demand satisfaction,deliveries table is present,True,
+4b sensitivity: Late penalties x2,Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: Late penalties x2,Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: Late penalties x2,Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: Late penalties x2,Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 0.00e+00 cases
+4b sensitivity: Late penalties x2,Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: Late penalties x2,Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 2.84e-13 cases
+4b sensitivity: Late penalties x2,Capacity,line hours are within capacity every day,True,largest excess -3.33e-16 hours
+4b sensitivity: Late penalties x2,Capacity,overtime is within its cap,True,largest excess -3.13e+00 hours
+4b sensitivity: Late penalties x2,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: Late penalties x2,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: Late penalties x2,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Late penalties x2,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Late penalties x2,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: Late penalties x2,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: Late penalties x2,Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: Late penalties x2,Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x2,Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+4b sensitivity: Late penalties x2,Capacity,dock receipts after the horizon are within capacity,True,largest excess -1000.00 cases
+4b sensitivity: Late penalties x2,Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: Late penalties x2,Transportation timing,cases in transit are never negative,True,lowest -3.64e-12
+4b sensitivity: Late penalties x2,Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 0.0000, backlog shipments 0.0000"
+4b sensitivity: Late penalties x2,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x2,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: Late penalties x2,Objective,objective matches a recalculation from the tables,True,"solver 363,594.7672, recalculated 363,594.7672"
+4b sensitivity: Late penalties x2,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.17e-15
+4b sensitivity: Late penalties x2,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: Late penalties x2,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: Late penalties x2,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: Late penalties x2,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: Late penalties x2,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: Late penalties x2,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.55e-15 hours
+4b sensitivity: Late penalties x2,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: Late penalties x2,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: Late penalties x2,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,901.4672"
+4b sensitivity: Churn probabilities x0.5,Solver,solver proved optimality,True,optimal
+4b sensitivity: Churn probabilities x0.5,Non-negativity,production are not negative,True,lowest 0.00e+00
+4b sensitivity: Churn probabilities x0.5,Non-negativity,shipments are not negative,True,lowest -5.68e-14
+4b sensitivity: Churn probabilities x0.5,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+4b sensitivity: Churn probabilities x0.5,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: Churn probabilities x0.5,Non-negativity,overtime is not negative,True,
+4b sensitivity: Churn probabilities x0.5,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+4b sensitivity: Churn probabilities x0.5,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.46e-12"
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,deliveries table is present,True,
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: Churn probabilities x0.5,Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 2.27e-13 cases
+4b sensitivity: Churn probabilities x0.5,Capacity,line hours are within capacity every day,True,largest excess -1.78e-14 hours
+4b sensitivity: Churn probabilities x0.5,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+4b sensitivity: Churn probabilities x0.5,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: Churn probabilities x0.5,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: Churn probabilities x0.5,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Churn probabilities x0.5,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Churn probabilities x0.5,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: Churn probabilities x0.5,Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: Churn probabilities x0.5,Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Capacity,dock receipts after the horizon are within capacity,True,largest excess -877.86 cases
+4b sensitivity: Churn probabilities x0.5,Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: Churn probabilities x0.5,Transportation timing,cases in transit are never negative,True,lowest -5.68e-14
+4b sensitivity: Churn probabilities x0.5,Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 859.5764, backlog shipments 859.5764"
+4b sensitivity: Churn probabilities x0.5,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: Churn probabilities x0.5,Objective,objective matches a recalculation from the tables,True,"solver 362,879.9346, recalculated 362,879.9346"
+4b sensitivity: Churn probabilities x0.5,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.33e-14
+4b sensitivity: Churn probabilities x0.5,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: Churn probabilities x0.5,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: Churn probabilities x0.5,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: Churn probabilities x0.5,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: Churn probabilities x0.5,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: Churn probabilities x0.5,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.91e-14 hours
+4b sensitivity: Churn probabilities x0.5,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x0.5,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: Churn probabilities x0.5,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,186.6346"
+4b sensitivity: Churn probabilities x2,Solver,solver proved optimality,True,optimal
+4b sensitivity: Churn probabilities x2,Non-negativity,production are not negative,True,lowest -1.14e-13
+4b sensitivity: Churn probabilities x2,Non-negativity,shipments are not negative,True,lowest -1.13e-12
+4b sensitivity: Churn probabilities x2,Non-negativity,inventory are not negative,True,lowest -4.93e-12
+4b sensitivity: Churn probabilities x2,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: Churn probabilities x2,Non-negativity,overtime is not negative,True,
+4b sensitivity: Churn probabilities x2,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 8.64e-12 cases
+4b sensitivity: Churn probabilities x2,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap 1.82e-12"
+4b sensitivity: Churn probabilities x2,Demand satisfaction,deliveries table is present,True,
+4b sensitivity: Churn probabilities x2,Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: Churn probabilities x2,Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: Churn probabilities x2,Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: Churn probabilities x2,Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: Churn probabilities x2,Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 2.27e-13 cases
+4b sensitivity: Churn probabilities x2,Capacity,line hours are within capacity every day,True,largest excess -1.29e-14 hours
+4b sensitivity: Churn probabilities x2,Capacity,overtime is within its cap,True,largest excess -3.13e+00 hours
+4b sensitivity: Churn probabilities x2,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: Churn probabilities x2,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: Churn probabilities x2,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Churn probabilities x2,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: Churn probabilities x2,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: Churn probabilities x2,Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: Churn probabilities x2,Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Capacity,dock receipts after the horizon are within capacity,True,largest excess -1000.00 cases
+4b sensitivity: Churn probabilities x2,Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: Churn probabilities x2,Transportation timing,cases in transit are never negative,True,lowest -1.14e-12
+4b sensitivity: Churn probabilities x2,Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 0.0000, backlog shipments 0.0000"
+4b sensitivity: Churn probabilities x2,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: Churn probabilities x2,Objective,objective matches a recalculation from the tables,True,"solver 363,594.7672, recalculated 363,594.7672"
+4b sensitivity: Churn probabilities x2,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.57e-15
+4b sensitivity: Churn probabilities x2,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: Churn probabilities x2,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: Churn probabilities x2,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: Churn probabilities x2,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: Churn probabilities x2,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: Churn probabilities x2,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 2.49e-14 hours
+4b sensitivity: Churn probabilities x2,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: Churn probabilities x2,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: Churn probabilities x2,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,901.4672"
+4b sensitivity: CLV 12 x margin (illustrative),Solver,solver proved optimality,True,optimal
+4b sensitivity: CLV 12 x margin (illustrative),Non-negativity,production are not negative,True,lowest 0.00e+00
+4b sensitivity: CLV 12 x margin (illustrative),Non-negativity,shipments are not negative,True,lowest -7.39e-13
+4b sensitivity: CLV 12 x margin (illustrative),Non-negativity,inventory are not negative,True,lowest -1.14e-13
+4b sensitivity: CLV 12 x margin (illustrative),Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b sensitivity: CLV 12 x margin (illustrative),Non-negativity,overtime is not negative,True,
+4b sensitivity: CLV 12 x margin (illustrative),Inventory conservation,plant and DC stock balances hold every day,True,largest gap 5.46e-12 cases
+4b sensitivity: CLV 12 x margin (illustrative),Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap 9.09e-12"
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,deliveries table is present,True,
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,lost sales never exceed demand,True,
+4b sensitivity: CLV 12 x margin (illustrative),Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 2.27e-13 cases
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,line hours are within capacity every day,True,largest excess 1.20e-14 hours
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,overtime is within its cap,True,largest excess -3.13e+00 hours
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,dock receipts after the horizon are within capacity,True,largest excess -1000.00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,no shipment is dated outside the horizon,True,
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,cases in transit are never negative,True,lowest -7.96e-13
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 0.0000, backlog shipments 0.0000"
+4b sensitivity: CLV 12 x margin (illustrative),Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b sensitivity: CLV 12 x margin (illustrative),Objective,objective matches a recalculation from the tables,True,"solver 363,594.7672, recalculated 363,594.7672"
+4b sensitivity: CLV 12 x margin (illustrative),Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.52e-15
+4b sensitivity: CLV 12 x margin (illustrative),Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b sensitivity: CLV 12 x margin (illustrative),Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b sensitivity: CLV 12 x margin (illustrative),Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b sensitivity: CLV 12 x margin (illustrative),Setup logic,the state after day 21 matches the walk,True,0 violations
+4b sensitivity: CLV 12 x margin (illustrative),Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b sensitivity: CLV 12 x margin (illustrative),Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.34e-14 hours
+4b sensitivity: CLV 12 x margin (illustrative),Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b sensitivity: CLV 12 x margin (illustrative),Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 7,306.7000, recalculated 7,306.7000"
+4b sensitivity: CLV 12 x margin (illustrative),Objective,total cost = LP cost parts + setup or changeover cost,True,"total 370,901.4672"
+"Layer 5 integrated, late delivery on",Non-negativity,production are not negative,True,lowest 0.00e+00
+"Layer 5 integrated, late delivery on",Non-negativity,shipments are not negative,True,lowest -1.42e-14
+"Layer 5 integrated, late delivery on",Non-negativity,inventory are not negative,True,lowest -4.55e-13
+"Layer 5 integrated, late delivery on",Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Layer 5 integrated, late delivery on",Non-negativity,overtime is not negative,True,
+"Layer 5 integrated, late delivery on",Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+"Layer 5 integrated, late delivery on",Inventory conservation,all cases are accounted for over the horizon,True,"cases in 50,355.16, sold 46,469.90, ending stock 3,885.26, gap -5.00e-12"
+"Layer 5 integrated, late delivery on",Demand satisfaction,deliveries table is present,True,
+"Layer 5 integrated, late delivery on",Demand satisfaction,no unit is delivered before its due date,True,smallest delay 0
+"Layer 5 integrated, late delivery on",Demand satisfaction,no unit is delivered beyond the grace period,True,0.0000 cases beyond 3 days
+"Layer 5 integrated, late delivery on",Demand satisfaction,no delivery is negative,True,smallest 0.00e+00
+"Layer 5 integrated, late delivery on",Demand satisfaction,"every unit of demand is delivered once or lost, never both and never twice",True,largest gap 2.05e-12 cases
+"Layer 5 integrated, late delivery on",Demand satisfaction,lost sales never exceed demand,True,
+"Layer 5 integrated, late delivery on",Demand satisfaction,"market stock changes by arrivals minus deliveries, every market and day",True,largest gap 1.82e-12 cases
+"Layer 5 integrated, late delivery on",Capacity,line hours are within capacity every day,True,largest excess -9.52e-02 hours
+"Layer 5 integrated, late delivery on",Capacity,overtime is within its cap,True,largest excess -1.40e+00 hours
+"Layer 5 integrated, late delivery on",Capacity,plant storage is within capacity every day,True,largest excess -3974.73 cases
+"Layer 5 integrated, late delivery on",Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"Layer 5 integrated, late delivery on",Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"Layer 5 integrated, late delivery on",Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Layer 5 integrated, late delivery on",Ending stock,every node ends the horizon at or above its target,True,largest shortfall 2.42e-13 cases
+"Layer 5 integrated, late delivery on",Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Layer 5 integrated, late delivery on",Transportation timing,"shipments arriving after the horizon go only to markets, within the grace period",True,0.0000 cases
+"Layer 5 integrated, late delivery on",Transportation timing,"after the horizon, deliveries never exceed arrivals so far",True,largest excess 1.42e-14 cases
+"Layer 5 integrated, late delivery on",Transportation timing,"after the horizon, everything that arrives goes to late customers (no dumping)",True,largest gap 1.42e-14 cases
+"Layer 5 integrated, late delivery on",Capacity,dock receipts after the horizon are within capacity,True,largest excess -1000.00 cases
+"Layer 5 integrated, late delivery on",Transportation timing,no shipment is dated outside the horizon,True,
+"Layer 5 integrated, late delivery on",Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+"Layer 5 integrated, late delivery on",Transportation timing,the only cases in transit at the end are backlog shipments,True,"in transit 0.0000, backlog shipments -0.0000"
+"Layer 5 integrated, late delivery on",Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Layer 5 integrated, late delivery on",Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Layer 5 integrated, late delivery on",Objective,objective matches a recalculation from the tables,True,"solver 263,574.4582, recalculated 263,574.4582"
+"Layer 5 integrated, late delivery on",Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+"Layer 5 integrated, late delivery on",Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Layer 5 integrated, late delivery on",Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Layer 5 integrated, late delivery on",Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Layer 5 integrated, late delivery on",Setup logic,the state after day 21 matches the walk,True,0 violations
+"Layer 5 integrated, late delivery on",Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Layer 5 integrated, late delivery on",Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess -1.78e-15 hours
+"Layer 5 integrated, late delivery on",Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 4,071.5100, recalculated 4,071.5100"
+"Layer 5 integrated, late delivery on",Workforce,shift and worker decisions are whole numbers,True,
+"Layer 5 integrated, late delivery on",Workforce,shifts open only when available,True,0 violations
+"Layer 5 integrated, late delivery on",Workforce,"workers only on open shifts, within each shift's limit",True,0 violations
+"Layer 5 integrated, late delivery on",Workforce,line time fits within open shift hours plus overtime,True,largest excess 0.00e+00 hours
+"Layer 5 integrated, late delivery on",Workforce,"a full crew is present whenever the line runs, shift by shift",True,largest shortfall 2.22e-16 line hours
+"Layer 5 integrated, late delivery on",Workforce,overtime only on days with an open shift,True,0 violations
+"Layer 5 integrated, late delivery on",Objective,regular labor cost matches a recalculation,True,"reported 70,600.0000, recalculated 70,600.0000"
+"Layer 5 integrated, late delivery on",Trucks,trips and premium trucks are whole numbers,True,
+"Layer 5 integrated, late delivery on",Trucks,every lane-day's load fits in the trucks sent,True,largest excess 1.14e-13 cases
+"Layer 5 integrated, late delivery on",Trucks,trucks on the road each day fit in the fleet plus premium trucks,True,largest excess 0.0 trucks
+"Layer 5 integrated, late delivery on",Trucks,premium trucks within the daily limit,True,
+"Layer 5 integrated, late delivery on",Objective,trip cost matches a recalculation,True,"reported 151,504.4000, recalculated 151,504.4000"
+"Layer 5 integrated, late delivery on",Objective,premium truck cost matches a recalculation,True,"reported 0.0000, recalculated 0.0000"
+"Layer 5 integrated, late delivery on",Objective,shift tie-break is the same small amount for every open shift,True,0.4400 CU over 44 shift-days
+"Layer 5 integrated, late delivery on",Objective,total = network costs + changeovers + labor + trips + premium trucks + shift tie-break,True,"reported 489,750.8082, rebuilt 489,750.8082"

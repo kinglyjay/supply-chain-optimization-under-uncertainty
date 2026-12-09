@@ -1,0 +1,14 @@
+COMMAND: powershell -ExecutionPolicy Bypass -File tools/verify_excel.ps1
+EXIT CODE: 0
+SECONDS: 10.7
+
+Workbook passes all its own checks                         PASS  ALL PASS
+Excel total cost equals the HiGHS objective                PASS  Excel 5,34,614.3314, HiGHS 5,34,614.3314
+No formula errors                                          PASS  0 errors
+Dual objective terms equal the live primal cost            PASS  YES
+Adding 500 cases of production makes the checks fail       PASS  CHECK FAILED
+Changing C to 1.5 flows through to line hours              PASS  P1 hours 13.0612
+Restoring the values returns to all checks passing         PASS  ALL PASS
+Excel Solver solves the hand example (code 0)              PASS  answer 1,120.0000, worked answer 1,120.00
+Failures: 0
+

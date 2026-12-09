@@ -1,0 +1,2 @@
+# Store every file exactly as written. File checksums are part of the project's reproducibility tests.
+* -text

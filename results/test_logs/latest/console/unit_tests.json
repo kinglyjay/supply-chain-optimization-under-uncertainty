@@ -1,0 +1,2757 @@
+[
+ {
+  "id": "test_baseline.ClosingValue.test_cheapest_route_sets_the_value",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(4.0, 4.0)"
+  ],
+  "seconds": 0.00011570006608963013,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.ClosingValue.test_closing_value_of_the_trace",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(370.0, 370.0)",
+   "assertAlmostEqual(80.0, 80.0)",
+   "assertAlmostEqual(0.0, 0.0)"
+  ],
+  "seconds": 0.0037855999544262886,
+  "value_count": 3
+ },
+ {
+  "id": "test_baseline.ClosingValue.test_values_by_location",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual((3.0, 4.0, 6.0), (3.0, 4.0, 6.0))"
+  ],
+  "seconds": 6.320001557469368e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.FactoryRule.test_both_products_ordered_means_one_changeover_and_end_on_the_other",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)"
+  ],
+  "seconds": 0.0019112001173198223,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.FactoryRule.test_changeover_time_shares_out_scarce_hours",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(9.5), 9.5)"
+  ],
+  "seconds": 0.0025005999486893415,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.FactoryRule.test_factory_never_holds_more_than_its_storage",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLessEqual(np.float64(12.0), 12.000000001)",
+   "assertAlmostEqual(np.float64(12.0), 12.0)"
+  ],
+  "seconds": 0.0026353001594543457,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.FactoryRule.test_only_the_current_product_means_no_changeover",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(0, 0)"
+  ],
+  "seconds": 0.0016763999592512846,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.FactoryRule.test_overtime_is_used_when_orders_need_it",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(14.5), 14.5)",
+   "assertAlmostEqual(np.float64(10.0), 10.0)"
+  ],
+  "seconds": 0.002265199786052108,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.FaultsAreCaught.test_a_conservation_fault_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(plant and DC stock balances hold every day, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon'])"
+  ],
+  "seconds": 0.0222851000726223,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.FaultsAreCaught.test_negative_stock_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(inventory are not negative, ['inventory are not negative', 'plant and DC stock balances hold every day'])"
+  ],
+  "seconds": 0.024012999841943383,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.HandTrace.test_hand_trace",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True, Day Hand: M, D, P stock Simulated Hand: made, P-D, D-M Simulated Match 0 1 0, 0, 0 0, 0, 0 65, 65, 20 65, 65, 20 Yes 1 2 10, 40, 0 10, 40, 0 0, 0, 25 0, 0, 25 Y...)",
+   "assertEqual(5, 5)"
+  ],
+  "seconds": 0.010811700019985437,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.HandTrace.test_trace_cost_by_hand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(315.0, 315.0)",
+   "assertAlmostEqual(215.0, 215)",
+   "assertAlmostEqual(255.0, 255)",
+   "assertAlmostEqual(785.0, 785)"
+  ],
+  "seconds": 0.004528299905359745,
+  "value_count": 4
+ },
+ {
+  "id": "test_baseline.HandTrace.test_trace_plan_passes_every_physical_check",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.020351799903437495,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.TransportRule.test_dock_limit_caps_receipts",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLessEqual(np.float64(30.0), 30.000000001)"
+  ],
+  "seconds": 0.0025875999126583338,
+  "value_count": 1
+ },
+ {
+  "id": "test_baseline.TransportRule.test_fixed_trucks_cap_shipments_and_are_paid_every_day",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLessEqual(np.float64(50.0), 50.000000001)",
+   "assertEqual({'P-D': 3, 'D-M': 3}, {'D-M': 3, 'P-D': 3})"
+  ],
+  "seconds": 0.002620199928060174,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.TransportRule.test_truck_count_sized_to_mean_flow",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(2, 2)"
+  ],
+  "seconds": 9.66999214142561e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_baseline.TransportRule.test_whole_truck_cost_charges_every_scheduled_trip",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual({'P-D': 4, 'D-M': 4}, {'P-D': 4, 'D-M': 4})",
+   "assertAlmostEqual(1237.5, 1237.5)"
+  ],
+  "seconds": 0.005238400073722005,
+  "value_count": 2
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_clean_data_passes",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.15679249982349575,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_demand_at_a_plant",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Node relationships, {'Node relationships'})"
+  ],
+  "seconds": 0.13438829989172518,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_demand_scaling_broken",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Demand consistency, {'Demand consistency'})"
+  ],
+  "seconds": 0.13473970000632107,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_duplicate_key",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Duplicate keys, {'Duplicate keys'})"
+  ],
+  "seconds": 0.11648580012843013,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_flat_forecast_error_is_rejected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Demand consistency, {'Demand consistency'})"
+  ],
+  "seconds": 0.12529119988903403,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_fleet_differs_from_approved_value",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Approved values, {'Approved values'})"
+  ],
+  "seconds": 0.14082690002396703,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_horizon_too_short",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(21-day horizon, {'Foreign keys', 'Demand consistency', '21-day horizon'})"
+  ],
+  "seconds": 0.14745409996248782,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_inconsistent_probability_within_scenario",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Scenario probabilities, {'Scenario probabilities'})"
+  ],
+  "seconds": 0.13587330002337694,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_invalid_lead_time",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Lead times, {'Lead times'})"
+  ],
+  "seconds": 0.1449157998431474,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_invalid_node_relationship",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Node relationships, {'Node relationships', 'Lead times'})"
+  ],
+  "seconds": 0.13960979995317757,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_lost_outage_combination",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Approved values, {'Disruptions', 'Approved values'})"
+  ],
+  "seconds": 0.18170220009051263,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_missing_value",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Missing values, {'Missing values', 'Negative values'})"
+  ],
+  "seconds": 0.1464086000341922,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_negative_capacity",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Negative values, {'Negative values', 'Capacity sizing'})"
+  ],
+  "seconds": 0.16858839988708496,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_negative_cost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Negative values, {'Negative values'})"
+  ],
+  "seconds": 0.11400980013422668,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_orphan_foreign_key",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Foreign keys, {'Foreign keys', 'Capacity sizing'})"
+  ],
+  "seconds": 0.1721142998430878,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_outage_past_horizon",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(21-day horizon, {'Disruptions', 'Foreign keys', '21-day horizon'})"
+  ],
+  "seconds": 0.12184470007196069,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_outage_too_long",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Disruptions, {'Disruptions'})"
+  ],
+  "seconds": 0.10951779992319643,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_plants_too_far_apart_on_unit_cost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Parameter rules, {'Parameter rules'})"
+  ],
+  "seconds": 0.10636970004998147,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_probabilities_do_not_sum_to_one",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Scenario probabilities, {'Scenario probabilities'})"
+  ],
+  "seconds": 0.12316210009157658,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_scenario_row_missing",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Demand consistency, {'Demand consistency'})"
+  ],
+  "seconds": 0.14842470013536513,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_setup_cost_breaks_recipe",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Parameter rules, {'Parameter rules'})"
+  ],
+  "seconds": 0.12937480001710355,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.FaultInjection.test_undersized_fleet",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Capacity sizing, {'Approved values', 'Capacity sizing'})"
+  ],
+  "seconds": 0.1320181000046432,
+  "value_count": 1
+ },
+ {
+  "id": "test_data_pipeline.NoHoldoutLeakage.test_forecast_and_calibration_ignore_holdout",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assert_frame_equal(frames compared)",
+   "assertEqual({'F1': {'a': 0.0077921622231910456, 'b': 0.00022549665597658972, 'rho': 0.5591981123391616, 'growth_source': 'assumed', 'empirical_fit_a': 0.009335875308102747,..., {'F1': {'a': 0.0077921622231910456, 'b': 0.00022549665597658972, 'rho': 0.5591981123391616, 'growth_source': 'assumed', 'empirical_fit_a': 0.009335875308102747,...)"
+  ],
+  "seconds": 0.44795399997383356,
+  "value_count": 3
+ },
+ {
+  "id": "test_data_pipeline.Presets.test_empirical_preset_changes_only_scenario_demand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assert_array_equal(frames compared)",
+   "assertFalse(False)"
+  ],
+  "seconds": 0.06676760013215244,
+  "value_count": 2
+ },
+ {
+  "id": "test_data_pipeline.Presets.test_presets_pass_their_own_checks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.6589361999649554,
+  "value_count": 3
+ },
+ {
+  "id": "test_data_pipeline.Presets.test_realistic_preset_holding_follows_price",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(np.True_)",
+   "assert_array_equal(frames compared)"
+  ],
+  "seconds": 0.1223458000458777,
+  "value_count": 2
+ },
+ {
+  "id": "test_data_pipeline.Reproducibility.test_first_twenty_scenarios_survive_reduction",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), ..., [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20])",
+   "assert_allclose(largest difference 1.000e-04)"
+  ],
+  "seconds": 0.14887849986553192,
+  "value_count": 2
+ },
+ {
+  "id": "test_data_pipeline.Reproducibility.test_same_seed_gives_identical_files",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(9310112412366a148ae3433af81bb1f9b61c8fa5ade62eb9ca917bef1db00cad, 9310112412366a148ae3433af81bb1f9b61c8fa5ade62eb9ca917bef1db00cad)",
+   "assertEqual(b733f60d029d24a917300e5a4774c401fd4b18347f853e7a78ffb52a157a9cd9, b733f60d029d24a917300e5a4774c401fd4b18347f853e7a78ffb52a157a9cd9)",
+   "assertEqual(a7a454b06823ce6b25911bd64d8b03aa83b149575298380cd48dd8e9cd7d1e45, a7a454b06823ce6b25911bd64d8b03aa83b149575298380cd48dd8e9cd7d1e45)",
+   "assertEqual(a07c13e7fed05809085f5321330b6d5565a899e4f4c84f540e9f6433db798203, a07c13e7fed05809085f5321330b6d5565a899e4f4c84f540e9f6433db798203)",
+   "assertEqual(ea46a1e17f2763ec6383786f44e123194413983d9b187e2f4ade92209915e9f7, ea46a1e17f2763ec6383786f44e123194413983d9b187e2f4ade92209915e9f7)",
+   "assertEqual(0ccee34869daa4b8ce799baa7aafc0e5e684a2dc3d5f4fde1e4e9d002fdb3109, 0ccee34869daa4b8ce799baa7aafc0e5e684a2dc3d5f4fde1e4e9d002fdb3109)",
+   "assertEqual(2cbbb5f79d3e1b69e689e1b692ae0fcdac9b1bda75961d1e721c12187e46d107, 2cbbb5f79d3e1b69e689e1b692ae0fcdac9b1bda75961d1e721c12187e46d107)",
+   "assertEqual(7553aa1047812057aab1f85cff354e6622963ce7aa4bc1f54f226999277f710c, 7553aa1047812057aab1f85cff354e6622963ce7aa4bc1f54f226999277f710c)",
+   "assertEqual(77b5bbc362caa22e8b5436fd97b8f17ad0281a56feb5e00e185fe2616bd274c2, 77b5bbc362caa22e8b5436fd97b8f17ad0281a56feb5e00e185fe2616bd274c2)",
+   "assertEqual(fbb1bcadcce1a659b117e839a60d23760537f5ee628d6101d9b3ee5fa612c4b8, fbb1bcadcce1a659b117e839a60d23760537f5ee628d6101d9b3ee5fa612c4b8)",
+   "assertEqual(c9978d30fbeee8a37d187547334ed8caa4f09725437c3c23e569470b0b13eb2c, c9978d30fbeee8a37d187547334ed8caa4f09725437c3c23e569470b0b13eb2c)",
+   "assertEqual(8cb6a9f51daac7775f77ef9a39700eb09f95ed892059448198c772cc33d27ecf, 8cb6a9f51daac7775f77ef9a39700eb09f95ed892059448198c772cc33d27ecf)"
+  ],
+  "seconds": 11.233300799969584,
+  "value_count": 13
+ },
+ {
+  "id": "test_data_pipeline.Snap.test_horizon_flags_drive_forecast_by_the_uplift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assert_allclose(largest difference 2.220e-16)",
+   "assertTrue(np.True_)"
+  ],
+  "seconds": 0.08999730017967522,
+  "value_count": 2
+ },
+ {
+  "id": "test_dp.AgainstMILP.test_dp_equals_milp_deterministic",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(55.5, 55.5)",
+   "assertAlmostEqual(np.float64(55.5), 55.5)"
+  ],
+  "seconds": 0.09476800006814301,
+  "value_count": 2
+ },
+ {
+  "id": "test_dp.HandExamples.test_newsvendor_day",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(6.0, 6.0)",
+   "assertEqual(np.float64(4.0), 4.0)"
+  ],
+  "seconds": 0.00020849984139204025,
+  "value_count": 2
+ },
+ {
+  "id": "test_dp.HandExamples.test_order_limit_binds",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(75.0, 75.0)"
+  ],
+  "seconds": 0.00011619995348155499,
+  "value_count": 1
+ },
+ {
+  "id": "test_dp.HandExamples.test_two_days_one_order",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(19.0, 19.0)",
+   "assertEqual(np.float64(6.0), 6.0)"
+  ],
+  "seconds": 0.0001468001864850521,
+  "value_count": 2
+ },
+ {
+  "id": "test_dp.Structure.test_fixed_plan_evaluation",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(19.0), 19.0)"
+  ],
+  "seconds": 0.0002712998539209366,
+  "value_count": 1
+ },
+ {
+  "id": "test_dp.Structure.test_s_S_detected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True)"
+  ],
+  "seconds": 0.0011082000564783812,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_a_wrong_sign_is_detected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(416.38257852107904, 0)",
+   "assertTrue([('Strong duality: HiGHS duals in the hand-derived objective', False, 'primal 534,614.3314, dual objective 548,573.0577'), ('Dual feasibility: no reduced cost i...)"
+  ],
+  "seconds": 0.3411781000904739,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_an_invented_shadow_price_is_detected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue([('Strong duality: HiGHS duals in the hand-derived objective', False, 'primal 534,614.3314, dual objective 527,523.5678'), ('Complementary slackness: price x sl...)"
+  ],
+  "seconds": 0.18306949990801513,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.FullLP.test_capacity_prices_vanish_without_the_ending_stock_rule",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLess(0.0, 1e-06)"
+  ],
+  "seconds": 0.1781381000764668,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.FullLP.test_cost_change_within_prediction_for_a_small_step",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(534617.664785282, 534617.6647852818)",
+   "assertAlmostEqual(534636.9358807645, 534636.9358807646)"
+  ],
+  "seconds": 0.2653105000499636,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_extra_demand_is_lost_only_on_day_one",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(321.89001000000025, 0)",
+   "assertAlmostEqual(321.89001000000025, 321.89001000000025)"
+  ],
+  "seconds": 0.13112380006350577,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_fill_rate_price_appears_when_the_penalty_is_low",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(5.819560000000001, 0)",
+   "assertEqual(0.0, 0)"
+  ],
+  "seconds": 0.13572190003469586,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_more_capacity_never_costs_more",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreaterEqual(536396.0918290069, 534614.3313939645)",
+   "assertLessEqual(534146.8993026093, 534614.3313959645)"
+  ],
+  "seconds": 0.29044039989821613,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_primal_dual_verification_passes",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 3.620004281401634e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.FullLP.test_ranging_end_points_match_re_solves",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLess(np.float64(13.077785507474857), np.float64(16.7619))",
+   "assertGreater(np.float64(16.841383609625854), np.float64(16.7619))",
+   "assertAlmostEqual(536148.332486929, np.float64(536148.332486929))",
+   "assertAlmostEqual(534581.2358046384, np.float64(534581.2358046384))"
+  ],
+  "seconds": 0.6048292999621481,
+  "value_count": 4
+ },
+ {
+  "id": "test_duality.FullLP.test_scaling_changes_only_the_named_parameter",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual({'P1': 15.2381, 'P2': 16.7619}, {'P1': 15.2381, 'P2': 16.7619})",
+   "assertAlmostEqual(562.62866, 562.62866)"
+  ],
+  "seconds": 0.00011059991084039211,
+  "value_count": 2
+ },
+ {
+  "id": "test_duality.FullLP.test_shadow_prices_match_re_solves",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLessEqual(-175.1611820647329, -175.1610819510831)",
+   "assertLessEqual(-175.1610819510831, -175.16098194831758)",
+   "assertLessEqual(-208.19138933362663, -208.19128926053955)",
+   "assertLessEqual(-208.19128926053955, -208.1911892172113)",
+   "assertLessEqual(-416.3826785508379, -416.38257852107904)",
+   "assertLessEqual(-416.38257852107904, -416.38247843442264)",
+   "assertGreater(3, 0)"
+  ],
+  "seconds": 0.13113860017620027,
+  "value_count": 7
+ },
+ {
+  "id": "test_duality.HandDuals.test_e10_dock_price_is_penalty_less_cost_of_serving",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(94.0, 94.0)"
+  ],
+  "seconds": 0.008342300076037645,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.HandDuals.test_e1_extra_hours_are_worth_the_penalty_less_the_cost_of_serving",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(94.0, 94.0)",
+   "assertAlmostEqual(93.0, 93.0)",
+   "assertAlmostEqual(100.0, 100.0)"
+  ],
+  "seconds": 0.009495100006461143,
+  "value_count": 3
+ },
+ {
+  "id": "test_duality.HandDuals.test_e3b_fill_rate_price_is_serving_cost_less_penalty",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(5.0, 5.0)"
+  ],
+  "seconds": 0.00777890020981431,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.HandDuals.test_e7_ending_stock_price_is_full_cost_of_one_more_case",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(6.0, 6.0)"
+  ],
+  "seconds": 0.008989500114694238,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.HandDuals.test_e9_extra_hour_saves_the_overtime_price",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(5.0, 5.0)"
+  ],
+  "seconds": 0.00927340006455779,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.HandDuals.test_infeasible_primal_means_the_dual_is_not_optimal",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIsNone(None, unbounded)"
+  ],
+  "seconds": 0.0075153999496251345,
+  "value_count": 1
+ },
+ {
+  "id": "test_duality.HandDuals.test_strong_duality_and_slackness_on_every_feasible_example",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])",
+   "assertAlmostEqual(1120.0, 1120.0)",
+   "assertAlmostEqual(130.0, 130.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(50.0, 50.0)",
+   "assertAlmostEqual(8.0, 8.0)",
+   "assertAlmostEqual(15.0, 15.0)",
+   "assertAlmostEqual(30.0, 30.0)",
+   "assertAlmostEqual(2.0, 2.0)",
+   "assertAlmostEqual(115.0, 115.0)",
+   "assertAlmostEqual(436.0, 436.0)"
+  ],
+  "seconds": 0.17340909992344677,
+  "value_count": 20
+ },
+ {
+  "id": "test_fill_rate_diagnostic.FillRateDiagnostic.test_cost_share_keeps_the_plant_gap_and_changes_only_unit_costs",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(1.0895042540720083, 1.0895042540720083)",
+   "assertAlmostEqual(1.0608087378045037, 1.060808737804504)",
+   "assertEqual({('M1', 'F1'): 31.9633, ('M1', 'F2'): 50.6637, ('M2', 'F1'): 31.9789, ('M2', 'F2'): 48.7714, ('M3', 'F1'): 30.8357, ('M3', 'F2'): 46.6694, ('M4', 'F1'): 31.8111..., {('M1', 'F1'): 31.9633, ('M1', 'F2'): 50.6637, ('M2', 'F1'): 31.9789, ('M2', 'F2'): 48.7714, ('M3', 'F1'): 30.8357, ('M3', 'F2'): 46.6694, ('M4', 'F1'): 31.8111...)",
+   "assertEqual({'P1': 15.2381, 'P2': 16.7619}, {'P1': 15.2381, 'P2': 16.7619})"
+  ],
+  "seconds": 0.00023600016720592976,
+  "value_count": 4
+ },
+ {
+  "id": "test_fill_rate_diagnostic.FillRateDiagnostic.test_duals_predict_the_penalty_where_sales_start_to_be_lost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(0.0), 0.0)",
+   "assertGreater(np.float64(13.179197714778923), 0.0)"
+  ],
+  "seconds": 0.4733316998463124,
+  "value_count": 2
+ },
+ {
+  "id": "test_fill_rate_diagnostic.FillRateDiagnostic.test_experiments_do_not_change_the_instance",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(({'M1': 0.95, 'M2': 0.95, 'M3': 0.95, 'M4': 0.95, 'M5': 0.95}, {('P1', 'F1'): 5.6299, ('P1', 'F2'): 1.6297, ('P2', 'F1'): 6.1338, ('P2', 'F2'): 1.7288}, {('P1',..., ({'M1': 0.95, 'M2': 0.95, 'M3': 0.95, 'M4': 0.95, 'M5': 0.95}, {('P1', 'F1'): 5.6299, ('P1', 'F2'): 1.6297, ('P2', 'F1'): 6.1338, ('P2', 'F2'): 1.7288}, {('P1',...)"
+  ],
+  "seconds": 0.00020030001178383827,
+  "value_count": 1
+ },
+ {
+  "id": "test_fill_rate_diagnostic.FillRateDiagnostic.test_removing_the_fill_constraint_changes_nothing_in_the_base_case",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(534614.3313949645, 534614.3313949645)",
+   "assertAlmostEqual(np.float64(0.0), 0.0)"
+  ],
+  "seconds": 0.12169250007718801,
+  "value_count": 2
+ },
+ {
+  "id": "test_fill_rate_diagnostic.FillRateDiagnostic.test_the_constraint_binds_exactly_when_the_penalty_is_low",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(0.95, 0.95)"
+  ],
+  "seconds": 0.12908060010522604,
+  "value_count": 5
+ },
+ {
+  "id": "test_integrated.BlocksOff.test_both_blocks_off_gives_back_4b",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(703.0, 703.0)",
+   "assertAlmostEqual(384.25, 384.25)",
+   "assertAlmostEqual(152.0, 152.0)",
+   "assertAlmostEqual(304.5, 304.5)"
+  ],
+  "seconds": 0.2612153000663966,
+  "value_count": 4
+ },
+ {
+  "id": "test_integrated.BlocksOff.test_free_unlimited_labor_gives_back_4b",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(300.0, 300.0)"
+  ],
+  "seconds": 0.06430959980934858,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_fleet_exceeded",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(trucks on the road each day fit in the fleet plus premium trucks, ['trucks on the road each day fit in the fleet plus premium trucks'])"
+  ],
+  "seconds": 0.015281799947842956,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_fractional_trip",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(trips and premium trucks are whole numbers, ['trips and premium trucks are whole numbers', 'trip cost matches a recalculation', 'total = network costs + changeovers + labor + trips + premium trucks + shif...)"
+  ],
+  "seconds": 0.01223680004477501,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_good_plan_passes",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.012715999968349934,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_load_beyond_trucks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(every lane-day's load fits in the trucks sent, [\"every lane-day's load fits in the trucks sent\", 'trip cost matches a recalculation', 'total = network costs + changeovers + labor + trips + premium trucks + s...)"
+  ],
+  "seconds": 0.011684500146657228,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_missing_crew",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(a full crew is present whenever the line runs, shift by shift, ['a full crew is present whenever the line runs, shift by shift', 'regular labor cost matches a recalculation', 'total = network costs + changeovers + labor + t...)"
+  ],
+  "seconds": 0.01224120007827878,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_unreported_labor_cost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(regular labor cost matches a recalculation, ['regular labor cost matches a recalculation'])"
+  ],
+  "seconds": 0.012781199999153614,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FaultsAreCaught.test_workers_on_a_closed_shift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(workers only on open shifts, within each shift's limit, [\"workers only on open shifts, within each shift's limit\", 'regular labor cost matches a recalculation', 'total = network costs + changeovers + labor + trips + ...)"
+  ],
+  "seconds": 0.011537499958649278,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.FullData.test_resources_load",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([1, 2, 3], [1, 2, 3])",
+   "assertEqual((12.0, 14, 18, 3), (12.0, 14, 18, 3))",
+   "assertTrue(True)",
+   "assertEqual(1665.52, 1665.52)"
+  ],
+  "seconds": 0.09889520006254315,
+  "value_count": 4
+ },
+ {
+  "id": "test_integrated.HandExamples.test_hand_examples",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True)",
+   "assertAlmostEqual(26.0, 26.0)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(96.0, 96.0)",
+   "assertAlmostEqual(86.0, 86.0)",
+   "assertAlmostEqual(114.0, 114.0)",
+   "assertAlmostEqual(99.0, 99.0)",
+   "assertAlmostEqual(154.0, 154.0)"
+  ],
+  "seconds": 0.2587308001238853,
+  "value_count": 18
+ },
+ {
+  "id": "test_integrated.ShiftTieBreak.test_tie_break_prefers_one_full_shift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)",
+   "assertAlmostEqual(52.01, 52.01)"
+  ],
+  "seconds": 0.02665870008058846,
+  "value_count": 2
+ },
+ {
+  "id": "test_integrated.TruckRules.test_load_cannot_exceed_trips",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(572.0, 572)"
+  ],
+  "seconds": 0.03887749998830259,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.TruckRules.test_per_case_trip_share_is_refused",
+  "outcome": "PASS",
+  "message": "",
+  "values": [],
+  "seconds": 0.003762400010600686,
+  "value_count": 0
+ },
+ {
+  "id": "test_integrated.TruckRules.test_trucks_are_out_for_two_lead_times",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(trips[P-D,1], trips[D-M,1] + trips[D-M,2] + trips[P-D,1] + trips[P-D,2] - (10 + extra_trucks[2]))",
+   "assertIn(trips[P-D,2], trips[D-M,1] + trips[D-M,2] + trips[P-D,1] + trips[P-D,2] - (10 + extra_trucks[2]))"
+  ],
+  "seconds": 0.0037283001001924276,
+  "value_count": 2
+ },
+ {
+  "id": "test_integrated.WorkforceRules.test_a_worker_cannot_cover_another_shift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(464.0, 464.0)"
+  ],
+  "seconds": 0.03191350004635751,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.WorkforceRules.test_overtime_needs_an_open_shift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.02346030017361045,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.WorkforceRules.test_shift_order_is_skipped_when_shifts_differ",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(0, 0)"
+  ],
+  "seconds": 0.005729699973016977,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.WorkforceRules.test_unavailable_shift_cannot_open",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(300.0, 300.0)"
+  ],
+  "seconds": 0.0299728000536561,
+  "value_count": 1
+ },
+ {
+  "id": "test_integrated.WorkforceRules.test_workers_capped_per_shift",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(432.0, 432.0)"
+  ],
+  "seconds": 0.029479800025001168,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.Accounting.test_costs_reconcile_with_the_objective",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(392.0, 392.0)"
+  ],
+  "seconds": 0.026023099897429347,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.Accounting.test_eventual_fill_rate_counts_late_delivery",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)",
+   "assertTrue(True)",
+   "assertAlmostEqual(np.float64(0.0), 0.0)"
+  ],
+  "seconds": 0.032322300132364035,
+  "value_count": 3
+ },
+ {
+  "id": "test_late_delivery.Accounting.test_every_unit_counted_once",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(20.0), 20)",
+   "assertAlmostEqual(np.float64(7.0), 7)",
+   "assertAlmostEqual(np.float64(3.0), 3)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.04492819984443486,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.Accounting.test_no_negative_stock_or_backlog",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreaterEqual(np.float64(0.0), -1e-09)"
+  ],
+  "seconds": 0.025863999966531992,
+  "value_count": 3
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_delivery_beyond_grace_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(no unit is delivered beyond the grace period, ['no unit is delivered beyond the grace period', 'market stock changes by arrivals minus deliveries, every market and day', 'objective matches a recalculation f...)"
+  ],
+  "seconds": 0.020875500049442053,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_delivery_not_supported_by_stock_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(market stock changes by arrivals minus deliveries, every market and day, ['every unit of demand is delivered once or lost, never both and never twice', 'market stock changes by arrivals minus deliveries, every market and day', 'objec...)"
+  ],
+  "seconds": 0.027110400144010782,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_early_delivery_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(no unit is delivered before its due date, ['no unit is delivered before its due date', 'market stock changes by arrivals minus deliveries, every market and day', 'objective matches a recalculation from ...)"
+  ],
+  "seconds": 0.02252919995225966,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_good_plan_passes",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.02311900001950562,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_lost_and_delivered_at_once_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(every unit of demand is delivered once or lost, never both and never twice, ['all cases are accounted for over the horizon', 'every unit of demand is delivered once or lost, never both and never twice', 'objective matches a recalculatio...)"
+  ],
+  "seconds": 0.019812799990177155,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FaultsAreCaught.test_misreported_late_cost_is_caught",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(objective matches a recalculation from the tables, ['objective matches a recalculation from the tables'])"
+  ],
+  "seconds": 0.020095400046557188,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.FullData.test_feasible_and_valid_on_the_base_data",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(534610.7586253854, 534610.7586253854)"
+  ],
+  "seconds": 0.48030540021136403,
+  "value_count": 3
+ },
+ {
+  "id": "test_late_delivery.FullData.test_late_delivery_needs_market_stock",
+  "outcome": "PASS",
+  "message": "",
+  "values": [],
+  "seconds": 7.260008715093136e-05,
+  "value_count": 0
+ },
+ {
+  "id": "test_late_delivery.FullData.test_parameters_come_from_config",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual((0.0, 4.0, 8.0, 14.0), (0.0, 4.0, 8.0, 14.0))",
+   "assertEqual((0.0, 0.01, 0.025, 0.06), (0.0, 0.01, 0.025, 0.06))",
+   "assertAlmostEqual(312.9774, 312.9774)"
+  ],
+  "seconds": 7.759989239275455e-05,
+  "value_count": 3
+ },
+ {
+  "id": "test_late_delivery.FullData.test_switched_off_gives_the_existing_answer",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(534614.3313949647, 534614.3314)"
+  ],
+  "seconds": 0.19809950003400445,
+  "value_count": 1
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_end_of_horizon_backlog_is_served_by_late_shipments",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(100.0, 100.0)",
+   "assertEqual(3, 3)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(1000.0, 1000.0)"
+  ],
+  "seconds": 0.04273959994316101,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_lost_beyond_what_late_delivery_is_worth",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(350.0, 350.0)",
+   "assertAlmostEqual(200.0, 200.0)",
+   "assertAlmostEqual(np.float64(10.0), 10.0)",
+   "assertAlmostEqual(10.0, 10.0)"
+  ],
+  "seconds": 0.02395629999227822,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_on_time_delivery_has_no_late_cost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(60.0, 60.0)",
+   "assertAlmostEqual(0.0, 0.0)",
+   "assertAlmostEqual(10.0, 10.0)"
+  ],
+  "seconds": 0.01872940012253821,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_one_day_late",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(100.0, 100.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(20.0, 20.0)"
+  ],
+  "seconds": 0.020342899952083826,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_three_days_late",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(400.0, 400.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(110.0, 110)",
+   "assertAlmostEqual(170.0, 170)"
+  ],
+  "seconds": 0.021635400131344795,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.HandExamples.test_two_days_late",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(150.0, 150.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(40.0, 40.0)",
+   "assertAlmostEqual(50.0, 50.0)"
+  ],
+  "seconds": 0.02042590011842549,
+  "value_count": 4
+ },
+ {
+  "id": "test_late_delivery.OtherLayers.test_late_delivery_in_4b_and_layer5_reconciles",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])",
+   "assertGreater(24.0, 0.0)"
+  ],
+  "seconds": 0.11481960001401603,
+  "value_count": 3
+ },
+ {
+  "id": "test_late_delivery.OtherLayers.test_need_limit_widens_by_the_grace_period",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(10.0, 10.0)",
+   "assertEqual(17.0, 17.0)"
+  ],
+  "seconds": 0.00018079997971653938,
+  "value_count": 2
+ },
+ {
+  "id": "test_lp.AssumptionRegister.test_every_assumption_has_a_reason_validation_and_level",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(106, 50)",
+   "assertEqual(106, 106)",
+   "assertTrue(Network of 2 plants, 2 DCs, 5 markets, B1 has no assumption)",
+   "assertTrue(Stated in the deck, the 15-week plan and Task 1., B1 has no why)",
+   "assertTrue(Automated check confirms the node counts in nodes.csv., B1 has no validation)",
+   "assertTrue(Fixed, B1 has no status)",
+   "assertTrue(Scope, not tested., B1 has no impact)",
+   "assertIn(D, {'A': 'Checked against real M5 data', 'B': 'Read in a published source', 'C': 'Compared with an outside benchmark, often secondary coverage', 'D': 'Internal con...)",
+   "assertTrue(2 product families, B2 has no assumption)",
+   "assertTrue(Stated in the plan and Task 1., B2 has no why)",
+   "assertTrue(Automated check confirms 2 rows in products.csv., B2 has no validation)",
+   "assertTrue(Fixed, B2 has no status)"
+  ],
+  "seconds": 0.004371100105345249,
+  "value_count": 638
+ },
+ {
+  "id": "test_lp.FullInstance.test_base_case_is_optimal_and_valid",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertEqual(set(), set())"
+  ],
+  "seconds": 0.2823944999836385,
+  "value_count": 2
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_capacity_breach",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Capacity, {'Capacity', 'Objective', 'Inventory conservation'})"
+  ],
+  "seconds": 0.25164559995755553,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_early_arrival",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Transportation timing, {'Transportation timing'})"
+  ],
+  "seconds": 0.25410440005362034,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_ending_stock_breach",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Ending stock, {'Objective', 'Demand satisfaction', 'Inventory conservation', 'Ending stock'})"
+  ],
+  "seconds": 0.26391900004819036,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_fill_rate_breach",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Fill rate, {'Objective', 'Demand satisfaction', 'Fill rate', 'Inventory conservation'})"
+  ],
+  "seconds": 0.2926275001373142,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_lost_inventory",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Inventory conservation, {'Objective', 'Inventory conservation'})"
+  ],
+  "seconds": 0.27593929995782673,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_negative_production",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Non-negativity, {'Non-negativity', 'Objective', 'Inventory conservation'})"
+  ],
+  "seconds": 0.26542970002628863,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_non_optimal_status",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Solver, {'Solver'})"
+  ],
+  "seconds": 0.2588415998034179,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_shipment_arriving_after_horizon",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Transportation timing, {'Objective', 'Transportation timing', 'Inventory conservation'})"
+  ],
+  "seconds": 0.28419169993139803,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_unserved_demand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Demand satisfaction, {'Objective', 'Demand satisfaction', 'Inventory conservation'})"
+  ],
+  "seconds": 0.2561104001943022,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_detects_wrong_objective",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(Objective, {'Objective'})"
+  ],
+  "seconds": 0.2599289999343455,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_ending_stock_and_opening_market_stock_are_applied",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(2974.53, 0)",
+   "assertGreaterEqual(np.float64(-0.0), -1e-06)",
+   "assertGreaterEqual(np.float64(284.72), 284.71999900000003)",
+   "assertGreaterEqual(np.float64(124.89), 124.889999)",
+   "assertGreaterEqual(np.float64(375.4), 375.399999)",
+   "assertGreaterEqual(np.float64(125.72), 125.719999)",
+   "assertGreaterEqual(np.float64(450.3), 450.299999)",
+   "assertGreaterEqual(np.float64(169.48), 169.479999)",
+   "assertGreaterEqual(np.float64(462.23), 462.229999)",
+   "assertGreaterEqual(np.float64(186.58), 186.57999900000002)",
+   "assertGreaterEqual(np.float64(374.02), 374.019999)",
+   "assertGreaterEqual(np.float64(158.13), 158.129999)"
+  ],
+  "seconds": 0.0034080001059919596,
+  "value_count": 20
+ },
+ {
+  "id": "test_lp.FullInstance.test_no_market_stock_and_empty_pipeline_is_infeasible",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(infeasible, infeasible)"
+  ],
+  "seconds": 0.1326210000552237,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_previous_base_case_still_gives_the_same_answer",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(289562.1803929335, 289562.18)"
+  ],
+  "seconds": 0.15918279998004436,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_simplex_and_interior_point_agree",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(1.0, 1.0)"
+  ],
+  "seconds": 0.15806659986265004,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.FullInstance.test_truck_cost_per_case_matches_hand_calculation",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(1.47047, 1.47047)"
+  ],
+  "seconds": 2.759997732937336e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_lp.HandExamples.test_every_example_matches_its_hand_answer",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(1120.0, 1120.0)",
+   "assertAlmostEqual(10.0, 10)",
+   "assertAlmostEqual(0.0, 0)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(130.0, 130.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(50.0, 50.0)",
+   "assertAlmostEqual(1.9999999999999996, 2)",
+   "assertAlmostEqual(8.0, 8)",
+   "assertAlmostEqual(8.0, 8.0)",
+   "assertAlmostEqual(-0.0, 0)"
+  ],
+  "seconds": 0.1984516999218613,
+  "value_count": 56
+ },
+ {
+  "id": "test_lp.HandExamples.test_late_shipments_do_not_exist_as_variables",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertNotIn(('P-D', 'F', 4), <pyomo.core.base.set.OrderedScalarSet object at 0x0000029180C0EB70>)",
+   "assertNotIn(('D-M', 'F', 4), <pyomo.core.base.set.OrderedScalarSet object at 0x0000029180C0EB70>)"
+  ],
+  "seconds": 0.013987099984660745,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.Bounds.test_capacity_limit",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(24.0, 24.0)",
+   "assertEqual(22.0, 22.0)",
+   "assertEqual(0.0, 0.0)"
+  ],
+  "seconds": 6.589991971850395e-05,
+  "value_count": 3
+ },
+ {
+  "id": "test_milp.Bounds.test_earliest_arrival",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual({'P': 0, 'D': 1, 'M': 2}, {'P': 0, 'D': 1, 'M': 2})"
+  ],
+  "seconds": 4.109996370971203e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.Bounds.test_every_choice_of_m_gives_the_same_optimum",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(703.0, 703.0)",
+   "assertAlmostEqual(356.5, 356.5)",
+   "assertAlmostEqual(384.25, 384.25)",
+   "assertAlmostEqual(156.0, 156.0)",
+   "assertAlmostEqual(152.0, 152.0)",
+   "assertAlmostEqual(560.0, 560.0)",
+   "assertAlmostEqual(304.5, 304.5)",
+   "assertAlmostEqual(749.0, 749.0)",
+   "assertAlmostEqual(1151.0, 1151.0)",
+   "assertAlmostEqual(159.0, 159.0)",
+   "assertAlmostEqual(190.0, 190.0)"
+  ],
+  "seconds": 1.180497800000012,
+  "value_count": 24
+ },
+ {
+  "id": "test_milp.Bounds.test_need_limit_counts_only_demand_the_batch_can_reach",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(30.0, 30.0)",
+   "assertEqual(20.0, 20.0)",
+   "assertEqual(0.0, 0.0)"
+  ],
+  "seconds": 8.139992132782936e-05,
+  "value_count": 3
+ },
+ {
+  "id": "test_milp.Bounds.test_need_limit_includes_reachable_ending_stock",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(4.0, 4.0)",
+   "assertEqual(0.0, 0.0)"
+  ],
+  "seconds": 7.679988630115986e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.Bounds.test_tighter_m_never_weakens_the_relaxation",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreaterEqual(146.0, 132.999999999)",
+   "assertGreaterEqual(133.0, 126.002099999)",
+   "assertGreater(146.0, 126.0021)",
+   "assertGreaterEqual(130.0, 127.199999999)",
+   "assertGreaterEqual(127.2, 126.000359999)",
+   "assertGreater(130.0, 126.00036)"
+  ],
+  "seconds": 0.12635830021463335,
+  "value_count": 6
+ },
+ {
+  "id": "test_milp.ChangeoverAccounting.test_changeover_time_uses_line_hours",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(124.0, 124.0)",
+   "assertAlmostEqual(218.0, 218.0)"
+  ],
+  "seconds": 0.05291590001434088,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.ChangeoverAccounting.test_round_trip_in_one_day_pays_both_directions",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(43.0, 43)",
+   "assertEqual(1, 1)"
+  ],
+  "seconds": 0.029586700024083257,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.ChangeoverAccounting.test_setting_mean_setup_hours",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1.0, 1.0)",
+   "assertEqual(2.0, 2.0)"
+  ],
+  "seconds": 5.260016769170761e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.ChangeoverAccounting.test_setup_time_uses_line_hours_in_the_4a_variant",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(328.0, 328.0)"
+  ],
+  "seconds": 0.028556300094351172,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.Enumeration.test_4a_equals_the_best_of_all_setup_choices",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(64, 64)",
+   "assertAlmostEqual(470.0, 470.0)"
+  ],
+  "seconds": 0.8234788000117987,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.Enumeration.test_4b_equals_the_best_of_all_schedules",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(703.0, 703.0)",
+   "assertAlmostEqual(384.25, 384.25)",
+   "assertAlmostEqual(152.0, 152.0)"
+  ],
+  "seconds": 8.506735200062394,
+  "value_count": 3
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_changeover_time_left_out_of_capacity",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(production and changeover hours fit within line hours plus overtime, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon', 'objective matches a recalculation from the tables', 'production ...)"
+  ],
+  "seconds": 0.04183280002325773,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_fractional_binary",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(setup and changeover decisions are whole numbers, ['setup and changeover decisions are whole numbers'])"
+  ],
+  "seconds": 0.010095799807459116,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_good_plan_passes",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.01013580011203885,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_leaving_a_family_the_line_is_not_on",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(no changeover leaves a family the line isn't on, [\"no changeover leaves a family the line isn't on\"])"
+  ],
+  "seconds": 0.04005239997059107,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_making_a_family_without_a_setup",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(nothing is made without an active setup, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon', 'objective matches a recalculation from the tables', 'nothing is ...)"
+  ],
+  "seconds": 0.039267600048333406,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_making_a_family_without_a_setup_in_4a",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(nothing is made without an active setup, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon', 'objective matches a recalculation from the tables', 'nothing is ...)"
+  ],
+  "seconds": 0.023144999984651804,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_oversized_batch",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(no batch exceeds what could still be useful, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon', 'objective matches a recalculation from the tables', 'no batch ex...)"
+  ],
+  "seconds": 0.04107280005700886,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_paying_for_an_unused_setup",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(no setup is paid for on a day the family isn't made, [\"no setup is paid for on a day the family isn't made\", 'setup or changeover cost matches a recalculation from the walk', 'total cost = LP cost parts + setup or...)"
+  ],
+  "seconds": 0.02517420006915927,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_time_limited_plan_is_not_called_optimal",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(solver proved optimality, ['solver proved optimality'])"
+  ],
+  "seconds": 0.009891900001093745,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_two_states_at_once",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(exactly one family is set up at the start of every day, ['exactly one family is set up at the start of every day', 'each day starts where the walk from the initial setup says it must'])"
+  ],
+  "seconds": 0.012397299986332655,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_unpaid_changeover",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(setup or changeover cost matches a recalculation from the walk, ['setup or changeover cost matches a recalculation from the walk'])"
+  ],
+  "seconds": 0.011072500143200159,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FaultsAreCaught.test_wrong_initial_setup",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(each day starts where the walk from the initial setup says it must, ['each day starts where the walk from the initial setup says it must'])"
+  ],
+  "seconds": 0.00967469997704029,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FullInstance.test_binary_counts_match_the_formulation",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(84, 84)",
+   "assertEqual(172, 172)"
+  ],
+  "seconds": 0.08330580010078847,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.FullInstance.test_changeover_data_is_sequence_dependent",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1.5, 1.5)",
+   "assertEqual(3.0, 3.0)",
+   "assertEqual(418.16, 418.16)",
+   "assertEqual(312.51, 312.51)"
+  ],
+  "seconds": 3.800005652010441e-05,
+  "value_count": 4
+ },
+ {
+  "id": "test_milp.FullInstance.test_every_lp_constraint_is_preserved",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(10, 10)",
+   "assertEqual(84, 84)",
+   "assertEqual(210, 210)",
+   "assertEqual(42, 42)",
+   "assertEqual(189, 189)",
+   "assertEqual(147, 147)",
+   "assertEqual(14, 14)",
+   "assertEqual(5, 5)"
+  ],
+  "seconds": 0.06223269994370639,
+  "value_count": 21
+ },
+ {
+  "id": "test_milp.FullInstance.test_initial_setups_are_loaded",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual({'P1': 'F1', 'P2': 'F2'}, {'P1': 'F1', 'P2': 'F2'})"
+  ],
+  "seconds": 2.9799994081258774e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FullInstance.test_lp_objective_is_unchanged",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(534614.3313949647, 534614.3314)"
+  ],
+  "seconds": 0.13949169986881316,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.FullInstance.test_lp_rows_other_than_capacity_are_identical",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(stock[P1,F1,1] == 1083.68 + make[P1,F1,1] - (ship[P1-D1,F1,1] + ship[P1-D2,F1,1]), stock[P1,F1,1] == 1083.68 + make[P1,F1,1] - (ship[P1-D1,F1,1] + ship[P1-D2,F1,1]))",
+   "assertEqual(stock[P1,F1,2] == stock[P1,F1,1] + make[P1,F1,2] - (ship[P1-D1,F1,2] + ship[P1-D2,F1,2]), stock[P1,F1,2] == stock[P1,F1,1] + make[P1,F1,2] - (ship[P1-D1,F1,2] + ship[P1-D2,F1,2]))",
+   "assertEqual(stock[P1,F1,3] == stock[P1,F1,2] + make[P1,F1,3] - (ship[P1-D1,F1,3] + ship[P1-D2,F1,3]), stock[P1,F1,3] == stock[P1,F1,2] + make[P1,F1,3] - (ship[P1-D1,F1,3] + ship[P1-D2,F1,3]))",
+   "assertEqual(stock[P1,F1,4] == stock[P1,F1,3] + make[P1,F1,4] - (ship[P1-D1,F1,4] + ship[P1-D2,F1,4]), stock[P1,F1,4] == stock[P1,F1,3] + make[P1,F1,4] - (ship[P1-D1,F1,4] + ship[P1-D2,F1,4]))",
+   "assertEqual(stock[P1,F1,5] == stock[P1,F1,4] + make[P1,F1,5] - (ship[P1-D1,F1,5] + ship[P1-D2,F1,5]), stock[P1,F1,5] == stock[P1,F1,4] + make[P1,F1,5] - (ship[P1-D1,F1,5] + ship[P1-D2,F1,5]))",
+   "assertEqual(stock[P1,F1,6] == stock[P1,F1,5] + make[P1,F1,6] - (ship[P1-D1,F1,6] + ship[P1-D2,F1,6]), stock[P1,F1,6] == stock[P1,F1,5] + make[P1,F1,6] - (ship[P1-D1,F1,6] + ship[P1-D2,F1,6]))",
+   "assertEqual(stock[P1,F1,7] == stock[P1,F1,6] + make[P1,F1,7] - (ship[P1-D1,F1,7] + ship[P1-D2,F1,7]), stock[P1,F1,7] == stock[P1,F1,6] + make[P1,F1,7] - (ship[P1-D1,F1,7] + ship[P1-D2,F1,7]))",
+   "assertEqual(stock[P1,F1,8] == stock[P1,F1,7] + make[P1,F1,8] - (ship[P1-D1,F1,8] + ship[P1-D2,F1,8]), stock[P1,F1,8] == stock[P1,F1,7] + make[P1,F1,8] - (ship[P1-D1,F1,8] + ship[P1-D2,F1,8]))",
+   "assertEqual(stock[P1,F1,9] == stock[P1,F1,8] + make[P1,F1,9] - (ship[P1-D1,F1,9] + ship[P1-D2,F1,9]), stock[P1,F1,9] == stock[P1,F1,8] + make[P1,F1,9] - (ship[P1-D1,F1,9] + ship[P1-D2,F1,9]))",
+   "assertEqual(stock[P1,F1,10] == stock[P1,F1,9] + make[P1,F1,10] - (ship[P1-D1,F1,10] + ship[P1-D2,F1,10]), stock[P1,F1,10] == stock[P1,F1,9] + make[P1,F1,10] - (ship[P1-D1,F1,10] + ship[P1-D2,F1,10]))",
+   "assertEqual(stock[P1,F1,11] == stock[P1,F1,10] + make[P1,F1,11] - (ship[P1-D1,F1,11] + ship[P1-D2,F1,11]), stock[P1,F1,11] == stock[P1,F1,10] + make[P1,F1,11] - (ship[P1-D1,F1,11] + ship[P1-D2,F1,11]))",
+   "assertEqual(stock[P1,F1,12] == stock[P1,F1,11] + make[P1,F1,12] - (ship[P1-D1,F1,12] + ship[P1-D2,F1,12]), stock[P1,F1,12] == stock[P1,F1,11] + make[P1,F1,12] - (ship[P1-D1,F1,12] + ship[P1-D2,F1,12]))"
+  ],
+  "seconds": 0.14086730009876192,
+  "value_count": 733
+ },
+ {
+  "id": "test_milp.FullInstance.test_nothing_made_on_the_last_day_is_useful",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(0.0, 0.0)"
+  ],
+  "seconds": 0.0001431000418961048,
+  "value_count": 4
+ },
+ {
+  "id": "test_milp.FullInstance.test_tight_bounds_never_exceed_capacity",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertLessEqual(3508.8605655587007, 3508.8605655597007)",
+   "assertLessEqual(2758.2504, 3508.8605655597007)",
+   "assertLessEqual(284.72, 3508.8605655597007)",
+   "assertLessEqual(0.0, 3508.8605655597007)",
+   "assertLessEqual(2807.0884524469607, 2807.0884524479607)",
+   "assertLessEqual(2505.7044, 2807.0884524479607)",
+   "assertLessEqual(1074.0264, 2807.0884524479607)",
+   "assertLessEqual(124.89, 2807.0884524479607)",
+   "assertLessEqual(0.0, 2807.0884524479607)",
+   "assertLessEqual(3442.535968389933, 3442.535968390933)",
+   "assertLessEqual(375.4, 3442.535968390933)",
+   "assertLessEqual(0.0, 3442.535968390933)"
+  ],
+  "seconds": 0.0027831001207232475,
+  "value_count": 84
+ },
+ {
+  "id": "test_milp.HandExamples.test_4a_ignores_the_initial_setup_and_4b_does_not",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(130.0, 130.0)",
+   "assertAlmostEqual(9.0, 9.0)"
+  ],
+  "seconds": 0.11968540004454553,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.HandExamples.test_hand_examples",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True)",
+   "assertAlmostEqual(145.0, 145.0)",
+   "assertEqual(1, 1)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(130.0, 130.0)",
+   "assertEqual(2, 2)",
+   "assertAlmostEqual(120.0, 120.0)",
+   "assertEqual(0, 0)",
+   "assertAlmostEqual(129.0, 129.0)",
+   "assertAlmostEqual(124.0, 124.0)",
+   "assertAlmostEqual(218.0, 218.0)",
+   "assertAlmostEqual(193.0, 193.0)"
+  ],
+  "seconds": 0.4681065999902785,
+  "value_count": 40
+ },
+ {
+  "id": "test_milp.HandExamples.test_setup_tipping_point_is_where_the_hand_working_says",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(138.0, 138)",
+   "assertAlmostEqual(141.0, 141)"
+  ],
+  "seconds": 0.06296709994785488,
+  "value_count": 2
+ },
+ {
+  "id": "test_milp.Measures.test_comparison_measures_by_hand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)",
+   "assertEqual(0, 0)",
+   "assertEqual(2, 2)",
+   "assertAlmostEqual(1.0, 1.0)",
+   "assertAlmostEqual(0.07, 0.07)",
+   "assertAlmostEqual(4.0, 4.0)"
+  ],
+  "seconds": 0.025013299891725183,
+  "value_count": 7
+ },
+ {
+  "id": "test_milp.Measures.test_round_trip_is_counted",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)"
+  ],
+  "seconds": 0.0437223999761045,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_cannot_be_set_up_for_both_families",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.01180529990233481,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_cannot_be_set_up_for_no_family",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.011784000089392066,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_initial_setup_cannot_be_chosen",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.013401800068095326,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_logic_table_matches_the_physical_rule",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(32, 32)",
+   "assertEqual([], [])",
+   "assertEqual(6, 6)"
+  ],
+  "seconds": 0.42617869982495904,
+  "value_count": 3
+ },
+ {
+  "id": "test_milp.SetupLogic.test_more_than_two_families_is_refused",
+  "outcome": "PASS",
+  "message": "",
+  "values": [],
+  "seconds": 9.490014053881168e-05,
+  "value_count": 0
+ },
+ {
+  "id": "test_milp.SetupLogic.test_no_production_of_the_other_family_without_a_changeover_in_4b",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.01560030016116798,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_no_production_without_a_setup_in_4a",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertFalse(False)"
+  ],
+  "seconds": 0.012013699859380722,
+  "value_count": 1
+ },
+ {
+  "id": "test_milp.SetupLogic.test_physical_rule",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(('A', {'A'}), ('A', {'A'}))",
+   "assertEqual(('B', {'B', 'A'}), ('B', {'B', 'A'}))",
+   "assertEqual(('A', {'B', 'A'}), ('A', {'B', 'A'}))",
+   "assertIsNone(None)"
+  ],
+  "seconds": 5.470006726682186e-05,
+  "value_count": 4
+ },
+ {
+  "id": "test_rolling.EndToEnd.test_rolling_run_balances",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(12.0, 12.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertEqual(4, 4)"
+  ],
+  "seconds": 0.1334814999718219,
+  "value_count": 4
+ },
+ {
+  "id": "test_rolling.EndToEnd.test_shorter_horizon_run",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(3, 3)",
+   "assertTrue(True)",
+   "assertAlmostEqual(6.0, 6.0)",
+   "assertEqual(10, 10)",
+   "assertAlmostEqual(5.0, 5.0)"
+  ],
+  "seconds": 0.11554399994201958,
+  "value_count": 8
+ },
+ {
+  "id": "test_rolling.Executing.test_outage_stops_planned_production",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(0.0, 0.0)",
+   "assertEqual(0, 0)",
+   "assertEqual(A, A)"
+  ],
+  "seconds": 0.00013990001752972603,
+  "value_count": 3
+ },
+ {
+  "id": "test_rolling.Executing.test_premium_trucks_beyond_the_fleet",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)",
+   "assertAlmostEqual(20.0, 20.0)"
+  ],
+  "seconds": 0.0002858999650925398,
+  "value_count": 2
+ },
+ {
+  "id": "test_rolling.Executing.test_shipments_limited_to_stock_in_proportion",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(6.0, 6.0)",
+   "assertAlmostEqual(5.0, 5.0)",
+   "assertEqual([('P-D', 'A', 1, 2, 6.0)], [('P-D', 'A', 1, 2, 6.0)])"
+  ],
+  "seconds": 0.00013770000077784061,
+  "value_count": 3
+ },
+ {
+  "id": "test_rolling.Serving.test_oldest_first_then_today",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(36.0, 36.0)",
+   "assertAlmostEqual(6.0, 6.0)",
+   "assertEqual([['M', 'A', 3, 2.0]], [['M', 'A', 3, 2.0]])",
+   "assertAlmostEqual(0.0, 0.0)"
+  ],
+  "seconds": 8.730008266866207e-05,
+  "value_count": 4
+ },
+ {
+  "id": "test_rolling.Serving.test_three_days_late_is_lost",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])",
+   "assertAlmostEqual(500.0, 500.0)"
+  ],
+  "seconds": 6.729993037879467e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_rolling.Window.test_forecast_learning",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(1.15, 1.15)"
+  ],
+  "seconds": 2.5999965146183968e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_rolling.Window.test_planner_sees_forecast_not_realized_demand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True)"
+  ],
+  "seconds": 0.00010680011473596096,
+  "value_count": 1
+ },
+ {
+  "id": "test_rolling.Window.test_window_maps_pipeline_backlog_and_busy_trucks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([1, 2], [1, 2])",
+   "assertEqual({1: 3, 2: 4}, {1: 3, 2: 4})",
+   "assertEqual({('D-M', 'A', 2): 7.0}, {('D-M', 'A', 2): 7.0})",
+   "assertEqual({1: 1, 2: 0}, {1: 1, 2: 0})",
+   "assertEqual([('M', 'A', 2, 4.0)], [('M', 'A', 2, 4.0)])"
+  ],
+  "seconds": 0.00012969993986189365,
+  "value_count": 5
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_cycling_example_terminates_at_the_known_answer",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(-1.25, -1.25)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])",
+   "assertGreater(28, 0)"
+  ],
+  "seconds": 0.009131900034844875,
+  "value_count": 10
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_equality_constraint",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(4.0, 4)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.0005314000882208347,
+  "value_count": 4
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_free_variable",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(3.0, 3)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.001972100231796503,
+  "value_count": 4
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_infeasible_is_detected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(infeasible, infeasible)",
+   "assertAlmostEqual(1.0, 1.0)"
+  ],
+  "seconds": 0.00022149994038045406,
+  "value_count": 2
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_needs_phase_one",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(9.0, 9)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])",
+   "assertGreater(2, 0)",
+   "assertAlmostEqual(0.0, 0.0)"
+  ],
+  "seconds": 0.0005790998693555593,
+  "value_count": 7
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_negative_right_hand_side",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(2.0, 2)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(np.float64(-1.0), -1.0)"
+  ],
+  "seconds": 0.0004775999113917351,
+  "value_count": 5
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_redundant_row_is_removed",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(2.0, 2)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])",
+   "assertEqual(1, 1)"
+  ],
+  "seconds": 0.0004640000406652689,
+  "value_count": 5
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_textbook_maximization",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(-36.0, -36)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])",
+   "assertEqual(0, 0)"
+  ],
+  "seconds": 0.0005004000850021839,
+  "value_count": 6
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_unbounded_is_detected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(unbounded, unbounded)"
+  ],
+  "seconds": 0.0002706001978367567,
+  "value_count": 1
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_verification_rejects_a_wrong_answer",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue([{'check': 'Primal feasibility: largest row violation', 'value': 6.0, 'passed': False}, {'check': 'Complementary slackness, rows: largest product', 'value': 6.0...)"
+  ],
+  "seconds": 0.000818400178104639,
+  "value_count": 1
+ },
+ {
+  "id": "test_simplex.KnownAnswers.test_zero_right_hand_side",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(0.0, 0)",
+   "assert_allclose(largest difference 0.000e+00)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.0009214999154210091,
+  "value_count": 4
+ },
+ {
+  "id": "test_simplex.NorthStar.test_every_hand_example_matches",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertAlmostEqual(1120.0, 1120.0)",
+   "assertAlmostEqual(130.0, 130.0)",
+   "assertAlmostEqual(10.0, 10.0)",
+   "assertAlmostEqual(50.0, 50.0)",
+   "assertAlmostEqual(8.0, 8.0)",
+   "assertEqual(infeasible, infeasible)",
+   "assertAlmostEqual(15.0, 15.0)",
+   "assertAlmostEqual(30.0, 30.0)",
+   "assertAlmostEqual(2.0, 2.0)",
+   "assertAlmostEqual(115.0, 115.0)",
+   "assertAlmostEqual(436.0, 436.0)"
+  ],
+  "seconds": 0.05280579999089241,
+  "value_count": 21
+ },
+ {
+  "id": "test_simplex.NorthStar.test_extraction_gives_the_same_lp_as_the_model",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(np.float64(65005.61552746694), 65005.61552746694)"
+  ],
+  "seconds": 0.017491799779236317,
+  "value_count": 1
+ },
+ {
+  "id": "test_simplex.NorthStar.test_small_instance_exercises_the_algorithm",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertGreater(29, 0)",
+   "assertGreater(14, 0)",
+   "assertGreater(12, 0)",
+   "assertEqual(2, 2)"
+  ],
+  "seconds": 0.0255432000849396,
+  "value_count": 4
+ },
+ {
+  "id": "test_simplex.NorthStar.test_small_instance_matches_highs_values_and_duals",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(optimal, optimal)",
+   "assertEqual([], [])",
+   "assertAlmostEqual(65005.61552746695, 65005.61552746694)",
+   "assert_allclose(largest difference 2.274e-12)",
+   "assert_allclose(largest difference 7.390e-13)"
+  ],
+  "seconds": 0.033147000009194016,
+  "value_count": 5
+ },
+ {
+  "id": "test_simplex.StandardForm.test_free_variable_is_split",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(['original', 'free_minus', 'original'], ['original', 'free_minus', 'original'])",
+   "assert_allclose(largest difference 0.000e+00)"
+  ],
+  "seconds": 0.0001952000893652439,
+  "value_count": 2
+ },
+ {
+  "id": "test_simplex.StandardForm.test_slack_surplus_and_negative_right_hand_side",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([np.float64(4.0), np.float64(1.0), np.float64(3.0)], [4, 1, 3])",
+   "assertEqual([np.float64(1.0), np.float64(1.0), np.float64(-1.0)], [1, 1, -1])",
+   "assertEqual(1, 1)",
+   "assertEqual(2, 2)",
+   "assertTrue(np.True_)"
+  ],
+  "seconds": 0.00010850001126527786,
+  "value_count": 5
+ },
+ {
+  "id": "test_stochastic.CVaR.test_cvar_by_hand",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(40.0, 40.0)",
+   "assertAlmostEqual(35.0, 35.0)",
+   "assertAlmostEqual(36.25, 36.25)",
+   "assertEqual(40, 40)"
+  ],
+  "seconds": 5.819997750222683e-05,
+  "value_count": 5
+ },
+ {
+  "id": "test_stochastic.CVaR.test_cvar_model_switches_plan",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(27.200000000000003, 27.2)",
+   "assertEqual(1, 1)",
+   "assertEqual(2, 2)",
+   "assertAlmostEqual(43.7, 43.7)",
+   "assertAlmostEqual(58.0, 58.0)"
+  ],
+  "seconds": 0.09056429984048009,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.CVaR.test_rockafellar_uryasev_minimum_is_cvar",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(18.7, 18.7)",
+   "assertAlmostEqual(30.25, 30.25)",
+   "assertAlmostEqual(30.5, 30.5)",
+   "assertAlmostEqual(31.0, 31.0)"
+  ],
+  "seconds": 0.02576990006491542,
+  "value_count": 4
+ },
+ {
+  "id": "test_stochastic.CVaR.test_thirty_equal_scenarios_use_one_and_a_half",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(29.666666666666668, 29.666666666666668)"
+  ],
+  "seconds": 3.3700140193104744e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Engines.test_missing_cplex_explains_itself",
+  "outcome": "PASS",
+  "message": "",
+  "values": [],
+  "seconds": 0.0060912000481039286,
+  "value_count": 0
+ },
+ {
+  "id": "test_stochastic.Engines.test_unknown_engine_rejected",
+  "outcome": "PASS",
+  "message": "",
+  "values": [],
+  "seconds": 0.00028019980527460575,
+  "value_count": 0
+ },
+ {
+  "id": "test_stochastic.FullData.test_mean_scenario_expected_hours",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(0.9333333333333323, 0.9333333333333333)",
+   "assertAlmostEqual(0.9999999999999989, 1.0)"
+  ],
+  "seconds": 0.005421600071713328,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.FullData.test_six_outages_of_two_to_four_days",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(6, 6)",
+   "assertTrue(True)"
+  ],
+  "seconds": 4.220008850097656e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.FullData.test_thirty_scenarios_summing_to_one",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(30, 30)",
+   "assertAlmostEqual(0.9999999999999989, 1.0)"
+  ],
+  "seconds": 2.7299858629703522e-05,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.FullData.test_tree_has_root_and_thirty_leaves",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(31, 31)",
+   "assertEqual(30, 30)"
+  ],
+  "seconds": 0.0007937001064419746,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.FullData.test_twenty_scenario_fallback_rescales",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20])",
+   "assertAlmostEqual(1.0, 1.0)"
+  ],
+  "seconds": 0.05740890000015497,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.GroupPlans.test_group_plans_are_scored_on_every_scenario",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(47.0, 47.0)",
+   "assertAlmostEqual(40.0, 40.0)",
+   "assertEqual([1, 2], [1, 2])",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.32467449991963804,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.HandExamples.test_every_plan_passes_independent_checks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.19298719987273216,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.HandExamples.test_ordering_ws_sp_eev",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertTrue(True, S1 uncertain demand: staff for the high case)",
+   "assertTrue(True, S2 outage risk: don't staff the risky day)"
+  ],
+  "seconds": 0.00010149995796382427,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.HandExamples.test_outage_values",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(32.0, 32.0)",
+   "assertAlmostEqual(52.0, 52.0)",
+   "assertAlmostEqual(34.0, 34.0)",
+   "assertAlmostEqual(36.0, 36.0)",
+   "assertAlmostEqual(16.0, 16.0)",
+   "assertAlmostEqual(2.0, 2.0)"
+  ],
+  "seconds": 3.820005804300308e-05,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.HandExamples.test_uncertain_demand_values",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(32.0, 32.0)",
+   "assertAlmostEqual(47.0, 47.0)",
+   "assertAlmostEqual(36.0, 36.0)",
+   "assertAlmostEqual(40.0, 40.0)",
+   "assertAlmostEqual(7.0, 7.0)",
+   "assertAlmostEqual(4.0, 4.0)"
+  ],
+  "seconds": 3.490014933049679e-05,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.Nonanticipativity.test_sp_is_not_independent_copies",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(36.0, 36.0)"
+  ],
+  "seconds": 0.046087299939244986,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Nonanticipativity.test_sp_stage1_identical_across_scenarios",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual({'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1}, 'workers': {('P', 1, 1): 2, ('P', 1, 2): 0, ('P', 1, 3): 0}, 'booked': {('D-M', 1): 0, ('D-M', ..., {'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1}, 'workers': {('P', 1, 1): 2, ('P', 1, 2): 0, ('P', 1, 3): 0}, 'booked': {('D-M', 1): 0, ('D-M', ...)",
+   "assertEqual(2, 2)"
+  ],
+  "seconds": 0.00018360000103712082,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.Nonanticipativity.test_validator_catches_broken_nonanticipativity",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(nonanticipativity: stage-1 decisions are identical in every scenario, ['a full crew is present whenever the line runs, shift by shift', 'expected cost = sum of probability x scenario cost', 'nonanticipativity: stage-1 decisions ar...)"
+  ],
+  "seconds": 0.03600910003297031,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Nonanticipativity.test_without_nonanticipativity_stage1_differs",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([1, 2], [1, 2])"
+  ],
+  "seconds": 9.460002183914185e-05,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Parallel.test_parallel_matches_one_at_a_time",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])",
+   "assertEqual((47.0, 36.0, [47.0, 40.0], [{'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1}, 'workers': {('P', 1, 1): 1, ('P', 1, 2): 0, ('P', 1, 3): 0}, 'booke..., (47.0, 36.0, [47.0, 40.0], [{'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1}, 'workers': {('P', 1, 1): 1, ('P', 1, 2): 0, ('P', 1, 3): 0}, 'booke...)",
+   "assertEqual((52.0, 34.0, [52.0, 36.0], [{'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1, ('P', 1, 4): 1}, 'workers': {('P', 1, 1): 0, ('P', 1, 2): 1, ('P', 1..., (52.0, 34.0, [52.0, 36.0], [{'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1, ('P', 1, 4): 1}, 'workers': {('P', 1, 1): 0, ('P', 1, 2): 1, ('P', 1...)"
+  ],
+  "seconds": 21.20929770008661,
+  "value_count": 6
+ },
+ {
+  "id": "test_stochastic.Rounding.test_rounding_up_extra_trips",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(3.0, 3.0)",
+   "assertAlmostEqual(32.0, 32.0)",
+   "assertTrue(True)"
+  ],
+  "seconds": 0.006171700078994036,
+  "value_count": 3
+ },
+ {
+  "id": "test_stochastic.SaveLoad.test_round_trip_keeps_plan_and_checks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(36.0, 36.0)",
+   "assertEqual({'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1, ('P', 1, 4): 1}, 'workers': {('P', 1, 1): 1, ('P', 1, 2): 0, ('P', 1, 3): 0, ('P', 1, 4): 0}, 'b..., {'shift_open': {('P', 1, 1): 1, ('P', 1, 2): 1, ('P', 1, 3): 1, ('P', 1, 4): 1}, 'workers': {('P', 1, 1): 1, ('P', 1, 2): 0, ('P', 1, 3): 0, ('P', 1, 4): 0}, 'b...)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.06409430014900863,
+  "value_count": 3
+ },
+ {
+  "id": "test_stochastic.SoftFillRate.test_shortfall_below_95_is_priced",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(218.39999999999998, 218.4)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.040971099864691496,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.Structure.test_one_scenario_sp_equals_its_own_model",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(58.0, 58.0)"
+  ],
+  "seconds": 0.07444119988940656,
+  "value_count": 2
+ },
+ {
+  "id": "test_stochastic.Structure.test_outage_stops_production",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(0.0, 0.0)"
+  ],
+  "seconds": 5.410006269812584e-05,
+  "value_count": 3
+ },
+ {
+  "id": "test_stochastic.Structure.test_scenario_model_reproduces_layer5",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(58.0, 58.0)"
+  ],
+  "seconds": 0.0726365998852998,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Structure.test_validator_catches_extra_trips_without_premium_trucks",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(extra trips each day fit in the premium trucks hired, ['extra trips each day fit in the premium trucks hired'])"
+  ],
+  "seconds": 0.014808600069954991,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Structure.test_validator_catches_production_during_outage",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(production and changeovers fit the reduced hours on outage days, ['plant and DC stock balances hold every day', 'all cases are accounted for over the horizon', 'a full crew is present whenever the line runs, shift by shift', ...)"
+  ],
+  "seconds": 0.016368500189855695,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.Structure.test_validator_catches_wrong_probabilities",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertIn(scenario probabilities sum to 1, ['scenario probabilities sum to 1', 'expected cost = sum of probability x scenario cost'])"
+  ],
+  "seconds": 0.03187660011462867,
+  "value_count": 1
+ },
+ {
+  "id": "test_stochastic.WholeTrucks.test_whole_truck_reevaluation",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertAlmostEqual(137.6, 137.6)",
+   "assertAlmostEqual(156.0, 156.0)",
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.09987729997374117,
+  "value_count": 3
+ },
+ {
+  "id": "test_testlog.TestLog.test_catalog_covers_every_test",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual([], [])"
+  ],
+  "seconds": 0.035648600198328495,
+  "value_count": 2
+ },
+ {
+  "id": "test_testlog.TestLog.test_recorder_captures_values_from_a_passing_test",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(PASS, PASS)",
+   "assertIn(assertEqual(4, 4), assertEqual(4, 4))"
+  ],
+  "seconds": 0.00014530005864799023,
+  "value_count": 2
+ },
+ {
+  "id": "test_testlog.TestLog.test_recorder_marks_a_failed_test_as_failed",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(FAIL, FAIL)",
+   "assertIn(4, assertEqual(4, 5))",
+   "assertIn(5, assertEqual(4, 5))"
+  ],
+  "seconds": 0.0028510999400168657,
+  "value_count": 3
+ },
+ {
+  "id": "test_testlog.TestLog.test_test_log_marks_a_run_failed_if_any_record_fails",
+  "outcome": "PASS",
+  "message": "",
+  "values": [
+   "assertEqual(1, 1)"
+  ],
+  "seconds": 0.0036999001167714596,
+  "value_count": 2
+ }
+]

@@ -1,0 +1,1234 @@
+case,model,group,check,passed,detail
+"Base, C = 1.75",4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 8.041013207659621e-06; nodes 1489; allowed if stopped none: must prove
+"Base, C = 1.75",4a MILP: setups,Solver,solver proved optimality,True,optimal
+"Base, C = 1.75",4a MILP: setups,Non-negativity,production are not negative,True,lowest -1.75e-10
+"Base, C = 1.75",4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -1.75e-10
+"Base, C = 1.75",4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -1.44e-10
+"Base, C = 1.75",4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",4a MILP: setups,Non-negativity,overtime is not negative,True,
+"Base, C = 1.75",4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 6.60e-11 cases
+"Base, C = 1.75",4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -3.46e-11"
+"Base, C = 1.75",4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.84e-11 cases
+"Base, C = 1.75",4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Base, C = 1.75",4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+"Base, C = 1.75",4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -3.42e+00 hours
+"Base, C = 1.75",4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4159.35 cases
+"Base, C = 1.75",4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"Base, C = 1.75",4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess -0.00 cases
+"Base, C = 1.75",4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Base, C = 1.75",4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"Base, C = 1.75",4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Base, C = 1.75",4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Base, C = 1.75",4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+"Base, C = 1.75",4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -1.75e-10
+"Base, C = 1.75",4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Base, C = 1.75",4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Base, C = 1.75",4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Base, C = 1.75",4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 593,466.3300, recalculated 593,466.3300"
+"Base, C = 1.75",4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 3.31e-13
+"Base, C = 1.75",4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+"Base, C = 1.75",4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Base, C = 1.75",4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+"Base, C = 1.75",4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"Base, C = 1.75",4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 113,805.9000, recalculated 113,805.9000"
+"Base, C = 1.75",4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 707,272.2300"
+"Base, C = 1.75",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 3.885389444510687e-06; nodes 5; allowed if stopped none: must prove
+"Base, C = 1.75",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"Base, C = 1.75",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.42e-13
+"Base, C = 1.75",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.14e-12
+"Base, C = 1.75",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"Base, C = 1.75",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"Base, C = 1.75",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.82e-12 cases
+"Base, C = 1.75",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+"Base, C = 1.75",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.02e-12 cases
+"Base, C = 1.75",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"Base, C = 1.75",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -3.20e-14 hours
+"Base, C = 1.75",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"Base, C = 1.75",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+"Base, C = 1.75",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"Base, C = 1.75",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"Base, C = 1.75",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"Base, C = 1.75",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.42e-13
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"Base, C = 1.75",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"Base, C = 1.75",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"Base, C = 1.75",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+"Base, C = 1.75",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.88e-15
+"Base, C = 1.75",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"Base, C = 1.75",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"Base, C = 1.75",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"Base, C = 1.75",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"Base, C = 1.75",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"Base, C = 1.75",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.20e-14 hours
+"Base, C = 1.75",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"Base, C = 1.75",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+"Base, C = 1.75",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+C = 1.5,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 4.79886722615118e-06; nodes 1818; allowed if stopped 0.001
+C = 1.5,4a MILP: setups,Solver,solver proved optimality,True,optimal
+C = 1.5,4a MILP: setups,Non-negativity,production are not negative,True,lowest -2.26e-09
+C = 1.5,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -3.42e-09
+C = 1.5,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -3.67e-09
+C = 1.5,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 1.5,4a MILP: setups,Non-negativity,overtime is not negative,True,
+C = 1.5,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.97e-12 cases
+C = 1.5,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+C = 1.5,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.96e-12 cases
+C = 1.5,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 1.5,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 3.55e-15 hours
+C = 1.5,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess 5.33e-15 hours
+C = 1.5,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+C = 1.5,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+C = 1.5,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+C = 1.5,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 1.5,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+C = 1.5,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 1.5,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 1.5,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+C = 1.5,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -3.42e-09
+C = 1.5,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 1.5,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 1.5,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 1.5,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 600,483.2792, recalculated 600,483.2792"
+C = 1.5,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 3.58e-12
+C = 1.5,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+C = 1.5,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 1.5,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.55e-15 hours
+C = 1.5,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+C = 1.5,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 113,905.0000, recalculated 113,905.0000"
+C = 1.5,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 714,388.2792"
+C = 1.5,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 8.584808872503356e-06; nodes 619; allowed if stopped 0.001
+C = 1.5,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+C = 1.5,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -2.59e-13
+C = 1.5,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -2.76e-12
+C = 1.5,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -2.15e-13
+C = 1.5,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 1.5,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+C = 1.5,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+C = 1.5,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+C = 1.5,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.71e-13 cases
+C = 1.5,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 1.5,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+C = 1.5,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -2.99e+00 hours
+C = 1.5,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4060.88 cases
+C = 1.5,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+C = 1.5,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+C = 1.5,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 1.5,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+C = 1.5,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 1.5,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 1.5,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+C = 1.5,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -2.73e-12
+C = 1.5,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 1.5,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 1.5,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 1.5,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 544,847.5778, recalculated 544,847.5778"
+C = 1.5,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 6.66e-16
+C = 1.5,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+C = 1.5,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+C = 1.5,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+C = 1.5,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+C = 1.5,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 1.5,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 5.33e-15 hours
+C = 1.5,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+C = 1.5,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 10,960.0500, recalculated 10,960.0500"
+C = 1.5,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 555,807.6278"
+C = 2.0,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.680649733294316e-06; nodes 5900; allowed if stopped 0.001
+C = 2.0,4a MILP: setups,Solver,solver proved optimality,True,optimal
+C = 2.0,4a MILP: setups,Non-negativity,production are not negative,True,lowest -7.93e-12
+C = 2.0,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -8.64e-12
+C = 2.0,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -3.19e-12
+C = 2.0,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 2.0,4a MILP: setups,Non-negativity,overtime is not negative,True,
+C = 2.0,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.89e-11 cases
+C = 2.0,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -2.00e-11"
+C = 2.0,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 7.67e-13 cases
+C = 2.0,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 2.0,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+C = 2.0,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+C = 2.0,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -3990.97 cases
+C = 2.0,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+C = 2.0,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+C = 2.0,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 2.0,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+C = 2.0,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 2.0,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 2.0,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+C = 2.0,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -9.09e-12
+C = 2.0,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 2.0,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 2.0,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 2.0,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 591,418.4505, recalculated 591,418.4505"
+C = 2.0,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.31e-14
+C = 2.0,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+C = 2.0,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 2.0,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+C = 2.0,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+C = 2.0,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 114,210.7000, recalculated 114,210.7000"
+C = 2.0,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 705,629.1505"
+C = 2.0,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 10; allowed if stopped 0.001
+C = 2.0,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+C = 2.0,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+C = 2.0,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -2.27e-13
+C = 2.0,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -6.72e-13
+C = 2.0,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+C = 2.0,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+C = 2.0,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.09e-11 cases
+C = 2.0,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -2.00e-11"
+C = 2.0,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 4.58e-11 cases
+C = 2.0,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+C = 2.0,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -1.52e+00 hours
+C = 2.0,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+C = 2.0,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+C = 2.0,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+C = 2.0,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+C = 2.0,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+C = 2.0,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+C = 2.0,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+C = 2.0,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+C = 2.0,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+C = 2.0,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -2.27e-13
+C = 2.0,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+C = 2.0,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+C = 2.0,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+C = 2.0,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 535,022.2466, recalculated 535,022.2466"
+C = 2.0,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.84e-14
+C = 2.0,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+C = 2.0,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+C = 2.0,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+C = 2.0,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+C = 2.0,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+C = 2.0,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.21e-13 hours
+C = 2.0,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+C = 2.0,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 12,421.3900, recalculated 12,421.3900"
+C = 2.0,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 547,443.6366"
+Realistic-cost preset,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.998902513499395e-06; nodes 32347; allowed if stopped 0.001
+Realistic-cost preset,4a MILP: setups,Solver,solver proved optimality,True,optimal
+Realistic-cost preset,4a MILP: setups,Non-negativity,production are not negative,True,lowest -5.77e-10
+Realistic-cost preset,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -2.47e-10
+Realistic-cost preset,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -2.06e-10
+Realistic-cost preset,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Realistic-cost preset,4a MILP: setups,Non-negativity,overtime is not negative,True,
+Realistic-cost preset,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.21e-10 cases
+Realistic-cost preset,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -4.91e-11"
+Realistic-cost preset,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.06e-10 cases
+Realistic-cost preset,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Realistic-cost preset,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Realistic-cost preset,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Realistic-cost preset,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -2182.36 cases
+Realistic-cost preset,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -6339.70 cases
+Realistic-cost preset,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess -24.69 cases
+Realistic-cost preset,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Realistic-cost preset,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Realistic-cost preset,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Realistic-cost preset,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Realistic-cost preset,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+Realistic-cost preset,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -2.47e-10
+Realistic-cost preset,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Realistic-cost preset,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Realistic-cost preset,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Realistic-cost preset,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 490,182.7294, recalculated 490,182.7294"
+Realistic-cost preset,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.71e-13
+Realistic-cost preset,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+Realistic-cost preset,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Realistic-cost preset,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Realistic-cost preset,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Realistic-cost preset,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 8,612.9300, recalculated 8,612.9300"
+Realistic-cost preset,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 498,795.6594"
+Realistic-cost preset,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.515130295446729e-06; nodes 2607; allowed if stopped 0.001
+Realistic-cost preset,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Realistic-cost preset,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.73e-11
+Realistic-cost preset,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -9.94e-14
+Realistic-cost preset,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -3.38e-12
+Realistic-cost preset,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Realistic-cost preset,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Realistic-cost preset,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 5.00e-12 cases
+Realistic-cost preset,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+Realistic-cost preset,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 4.29e-12 cases
+Realistic-cost preset,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Realistic-cost preset,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 4.97e-14 hours
+Realistic-cost preset,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Realistic-cost preset,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -1665.99 cases
+Realistic-cost preset,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -6952.40 cases
+Realistic-cost preset,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Realistic-cost preset,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Realistic-cost preset,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -9.09e-13
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Realistic-cost preset,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Realistic-cost preset,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Realistic-cost preset,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,581.0273, recalculated 490,581.0273"
+Realistic-cost preset,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 8.22e-15
+Realistic-cost preset,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Realistic-cost preset,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Realistic-cost preset,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Realistic-cost preset,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Realistic-cost preset,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Realistic-cost preset,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 4.97e-14 hours
+Realistic-cost preset,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 9.95e-13 cases
+Realistic-cost preset,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,192.0100, recalculated 2,192.0100"
+Realistic-cost preset,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,773.0373"
+Big-M tight,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 8.041013207659621e-06; nodes 1489; allowed if stopped any: this run measures how hard the formulation is
+Big-M tight,4a MILP: setups,Solver,solver proved optimality,True,optimal
+Big-M tight,4a MILP: setups,Non-negativity,production are not negative,True,lowest -1.75e-10
+Big-M tight,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -1.75e-10
+Big-M tight,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -1.44e-10
+Big-M tight,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M tight,4a MILP: setups,Non-negativity,overtime is not negative,True,
+Big-M tight,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 6.60e-11 cases
+Big-M tight,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -3.46e-11"
+Big-M tight,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.84e-11 cases
+Big-M tight,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M tight,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Big-M tight,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -3.42e+00 hours
+Big-M tight,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4159.35 cases
+Big-M tight,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M tight,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess -0.00 cases
+Big-M tight,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M tight,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M tight,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M tight,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M tight,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M tight,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -1.75e-10
+Big-M tight,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M tight,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M tight,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M tight,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 593,466.3300, recalculated 593,466.3300"
+Big-M tight,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 3.31e-13
+Big-M tight,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+Big-M tight,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M tight,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Big-M tight,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Big-M tight,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 113,805.9000, recalculated 113,805.9000"
+Big-M tight,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 707,272.2300"
+Big-M capacity,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 7.790212447275726e-06; nodes 1774; allowed if stopped any: this run measures how hard the formulation is
+Big-M capacity,4a MILP: setups,Solver,solver proved optimality,True,optimal
+Big-M capacity,4a MILP: setups,Non-negativity,production are not negative,True,lowest -1.11e-12
+Big-M capacity,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -1.11e-12
+Big-M capacity,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -1.22e-12
+Big-M capacity,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M capacity,4a MILP: setups,Non-negativity,overtime is not negative,True,
+Big-M capacity,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 7.25e-13 cases
+Big-M capacity,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Big-M capacity,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.69e-13 cases
+Big-M capacity,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M capacity,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Big-M capacity,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -3.42e+00 hours
+Big-M capacity,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4159.35 cases
+Big-M capacity,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M capacity,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Big-M capacity,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M capacity,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M capacity,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M capacity,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M capacity,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M capacity,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -9.09e-13
+Big-M capacity,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M capacity,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M capacity,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M capacity,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 593,466.3300, recalculated 593,466.3300"
+Big-M capacity,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.22e-15
+Big-M capacity,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+Big-M capacity,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M capacity,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Big-M capacity,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 4.55e-13 cases
+Big-M capacity,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 113,805.9000, recalculated 113,805.9000"
+Big-M capacity,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 707,272.2300"
+Big-M loose,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.97763234680557e-06; nodes 2008; allowed if stopped any: this run measures how hard the formulation is
+Big-M loose,4a MILP: setups,Solver,solver proved optimality,True,optimal
+Big-M loose,4a MILP: setups,Non-negativity,production are not negative,True,lowest -1.68e-12
+Big-M loose,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -3.46e-12
+Big-M loose,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -2.56e-12
+Big-M loose,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M loose,4a MILP: setups,Non-negativity,overtime is not negative,True,
+Big-M loose,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-12 cases
+Big-M loose,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Big-M loose,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.93e-12 cases
+Big-M loose,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M loose,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 5.07e-16 hours
+Big-M loose,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -3.42e+00 hours
+Big-M loose,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4159.35 cases
+Big-M loose,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M loose,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Big-M loose,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M loose,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M loose,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M loose,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M loose,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M loose,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -3.45e-12
+Big-M loose,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M loose,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M loose,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M loose,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 593,466.3300, recalculated 593,466.3300"
+Big-M loose,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 8.55e-15
+Big-M loose,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+Big-M loose,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M loose,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 5.07e-16 hours
+Big-M loose,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Big-M loose,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 113,805.9000, recalculated 113,805.9000"
+Big-M loose,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 707,272.2300"
+Big-M tight,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 3.885389444510687e-06; nodes 5; allowed if stopped any: this run measures how hard the formulation is
+Big-M tight,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Big-M tight,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Big-M tight,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.42e-13
+Big-M tight,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.14e-12
+Big-M tight,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M tight,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Big-M tight,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.82e-12 cases
+Big-M tight,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Big-M tight,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.02e-12 cases
+Big-M tight,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M tight,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -3.20e-14 hours
+Big-M tight,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Big-M tight,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Big-M tight,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M tight,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Big-M tight,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M tight,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M tight,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M tight,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M tight,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M tight,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.42e-13
+Big-M tight,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M tight,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M tight,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M tight,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+Big-M tight,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.88e-15
+Big-M tight,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Big-M tight,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Big-M tight,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Big-M tight,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Big-M tight,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M tight,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.20e-14 hours
+Big-M tight,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Big-M tight,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+Big-M tight,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+Big-M capacity,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 22; allowed if stopped any: this run measures how hard the formulation is
+Big-M capacity,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Big-M capacity,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.69e-12
+Big-M capacity,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.05e-10
+Big-M capacity,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -9.30e-14
+Big-M capacity,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M capacity,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Big-M capacity,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 8.24e-13 cases
+Big-M capacity,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+Big-M capacity,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.82e-12 cases
+Big-M capacity,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M capacity,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Big-M capacity,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Big-M capacity,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Big-M capacity,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M capacity,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Big-M capacity,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M capacity,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M capacity,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M capacity,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M capacity,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M capacity,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.05e-10
+Big-M capacity,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M capacity,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M capacity,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M capacity,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+Big-M capacity,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.45e-14
+Big-M capacity,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Big-M capacity,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Big-M capacity,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Big-M capacity,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Big-M capacity,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M capacity,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 2.13e-14 hours
+Big-M capacity,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Big-M capacity,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+Big-M capacity,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+Big-M loose,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 49; allowed if stopped any: this run measures how hard the formulation is
+Big-M loose,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Big-M loose,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Big-M loose,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -4.55e-13
+Big-M loose,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.29e-12
+Big-M loose,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Big-M loose,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Big-M loose,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.56e-13 cases
+Big-M loose,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+Big-M loose,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+Big-M loose,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Big-M loose,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Big-M loose,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Big-M loose,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Big-M loose,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Big-M loose,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Big-M loose,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Big-M loose,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Big-M loose,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Big-M loose,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Big-M loose,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Big-M loose,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -4.55e-13
+Big-M loose,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Big-M loose,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Big-M loose,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Big-M loose,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+Big-M loose,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 8.10e-15
+Big-M loose,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Big-M loose,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Big-M loose,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Big-M loose,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Big-M loose,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Big-M loose,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Big-M loose,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Big-M loose,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+Big-M loose,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+Cost x 0,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 1; allowed if stopped 0.001
+Cost x 0,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 0,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Cost x 0,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -3.25e-11
+Cost x 0,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.18e-13
+Cost x 0,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 0,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 0,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 7.73e-12 cases
+Cost x 0,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Cost x 0,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+Cost x 0,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 0,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -4.62e-14 hours
+Cost x 0,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Cost x 0,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Cost x 0,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 0,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 0,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 0,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 0,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 0,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 0,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 0,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -3.25e-11
+Cost x 0,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 0,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 0,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 0,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 536,814.3143, recalculated 536,814.3143"
+Cost x 0,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.70e-14
+Cost x 0,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 0,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 0,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 0,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 0,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 0,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 5.68e-14 hours
+Cost x 0,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 0,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 0.0000, recalculated 0.0000"
+Cost x 0,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 536,814.3143"
+Cost x 0.5,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 5.918801313858944e-06; nodes 1; allowed if stopped 0.001
+Cost x 0.5,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 0.5,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.67e-12
+Cost x 0.5,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -2.27e-12
+Cost x 0.5,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -3.28e-13
+Cost x 0.5,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 0.5,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 0.5,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.83e-12 cases
+Cost x 0.5,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -2.00e-11"
+Cost x 0.5,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.71e-11 cases
+Cost x 0.5,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 0.5,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Cost x 0.5,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Cost x 0.5,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Cost x 0.5,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 0.5,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 0.5,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 0.5,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 0.5,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 0.5,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 0.5,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 0.5,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -2.27e-12
+Cost x 0.5,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 0.5,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 0.5,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 0.5,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 536,910.2808, recalculated 536,910.2808"
+Cost x 0.5,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 2.66e-15
+Cost x 0.5,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 0.5,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 0.5,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 0.5,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 0.5,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 0.5,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 2.13e-14 hours
+Cost x 0.5,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 0.5,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 6,576.0300, recalculated 6,576.0300"
+Cost x 0.5,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 543,486.3108"
+Cost x 1,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 3.885389444510687e-06; nodes 5; allowed if stopped 0.001
+Cost x 1,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 1,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Cost x 1,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.42e-13
+Cost x 1,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.14e-12
+Cost x 1,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 1,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 1,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.82e-12 cases
+Cost x 1,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Cost x 1,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.02e-12 cases
+Cost x 1,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 1,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -3.20e-14 hours
+Cost x 1,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Cost x 1,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+Cost x 1,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 1,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 1,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 1,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 1,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 1,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 1,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 1,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.42e-13
+Cost x 1,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 1,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 1,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 1,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+Cost x 1,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.88e-15
+Cost x 1,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 1,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 1,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 1,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 1,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 1,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.20e-14 hours
+Cost x 1,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 1,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+Cost x 1,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+Cost x 2,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 7.4827507906818575e-06; nodes 606; allowed if stopped 0.001
+Cost x 2,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 2,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -3.13e-13
+Cost x 2,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -4.75e-11
+Cost x 2,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -4.41e-12
+Cost x 2,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 2,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 2,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 3.10e-12 cases
+Cost x 2,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+Cost x 2,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.46e-12 cases
+Cost x 2,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 2,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+Cost x 2,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Cost x 2,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+Cost x 2,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 2,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 2,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 2,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 2,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 2,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 2,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 2,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -4.75e-11
+Cost x 2,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 2,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 2,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 2,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 542,064.1713, recalculated 542,064.1713"
+Cost x 2,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.18e-14
+Cost x 2,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 2,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 2,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 2,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 2,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 2,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+Cost x 2,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 2,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 18,372.4000, recalculated 18,372.4000"
+Cost x 2,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 560,436.5713"
+Cost x 4,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.314630156097575e-06; nodes 21202; allowed if stopped 0.001
+Cost x 4,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 4,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -3.13e-13
+Cost x 4,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.36e-12
+Cost x 4,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -5.83e-13
+Cost x 4,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 4,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 4,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 3.98e-13 cases
+Cost x 4,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Cost x 4,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.98e-13 cases
+Cost x 4,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 4,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -1.14e-01 hours
+Cost x 4,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+Cost x 4,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+Cost x 4,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 4,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 4,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 4,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 4,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 4,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 4,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 4,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.71e-12
+Cost x 4,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 4,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 4,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 4,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 552,694.5725, recalculated 552,694.5725"
+Cost x 4,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.39e-15
+Cost x 4,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 4,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 4,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 4,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 4,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 4,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 1.07e-14 hours
+Cost x 4,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 4,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 22,131.4000, recalculated 22,131.4000"
+Cost x 4,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 574,825.9725"
+Cost x 8,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.491991968026422e-06; nodes 9348; allowed if stopped 0.001
+Cost x 8,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 8,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.07e-11
+Cost x 8,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -8.16e-12
+Cost x 8,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -8.78e-12
+Cost x 8,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 8,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 8,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 6.89e-12 cases
+Cost x 8,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -2.00e-11"
+Cost x 8,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 5.34e-12 cases
+Cost x 8,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 8,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 7.11e-15 hours
+Cost x 8,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -3.42e+00 hours
+Cost x 8,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+Cost x 8,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 8,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 8,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 8,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 8,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 8,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 8,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 8,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -8.19e-12
+Cost x 8,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 8,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 8,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 8,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 583,415.2878, recalculated 583,415.2878"
+Cost x 8,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.74e-16
+Cost x 8,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 8,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 8,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 8,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 8,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 8,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 7.11e-15 hours
+Cost x 8,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 8,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 3,345.2800, recalculated 3,345.2800"
+Cost x 8,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 586,760.5678"
+Cost x 12,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 1.928383696183453e-06; nodes 1047; allowed if stopped 0.001
+Cost x 12,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 12,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Cost x 12,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -9.66e-13
+Cost x 12,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+Cost x 12,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 12,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 12,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 9.66e-13 cases
+Cost x 12,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Cost x 12,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+Cost x 12,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 12,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 3.55e-15 hours
+Cost x 12,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+Cost x 12,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+Cost x 12,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 12,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 12,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 12,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 12,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 12,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 12,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 12,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -9.09e-13
+Cost x 12,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 12,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 12,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 12,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 588,241.7204, recalculated 588,241.7204"
+Cost x 12,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+Cost x 12,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 12,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 12,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 12,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 12,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 12,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.55e-15 hours
+Cost x 12,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 12,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 0.0000, recalculated 0.0000"
+Cost x 12,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 588,241.7204"
+Cost x 18,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 123; allowed if stopped 0.001
+Cost x 18,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+Cost x 18,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+Cost x 18,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+Cost x 18,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+Cost x 18,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+Cost x 18,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+Cost x 18,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+Cost x 18,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+Cost x 18,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+Cost x 18,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+Cost x 18,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 8.88e-16 hours
+Cost x 18,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess 0.00e+00 hours
+Cost x 18,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4058.41 cases
+Cost x 18,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+Cost x 18,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+Cost x 18,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+Cost x 18,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+Cost x 18,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+Cost x 18,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+Cost x 18,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+Cost x 18,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+Cost x 18,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+Cost x 18,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+Cost x 18,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+Cost x 18,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 588,241.7204, recalculated 588,241.7204"
+Cost x 18,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+Cost x 18,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+Cost x 18,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+Cost x 18,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+Cost x 18,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+Cost x 18,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+Cost x 18,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 8.88e-16 hours
+Cost x 18,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+Cost x 18,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 0.0000, recalculated 0.0000"
+Cost x 18,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 588,241.7204"
+4a with setup time,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.753559548310521e-06; nodes 2127; allowed if stopped 0.001
+4a with setup time,4a MILP: setups,Solver,solver proved optimality,True,optimal
+4a with setup time,4a MILP: setups,Non-negativity,production are not negative,True,lowest -1.17e-10
+4a with setup time,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest -2.43e-10
+4a with setup time,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest -7.06e-11
+4a with setup time,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4a with setup time,4a MILP: setups,Non-negativity,overtime is not negative,True,
+4a with setup time,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 7.55e-11 cases
+4a with setup time,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -1.95e-10"
+4a with setup time,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.46e-10 cases
+4a with setup time,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+4a with setup time,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess -1.93e+00 hours
+4a with setup time,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess 3.55e-15 hours
+4a with setup time,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4051.29 cases
+4a with setup time,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4a with setup time,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4a with setup time,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4a with setup time,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4a with setup time,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4a with setup time,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+4a with setup time,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+4a with setup time,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest -2.43e-10
+4a with setup time,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+4a with setup time,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4a with setup time,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4a with setup time,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 597,440.8747, recalculated 597,440.8747"
+4a with setup time,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.31e-13
+4a with setup time,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+4a with setup time,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4a with setup time,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.74e-13 hours
+4a with setup time,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4a with setup time,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 120,947.5000, recalculated 120,947.5000"
+4a with setup time,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 718,388.3747"
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 3.885389444510687e-06; nodes 5; allowed if stopped 0.001
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.42e-13
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.14e-12
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 1.82e-12 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.02e-12 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -3.20e-14 hours
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.42e-13
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.88e-15
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.20e-14 hours
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+"base: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 18; allowed if stopped 0.001
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -2.27e-13
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -8.53e-13
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 7.11e-15 hours
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4134.92 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -2.27e-13
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,550.4029, recalculated 537,550.4029"
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.31e-15
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 7.11e-15 hours
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+"base: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,241.1229"
+base: Both on F1,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 2.1191431094337656e-16; nodes 13; allowed if stopped 0.001
+base: Both on F1,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+base: Both on F1,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -4.14e-11
+base: Both on F1,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -9.49e-12
+base: Both on F1,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -2.36e-11
+base: Both on F1,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+base: Both on F1,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+base: Both on F1,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.14e-11 cases
+base: Both on F1,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+base: Both on F1,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 3.33e-12 cases
+base: Both on F1,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+base: Both on F1,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+base: Both on F1,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+base: Both on F1,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+base: Both on F1,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+base: Both on F1,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+base: Both on F1,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+base: Both on F1,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+base: Both on F1,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+base: Both on F1,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+base: Both on F1,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+base: Both on F1,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -9.55e-12
+base: Both on F1,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+base: Both on F1,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+base: Both on F1,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+base: Both on F1,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,347.6907, recalculated 537,347.6907"
+base: Both on F1,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.93e-14
+base: Both on F1,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+base: Both on F1,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+base: Both on F1,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+base: Both on F1,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+base: Both on F1,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+base: Both on F1,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 6.75e-14 hours
+base: Both on F1,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+base: Both on F1,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 12,003.2300, recalculated 12,003.2300"
+base: Both on F1,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,350.9207"
+base: Both on F2,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 206; allowed if stopped 0.001
+base: Both on F2,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+base: Both on F2,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -7.92e-13
+base: Both on F2,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -3.18e-12
+base: Both on F2,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.24e-11
+base: Both on F2,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+base: Both on F2,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+base: Both on F2,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.84e-13 cases
+base: Both on F2,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+base: Both on F2,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+base: Both on F2,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+base: Both on F2,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 7.11e-15 hours
+base: Both on F2,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+base: Both on F2,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+base: Both on F2,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+base: Both on F2,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+base: Both on F2,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+base: Both on F2,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+base: Both on F2,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+base: Both on F2,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+base: Both on F2,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+base: Both on F2,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -4.77e-12
+base: Both on F2,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+base: Both on F2,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+base: Both on F2,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+base: Both on F2,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,453.5196, recalculated 537,453.5196"
+base: Both on F2,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 9.93e-14
+base: Both on F2,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+base: Both on F2,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+base: Both on F2,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+base: Both on F2,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+base: Both on F2,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+base: Both on F2,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 7.11e-15 hours
+base: Both on F2,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 1.24e-11 cases
+base: Both on F2,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 12,108.8800, recalculated 12,108.8800"
+base: Both on F2,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,562.3996"
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 4.597344141546184e-06; nodes 1; allowed if stopped 0.001
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -7.51e-13
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -2.07e-12
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.32e-12 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess -6.04e-14 hours
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -7.51e-13
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 537,899.5771, recalculated 537,899.5771"
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.73e-14
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 3.55e-14 hours
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 11,690.7200, recalculated 11,690.7200"
+"base: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 549,590.2971"
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.515130295446729e-06; nodes 2607; allowed if stopped 0.001
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.73e-11
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -9.94e-14
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -3.38e-12
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 5.00e-12 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 4.29e-12 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 4.97e-14 hours
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -1665.99 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -6952.40 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -9.09e-13
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,581.0273, recalculated 490,581.0273"
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 8.22e-15
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 4.97e-14 hours
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 9.95e-13 cases
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,192.0100, recalculated 2,192.0100"
+"realistic_costs: As assumed: P1 on F1, P2 on F2",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,773.0373"
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 8.562112886296786e-07; nodes 4129; allowed if stopped 0.001
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -9.77e-12
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -4.83e-13
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -6.78e-12
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 7.50e-12 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 5.63e-12 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -2244.98 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -5997.77 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.82e-12
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,189.9455, recalculated 490,189.9455"
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.65e-15
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 5.33e-15 hours
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,610.1700, recalculated 2,610.1700"
+"realistic_costs: Swapped: P1 on F2, P2 on F1",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,800.1155"
+realistic_costs: Both on F1,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.586183438170738e-06; nodes 3017; allowed if stopped 0.001
+realistic_costs: Both on F1,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+realistic_costs: Both on F1,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -5.32e-13
+realistic_costs: Both on F1,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -4.45e-13
+realistic_costs: Both on F1,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -3.15e-11
+realistic_costs: Both on F1,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+realistic_costs: Both on F1,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+realistic_costs: Both on F1,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.50e-12 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap -5.46e-12"
+realistic_costs: Both on F1,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 2.27e-13 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 2.49e-14 hours
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -695.09 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -6226.81 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.14e-13
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+realistic_costs: Both on F1,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,324.5448, recalculated 490,324.5448"
+realistic_costs: Both on F1,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.11e-15
+realistic_costs: Both on F1,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+realistic_costs: Both on F1,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+realistic_costs: Both on F1,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+realistic_costs: Both on F1,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+realistic_costs: Both on F1,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+realistic_costs: Both on F1,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 2.49e-14 hours
+realistic_costs: Both on F1,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+realistic_costs: Both on F1,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,504.5200, recalculated 2,504.5200"
+realistic_costs: Both on F1,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,829.0648"
+realistic_costs: Both on F2,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.75474849055763e-06; nodes 2153; allowed if stopped 0.001
+realistic_costs: Both on F2,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+realistic_costs: Both on F2,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -9.09e-13
+realistic_costs: Both on F2,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -7.14e-13
+realistic_costs: Both on F2,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -1.58e-12
+realistic_costs: Both on F2,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+realistic_costs: Both on F2,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+realistic_costs: Both on F2,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 4.55e-13 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+realistic_costs: Both on F2,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 8.53e-13 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 7.11e-15 hours
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -1716.18 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -5997.77 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess -17.96 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -9.09e-13
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+realistic_costs: Both on F2,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,448.2940, recalculated 490,448.2940"
+realistic_costs: Both on F2,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 4.44e-16
+realistic_costs: Both on F2,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+realistic_costs: Both on F2,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+realistic_costs: Both on F2,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+realistic_costs: Both on F2,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+realistic_costs: Both on F2,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+realistic_costs: Both on F2,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 7.11e-15 hours
+realistic_costs: Both on F2,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 5.68e-14 cases
+realistic_costs: Both on F2,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,297.6600, recalculated 2,297.6600"
+realistic_costs: Both on F2,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,745.9540"
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 9.402041821049711e-06; nodes 869; allowed if stopped 0.001
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,production are not negative,True,lowest -1.03e-11
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest -1.03e-11
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest -7.96e-13
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 6.82e-13 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-12 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -1231.05 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -5472.09 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest -1.00e-11
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 490,788.0354, recalculated 490,788.0354"
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 1.33e-15
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 2,192.0100, recalculated 2,192.0100"
+"realistic_costs: As assumed, and each line must end where it started",4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 492,980.0454"
+4a with zero setup cost,4a MILP: setups,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 1; allowed if stopped 0.001
+4a with zero setup cost,4a MILP: setups,Solver,solver proved optimality,True,optimal
+4a with zero setup cost,4a MILP: setups,Non-negativity,production are not negative,True,lowest 0.00e+00
+4a with zero setup cost,4a MILP: setups,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+4a with zero setup cost,4a MILP: setups,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+4a with zero setup cost,4a MILP: setups,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4a with zero setup cost,4a MILP: setups,Non-negativity,overtime is not negative,True,
+4a with zero setup cost,4a MILP: setups,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+4a with zero setup cost,4a MILP: setups,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+4a with zero setup cost,4a MILP: setups,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 4.83e-13 cases
+4a with zero setup cost,4a MILP: setups,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+4a with zero setup cost,4a MILP: setups,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+4a with zero setup cost,4a MILP: setups,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+4a with zero setup cost,4a MILP: setups,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4a with zero setup cost,4a MILP: setups,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4a with zero setup cost,4a MILP: setups,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4a with zero setup cost,4a MILP: setups,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4a with zero setup cost,4a MILP: setups,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4a with zero setup cost,4a MILP: setups,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4a with zero setup cost,4a MILP: setups,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+4a with zero setup cost,4a MILP: setups,Transportation timing,no shipment is dated outside the horizon,True,
+4a with zero setup cost,4a MILP: setups,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+4a with zero setup cost,4a MILP: setups,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+4a with zero setup cost,4a MILP: setups,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4a with zero setup cost,4a MILP: setups,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4a with zero setup cost,4a MILP: setups,Objective,objective matches a recalculation from the tables,True,"solver 534,614.3314, recalculated 534,614.3314"
+4a with zero setup cost,4a MILP: setups,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 0.00e+00
+4a with zero setup cost,4a MILP: setups,Setup logic,no setup is paid for on a day the family isn't made,True,0 found
+4a with zero setup cost,4a MILP: setups,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4a with zero setup cost,4a MILP: setups,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+4a with zero setup cost,4a MILP: setups,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4a with zero setup cost,4a MILP: setups,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 0.0000, recalculated 0.0000"
+4a with zero setup cost,4a MILP: setups,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 534,614.3314"
+4b with zero changeover cost and time,4b MILP: changeovers,Solver,"proved optimal within the gap target, or stopped within the allowed gap",True,status optimal; proven gap 0.0; nodes 1; allowed if stopped 0.001
+4b with zero changeover cost and time,4b MILP: changeovers,Solver,solver proved optimality,True,optimal
+4b with zero changeover cost and time,4b MILP: changeovers,Non-negativity,production are not negative,True,lowest 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Non-negativity,shipments are not negative,True,lowest 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Non-negativity,inventory are not negative,True,lowest 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Non-negativity,shortages are not negative,True,lowest 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Non-negativity,overtime is not negative,True,
+4b with zero changeover cost and time,4b MILP: changeovers,Inventory conservation,plant and DC stock balances hold every day,True,largest gap 2.27e-13 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Inventory conservation,all cases are accounted for over the horizon,True,"cases in 71,871.16, sold 67,985.90, ending stock 3,885.26, gap 9.09e-12"
+4b with zero changeover cost and time,4b MILP: changeovers,Demand satisfaction,"served + lost sales = demand, every market and day",True,largest gap 1.14e-13 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Demand satisfaction,lost sales never exceed demand,True,largest excess 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,line hours are within capacity every day,True,largest excess 0.00e+00 hours
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,overtime is within its cap,True,largest excess -4.00e+00 hours
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,plant storage is within capacity every day,True,largest excess -4083.51 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,DC storage is within capacity every day,True,largest excess -8470.39 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,market storage is within capacity every day,True,largest excess 0.00 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,dock receipts are within capacity every day,True,largest excess 0.00 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Ending stock,every node ends the horizon at or above its target,True,largest shortfall 0.00e+00 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,every arrival is exactly L days after dispatch,True,largest gap 0 days
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,no cases are sent that would arrive after the horizon,True,0.0000 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,no shipment is dated outside the horizon,True,
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,cases in transit are never negative,True,lowest 0.00e+00
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,nothing is left in transit at the end of the horizon,True,0.0000 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Transportation timing,markets never receive more than could physically reach them early on,True,largest excess 0.00e+00 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Fill rate,every market meets its fill-rate target,True,smallest margin 5.0000 percentage points
+4b with zero changeover cost and time,4b MILP: changeovers,Objective,objective matches a recalculation from the tables,True,"solver 534,614.3314, recalculated 534,614.3314"
+4b with zero changeover cost and time,4b MILP: changeovers,Binary decisions,setup and changeover decisions are whole numbers,True,largest distance from 0 or 1: 2.55e-15
+4b with zero changeover cost and time,4b MILP: changeovers,Setup logic,exactly one family is set up at the start of every day,True,0 violations
+4b with zero changeover cost and time,4b MILP: changeovers,Setup logic,each day starts where the walk from the initial setup says it must,True,0 violations
+4b with zero changeover cost and time,4b MILP: changeovers,Setup logic,no changeover leaves a family the line isn't on,True,0 violations
+4b with zero changeover cost and time,4b MILP: changeovers,Setup logic,the state after day 21 matches the walk,True,0 violations
+4b with zero changeover cost and time,4b MILP: changeovers,Setup logic,nothing is made without an active setup,True,"0 violations, first []"
+4b with zero changeover cost and time,4b MILP: changeovers,Capacity,production and changeover hours fit within line hours plus overtime,True,largest excess 0.00e+00 hours
+4b with zero changeover cost and time,4b MILP: changeovers,Tight bounds,no batch exceeds what could still be useful,True,largest excess 0.00e+00 cases
+4b with zero changeover cost and time,4b MILP: changeovers,Objective,setup or changeover cost matches a recalculation from the walk,True,"reported 0.0000, recalculated 0.0000"
+4b with zero changeover cost and time,4b MILP: changeovers,Objective,total cost = LP cost parts + setup or changeover cost,True,"total 534,614.3314"

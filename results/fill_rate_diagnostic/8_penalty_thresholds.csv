@@ -1,0 +1,4 @@
+Event,Multiple between,Note
+"Below this penalty multiple, some sales start to be lost",0.4302 and 0.4306,Re-solved. The duals predict 0.4306
+"Below this penalty multiple, the 95% target starts to bind",0.3097 and 0.3102,Re-solved
+"Below this capacity multiple, some sales start to be lost",0.3961 and 0.3969,"Re-solved, with overtime allowed"

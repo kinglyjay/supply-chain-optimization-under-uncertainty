@@ -1,0 +1,103 @@
+
+=== Task 9 full run (14 days): started 2026-11-11 05:41 ===
+One-shot plan: Layer 5 for 14 days from the forecast (1800 s)
+  one-shot plan: maxTimeLimit, objective 486,837.38, gap 0.014121594097692487
+Running 5 experiments, 3 at a time, 4 threads per solve
+[normal] rolling horizon: 14 daily solves
+[high] rolling horizon: 14 daily solves
+[low] rolling horizon: 14 daily solves
+[high]     day 1: optimal, gap 0.10%, 24 s
+[normal]     day 1: optimal, gap 0.10%, 24 s
+[low]     day 1: optimal, gap 0.10%, 25 s
+[low]     day 2: optimal, gap 0.10%, 13 s
+[high]     day 2: optimal, gap 0.10%, 21 s
+[high]     day 3: optimal, gap 0.10%, 9 s
+[low]     day 3: optimal, gap 0.10%, 23 s
+[normal]     day 2: optimal, gap 0.10%, 45 s
+[low]     day 4: optimal, gap 0.10%, 10 s
+[high]     day 4: optimal, gap 0.10%, 16 s
+[low]     day 5: optimal, gap 0.10%, 10 s
+[normal]     day 3: optimal, gap 0.10%, 11 s
+[high]     day 5: optimal, gap 0.10%, 20 s
+[normal]     day 4: optimal, gap 0.10%, 15 s
+[normal]     day 5: optimal, gap 0.07%, 9 s
+[low]     day 6: optimal, gap 0.10%, 30 s
+[low]     day 7: optimal, gap 0.10%, 6 s
+[high]     day 6: optimal, gap 0.10%, 28 s
+[normal]     day 6: optimal, gap 0.10%, 23 s
+[low]     day 8: optimal, gap 0.10%, 19 s
+[normal]     day 7: optimal, gap 0.10%, 13 s
+[low]     day 9: optimal, gap 0.10%, 9 s
+[low]     day 10: optimal, gap 0.10%, 1 s
+[low]     day 11: optimal, gap 0.10%, 0 s
+[low]     day 12: optimal, gap 0.10%, 0 s
+[low]     day 13: optimal, gap 0.10%, 0 s
+[low]     day 14: optimal, gap 0.00%, 0 s
+[low] done
+[outage] rolling horizon: 14 daily solves
+[outage]     day 1: optimal, gap 0.10%, 27 s
+[high]     day 7: optimal, gap 0.10%, 54 s
+[high]     day 8: optimal, gap 0.10%, 33 s
+[high]     day 9: optimal, gap 0.10%, 9 s
+[high]     day 10: optimal, gap 0.10%, 2 s
+[high]     day 11: optimal, gap 0.09%, 0 s
+[high]     day 12: optimal, gap 0.09%, 0 s
+[high]     day 13: optimal, gap 0.10%, 0 s
+[high]     day 14: optimal, gap 0.00%, 0 s
+[high] done
+[combined] rolling horizon: 14 daily solves
+[outage]     day 2: optimal, gap 0.10%, 47 s
+[normal]     day 8: optimal, gap 0.10%, 87 s
+[outage]     day 3: optimal, gap 0.10%, 11 s
+[normal]     day 9: optimal, gap 0.10%, 16 s
+[combined]     day 1: optimal, gap 0.10%, 25 s
+[normal]     day 10: optimal, gap 0.10%, 2 s
+[normal]     day 11: optimal, gap 0.10%, 1 s
+[normal]     day 12: optimal, gap 0.07%, 0 s
+[outage]     day 4: optimal, gap 0.10%, 15 s
+[normal]     day 13: optimal, gap 0.09%, 0 s
+[normal]     day 14: optimal, gap 0.00%, 0 s
+[normal] done
+[outage]     day 5: optimal, gap 0.07%, 7 s
+[combined]     day 2: optimal, gap 0.10%, 19 s
+[combined]     day 3: optimal, gap 0.10%, 8 s
+[outage]     day 6: optimal, gap 0.10%, 19 s
+[outage]     day 7: optimal, gap 0.10%, 10 s
+[combined]     day 4: optimal, gap 0.10%, 14 s
+[outage]     day 8: optimal, gap 0.10%, 5 s
+[outage]     day 9: optimal, gap 0.10%, 2 s
+[outage]     day 10: optimal, gap 0.10%, 1 s
+[outage]     day 11: optimal, gap 0.09%, 0 s
+[outage]     day 12: optimal, gap 0.09%, 0 s
+[outage]     day 13: optimal, gap 0.00%, 0 s
+[outage]     day 14: optimal, gap 0.00%, 0 s
+[outage] done
+[combined]     day 5: optimal, gap 0.10%, 15 s
+[combined]     day 6: optimal, gap 0.10%, 20 s
+[combined]     day 7: optimal, gap 0.10%, 37 s
+[combined]     day 8: optimal, gap 0.10%, 10 s
+[combined]     day 9: optimal, gap 0.10%, 2 s
+[combined]     day 10: optimal, gap 0.10%, 1 s
+[combined]     day 11: optimal, gap 0.10%, 1 s
+[combined]     day 12: optimal, gap 0.09%, 0 s
+[combined]     day 13: optimal, gap 0.09%, 0 s
+[combined]     day 14: optimal, gap 0.00%, 0 s
+[combined] done
+Experiment          Policy  Total realized cost  Fill rate (eventual)  Lost sales (cases)
+    normal Rolling horizon         4.998494e+05              1.000000            0.000000
+    normal        One-shot         5.135506e+05              0.997972           93.623500
+    normal    Siloed rules         1.119553e+06              0.996309          170.363305
+      high Rolling horizon         5.619185e+05              1.000000            0.000000
+      high        One-shot         7.341308e+05              0.931388         3642.365655
+      high    Siloed rules         1.134928e+06              0.985966          745.003341
+       low Rolling horizon         4.449222e+05              1.000000            0.000000
+       low        One-shot         6.402573e+05              1.000000            0.000000
+       low    Siloed rules         1.071818e+06              1.000000            0.000000
+    outage Rolling horizon         5.121316e+05              1.000000            0.000000
+    outage        One-shot         6.456290e+05              0.905882         4344.736980
+    outage    Siloed rules         1.088365e+06              0.980766          887.893929
+  combined Rolling horizon         6.080064e+05              0.996248          199.191664
+  combined        One-shot         8.854929e+05              0.826807         9194.248335
+  combined    Siloed rules         1.112453e+06              0.964878         1864.525608
+Checks: 62 of 62 passed
+=== Task 9 full run (14 days): finished 2026-11-11 06:17 after 0.61 h, exit code 0 ===

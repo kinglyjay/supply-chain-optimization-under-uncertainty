@@ -1,0 +1,4 @@
+Plan,Group scenarios,Small problem objective,Small problem bound,Small problem status,Expected cost on all scenarios,Saving vs EEV,Proven minimum saving vs EEV (EEV lower bound - plan cost)
+Group 1 plan,25 27 7 24 8,480641.48866265034,473261.06707,maxTimeLimit,481450.14373195113,-14.168892785615753,-389.8020736182807
+Group 2 plan,10 3 29 2 22,472778.1143124886,463707.14532,maxTimeLimit,480036.39374090766,1399.581098257855,1023.9479174251901
+Group 3 plan,15 28 14 12 16,481612.85902880394,470536.89402,maxTimeLimit,482980.35460390867,-1544.3797647431493,-1920.0129455758142

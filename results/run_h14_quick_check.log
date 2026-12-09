@@ -1,0 +1,19 @@
+
+=== Quick check, Task 7: started 2026-11-10 21:14 ===
+Scenarios written
+Hand examples: all pass
+Feasibility: 30 of 30 scenarios
+No saved plans yet: run with --solve on the machine with the solver
+Checks: 64 of 64 passed
+=== Quick check, Task 7: finished 2026-11-10 21:15 after 0.01 h, exit code 0 ===
+
+=== Quick check, Task 8: started 2026-11-10 21:15 ===
+CVaR hand example and arithmetic: all pass
+No Task 7 plans in D:\ACADEMICS\SHEETS\northstar_h14_cplex\northstar_h14_cplex\results\h14\stochastic\plans: run run_stochastic.py --solve first
+Checks: 4 of 4 passed
+=== Quick check, Task 8: finished 2026-11-10 21:15 after 0.00 h, exit code 0 ===
+
+=== Quick check, Task 9: started 2026-11-10 21:15 ===
+No saved results yet: run with --solve on the machine with the solver
+Checks: 12 of 12 passed
+=== Quick check, Task 9: finished 2026-11-10 21:15 after 0.00 h, exit code 0 ===

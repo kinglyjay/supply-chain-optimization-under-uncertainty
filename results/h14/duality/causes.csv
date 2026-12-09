@@ -1,0 +1,6 @@
+Case,Total cost,Priced capacity rows,Sum of capacity prices,Largest capacity price,Where
+Base,361447.151768241,3,799.7349497327017,416.38257852107904,"P1 day 11, P2 day 11, P2 day 12"
+Without the ending-stock rule,314907.29018243816,0,0.0,0.0,None
+Holding costs x 0.1,319375.60400523775,3,149.9454968104263,87.48811003226433,"P2 day 10, P2 day 11, P2 day 12"
+Realistic-cost preset,314056.99261341494,3,21.370620743857764,10.685310371928955,"P2 day 10, P2 day 11, P2 day 12"
+Demand x 1.3,500237.34818454826,8,2243.621010903009,450.0,"P1 day 10, P1 day 11, P2 day 10, P2 day 11, P2 day 12, P2 day 4, P2 day 5, P2 day 9"

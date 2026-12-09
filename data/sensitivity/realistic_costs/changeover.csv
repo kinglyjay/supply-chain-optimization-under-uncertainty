@@ -1,0 +1,5 @@
+node_id,from_product_id,to_product_id,changeover_hours,changeover_cost
+P1,F1,F2,1.5,312.51
+P1,F2,F1,3.0,418.16
+P2,F1,F2,1.65,312.51
+P2,F2,F1,3.3,418.16

@@ -1,0 +1,10 @@
+node_id,node_type,name,city,state,latitude,longitude,storage_capacity_cases,dock_capacity_cases_per_day,m5_stores
+P1,plant,Plant 1,Salt Lake City,UT,40.76,-111.89,4462.0,2975.0,-
+P2,plant,Plant 2,St. Louis,MO,38.63,-90.2,4462.0,2975.0,-
+D1,dc,DC West,Phoenix,AZ,33.45,-112.07,8880.0,2537.0,-
+D2,dc,DC Central,Kansas City,MO,39.1,-94.58,11942.0,3412.0,-
+M1,market,Market Los Angeles,Los Angeles,CA,34.05,-118.24,1240.0,1240.0,CA_1+CA_2
+M2,market,Market San Francisco,San Francisco,CA,37.77,-122.42,1298.0,1298.0,CA_3+CA_4
+M3,market,Market Dallas,Dallas,TX,32.78,-96.8,1064.0,1064.0,TX_1+TX_2
+M4,market,Market Houston,Houston,TX,29.76,-95.37,563.0,1000.0,TX_3
+M5,market,Market Milwaukee,Milwaukee,WI,43.04,-87.91,1785.0,1785.0,WI_1+WI_2+WI_3

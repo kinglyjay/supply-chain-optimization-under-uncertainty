@@ -1,0 +1,25 @@
+COMMAND: C:\Users\Jayaram\Downloads\matheconproject\.venv\Scripts\python.exe run_data_pipeline.py all
+EXIT CODE: 0
+SECONDS: 19.0
+
+Generating tables from M5...
+  nodes.csv                        9 rows
+  products.csv                     2 rows
+  calendar.csv                 1,941 rows
+  demand_history.csv          19,410 rows
+  demand_scenarios.csv         6,300 rows
+  lanes.csv                       14 rows
+  production_params.csv           12 rows
+  changeover.csv                   4 rows
+  inventory_params.csv            18 rows
+  labor.csv                        6 rows
+  fleet.csv                        1 rows
+  market_params.csv               10 rows
+  disruptions.csv                  6 rows
+  plus 5 sensitivity preset files
+Validation [base]: 411 of 411 checks passed, 0 failed.
+Validation [realistic_costs]: 399 of 399 checks passed, 0 failed.
+Validation [empirical_error_growth]: 397 of 397 checks passed, 0 failed.
+Validation [cost_share_70]: 398 of 398 checks passed, 0 failed.
+Report written.
+

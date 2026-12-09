@@ -1,0 +1,3 @@
+Stage,Objective,Gap,Nodes,Seconds,Bound,Started from,Start plan kept
+"B (plan, then truck)",503358.57592730306,0.004271772732963576,10000,769.8596944999881,,,
+C (integrated),489750.80824993615,0.027951735568693643,18121,4315.979670400033,476061.42316317995,"Task 6 integrated plan, all on time",False

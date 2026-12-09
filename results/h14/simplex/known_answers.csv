@@ -1,0 +1,12 @@
+Example,Hand answer,Revised simplex,Phase I iterations,Phase II iterations,Match
+E1 lead times force a shortage,1120.0,1120.0,16,3,Yes
+E2 stock waits at the cheaper location,130.0,130.0,16,3,Yes
+E3a no fill-rate target: lose all sales,10.0,10.0,9,2,Yes
+E3b fill-rate target binds,50.0,50.0,9,2,Yes
+E4 opening pipeline and opening stock,8.0,8.0,6,0,Yes
+E5 empty pipeline makes day 1 impossible,infeasible,infeasible,5,0,Yes
+E6 in-transit stock pays no holding cost,15.0,15.0,6,2,Yes
+E7 ending stock must be built,30.0,30.0,7,1,Yes
+E8 opening market stock serves day 1,2.0,2.0,6,1,Yes
+E9 overtime is cheaper than lost sales,115.0,115.0,10,2,Yes
+E10 a dock limit caps what can arrive,436.0,436.0,10,1,Yes
