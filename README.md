@@ -1,8 +1,32 @@
-# NorthStar: Integrated Production–Distribution Planning Under Uncertainty
+<p align="center"><img src="assets/banner.png" alt="Production-distribution planning under uncertainty: key results" width="100%"></p>
 
-HS3102 Operations Research project, Team 15.
+# Supply Chain Optimization Under Uncertainty
 
-NorthStar Consumer Goods (fictional) makes two product families in two plants, stores them in two distribution centres and supplies five regional markets, with real demand from the Walmart **M5** dataset. This repository builds one optimization model in layers, from a linear program to stochastic, risk-averse (CVaR) and rolling-horizon models, checks every result independently, and runs everything on a **21-day** and a **14-day** planning horizon.
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.13%20%7C%203.14-blue" alt="Python 3.13 | 3.14">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT licence">
+  <img src="https://img.shields.io/badge/checks-4%2C567%20passing-brightgreen" alt="4,567 checks passing">
+  <img src="https://img.shields.io/badge/modelling-Pyomo-orange" alt="Pyomo">
+  <img src="https://img.shields.io/badge/solvers-HiGHS%20%7C%20CPLEX-lightgrey" alt="HiGHS | CPLEX">
+</p>
+
+**How much does a company save by planning production, inventory, staff and trucks together instead of department by department, and how should it plan when demand is uncertain and factories break down?**
+
+This project answers that for **NorthStar Consumer Goods**, a fictional manufacturer with 2 plants, 2 distribution centres and 5 regional markets, using **real Walmart M5 demand**. It builds one optimization model in layers, from a linear program to lot-sizing MILPs, an integrated workforce-and-truck model, two-stage stochastic programming, CVaR risk management and daily rolling-horizon re-planning. Every result is checked independently, on both a 21-day and a 14-day planning horizon.
+
+*HS3102 Operations Research project, Team 15.*
+
+## Quick start
+
+```bash
+git clone https://github.com/kinglyjay/northstar-planning.git
+cd northstar-planning
+pip install -r requirements.txt
+python run_lp.py              # solve the base linear program (seconds)
+python -m unittest discover -s tests   # 243 unit tests (about a minute)
+```
+
+<p align="center"><img src="assets/rolling_vs_fixed.png" alt="Cost saving from daily re-planning versus a fixed plan, by test month, 21 and 14 days" width="85%"></p>
 
 > Costs are in a **synthetic cost unit (CU)**, not real currency. Demand is real; costs, capacities, labour and fleet data are documented synthetic assumptions (`config/assumption_register.json`).
 
@@ -21,6 +45,9 @@ NorthStar Consumer Goods (fictional) makes two product families in two plants, s
 The full story, from the problem to the answers, is in [`reports/NorthStar_complete_report.pdf`](reports/NorthStar_complete_report.pdf).
 
 ## The model, layer by layer
+
+<p align="center"><img src="assets/network.png" alt="NorthStar network: 2 plants, 2 DCs, 5 markets, 14 lanes" width="70%"></p>
+
 
 | Layer | Model | Code | Results |
 |---|---|---|---|
@@ -44,6 +71,8 @@ The full story, from the problem to the answers, is in [`reports/NorthStar_compl
 ```
 .
 ├── README.md
+├── CITATION.cff
+├── assets/                   README images
 ├── LICENSE
 ├── requirements.txt
 ├── run_*.py                  entry points, one per layer (see the table above)
